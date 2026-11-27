@@ -1,0 +1,9 @@
+{
+  "catalogs": [
+    {
+      "location": "repository-snapshot",
+      "path": "example/catalog.json",
+      "sha256": "1b5b6a0ac2639eee6a1d81fc9060716eeddc68d20685df370cefef004cdecc73"
+    }
+  ]
+}

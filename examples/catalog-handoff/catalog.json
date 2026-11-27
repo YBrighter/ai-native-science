@@ -1,0 +1,21 @@
+{
+  "entry": [
+    {
+      "name": "catalog-handoff",
+      "title": "Technical handoff: exact method discovery",
+      "kind": "asset",
+      "scope": "Technical catalog handoff only; no scientific review",
+      "id": "ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc"
+    }
+  ],
+  "locators": {
+    "ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc": {
+      "kind": "record",
+      "path": "objects/f2128b77c25303ff58d32393a226f4a37a81270286452615f7181813ce466d87"
+    },
+    "ni:///sha-256;qF-rwK6GA-vV_WRPL46Lbsm7c5mRpl3tnVrRRM3YcRM": {
+      "kind": "bytes",
+      "path": "objects/a85fabc0ae8603ebd5fd644f2f8e8b6ec9bb739991a65ded9d5ad144cdd87113"
+    }
+  }
+}

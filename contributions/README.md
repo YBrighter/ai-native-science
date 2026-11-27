@@ -1,0 +1,2 @@
+# Community contributions
+This directory is an intake location for independent research assets. Each contribution uses one new direct subdirectory with catalog.json, its object bytes, HANDOFF.md, and any needed sources.json/RECEIPT.json. See [CONTRIBUTING](../CONTRIBUTING.md) and [DISCOVERY](../DISCOVERY.md). Initially no outside contributions are claimed. The scientific example is in ../example/.

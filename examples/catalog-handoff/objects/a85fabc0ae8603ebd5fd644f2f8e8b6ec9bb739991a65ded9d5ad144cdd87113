@@ -1,0 +1,9 @@
+# Verified method-discovery receipt (technical exercise)
+
+This receipt records a bounded exchange check, not a scientific review or new observation. The exact method was discovered by name in example/catalog.json; its record and the referenced Skill bytes were retrieved from the frozen first-release candidate and their SHA-256 NI identities independently checked during staging.
+
+Method record: ni:///sha-256;Y6Uqk6IsVmuf45ZuiM8-EAu08lAXsAL7cL9NkLsjpZ4
+Skill bytes: ni:///sha-256;RKCXh8Alj_i5fxgPaiYC7awe5vcqZeCKvI4edtVd9d0
+Source catalog SHA-256: 1b5b6a0ac2639eee6a1d81fc9060716eeddc68d20685df370cefef004cdecc73
+
+The operation was byte/role/closure inspection only. The Skill was not executed and no scientific validity or adoption was established. A receiving workspace must locate the exact method and Skill before treating this receipt as usable. The receipt uses public-intended sample bytes, not private research history.

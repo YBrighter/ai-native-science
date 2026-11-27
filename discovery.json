@@ -1,0 +1,17 @@
+{
+  "layout": "ans-local-discovery/0.1",
+  "catalogs": [
+    {
+      "path": "example/catalog.json",
+      "purpose": "seed-case-and-method",
+      "sha256": "1b5b6a0ac2639eee6a1d81fc9060716eeddc68d20685df370cefef004cdecc73"
+    }
+  ],
+  "contribution_directory": "contributions",
+  "catalog_filename": "catalog.json",
+  "peer_directory": "peers",
+  "peer_descriptor_suffix": ".json",
+  "technical_examples": [
+    "examples/catalog-handoff/catalog.json"
+  ]
+}
