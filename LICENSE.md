@@ -10,3 +10,9 @@ These permissions apply to the project-owned or duly licensed rights in the enum
 Original third-party publications (including the NIST PDF), linked websites and trademarks are not relicensed. No blanket license grant for future contributions or peer catalogs. Their contributors retain rights and state licenses individually. See [NOTICE.md](NOTICE.md).
 
 中文：参考代码使用MIT；项目原创规范、文档、Skill及首发研究摘录使用CC BY 4.0；合成机械用例、清单等生成元数据及已确认的NOAA数据转录使用CC0 1.0。范围以上述精确文件规则为准。独立贡献不强制权利转让，按各自来源与许可处理。
+
+## Later additions / 后续新增内容
+
+[Collaboration update licenses](COLLABORATION-LICENSE.md) cover the additional tools, documentation and fixtures. [Visual identity rights](assets/visual-identity/LICENSE.md) cover the mark files and their accompanying text.
+
+后续协作工具、说明与合成用例见[协作更新许可](COLLABORATION-LICENSE.md)。标识文件及伴随文字见[视觉资产许可](assets/visual-identity/LICENSE.md)。

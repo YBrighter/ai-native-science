@@ -8,8 +8,8 @@ From the release root, the reference CLI can load both catalogs (the base sample
 
 ```sh
 python -B ans.py --source examples/catalog-handoff/catalog.json find catalog-handoff
-python -B ans.py --source examples/catalog-handoff/catalog.json check ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc
-python -B ans.py --source examples/catalog-handoff/catalog.json show ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc --payload
+python -B ans.py --source examples/catalog-handoff/catalog.json check 'ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc'
+python -B ans.py --source examples/catalog-handoff/catalog.json show 'ni:///sha-256;8hKLd8JTA_9Y0yOToib0o3qBJwKGRSYV9xgYE85GbYc' --payload
 ```
 
 If the source catalog is in another store, retrieve it at the descriptor's pinned snapshot first and pass an extra --source path. Do not silently replace the method by a name-equivalent version.

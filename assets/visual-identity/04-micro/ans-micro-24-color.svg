@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="title">
+  <title id="title">AI-Native Science — micro 24px / color</title>
+  <g id="micro" transform="scale(1.5)">
+    <path id="orbit" fill="#F57B10" d="M 10.7 5.05 C 13.25 4.65 15.05 6.05 14.8 8.15 C 14.45 11.3 10.1 14.65 5.15 15 C 2.15 15.25 0.9 14.15 1.12 12.65 C 1.28 11.75 1.85 10.95 2.7 10.45 C 2.14 11.5 2.13 12.25 2.72 12.94 C 3.72 14.05 6.49 13.83 8.96 12.72 C 11.79 11.43 13.55 9.21 13.53 7.68 C 13.5 6.52 12.48 5.59 10.7 5.05 Z"/>
+    <path id="trailing-arc" fill="#F57B10" d="M 3.2 7.7 C 4.25 6.15 5.83 5.25 7.1 4.87 C 5.72 5.82 4.62 6.62 3.2 7.7 Z"/>
+    <path id="spark" fill="#F57B10" d="M 8.75 0.9 C 8.96 2.79 9.55 3.28 11.35 3.65 C 9.55 4.02 8.96 4.51 8.75 6.4 C 8.54 4.51 7.95 4.02 6.15 3.65 C 7.95 3.28 8.54 2.79 8.75 0.9 Z"/>
+    <g id="edges" fill="none" stroke="#BD251F" stroke-width="1.03" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="6.1,7.1 3.65,10.75 8.55,11 11.52,8.45"/>
+      <line x1="6.1" y1="7.1" x2="8.55" y2="11"/>
+    </g>
+    <circle cx="6.1" cy="7.1" r="0.99" fill="#BD251F"/>
+    <circle cx="3.65" cy="10.75" r="0.99" fill="#BD251F"/>
+    <circle cx="8.55" cy="11" r="0.99" fill="#BD251F"/>
+    <circle cx="11.52" cy="8.45" r="0.99" fill="#BD251F"/>
+  </g>
+</svg>

@@ -15,3 +15,5 @@ Select an exact target, dimension and scope. Choose appropriate independent deri
 
 ## Public handoff
 This first community proposes the simple [discovery](DISCOVERY.md) and [contribution](CONTRIBUTING.md) layout. Other projects may independently implement or replace it. An authorized receiver checks legality, integrity, structure and dependencies, records blockers, and makes accepted candidate assets discoverable without turning hosting into scientific approval. Use actual available intake routes and check the applicable licenses. Do not require a single central index, model, language or repository. A subsequent researcher should be able to locate the exact contribution without the original participant retransmitting a chat. These local arrangements are not global standards; revise them with evidence of real interoperability.
+
+The [optional collaboration guide](COLLABORATION.md) describes exact handoffs, work receipts and discovery across independently controlled catalogs.

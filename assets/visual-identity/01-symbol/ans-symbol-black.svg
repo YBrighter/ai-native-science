@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" role="img" aria-labelledby="title">
+  <title id="title">AI-Native Science — refined (black)</title>
+  <!-- Open orbit: two independent, hand-drawn closed cubic Bézier paths. -->
+  <g id="orbit" fill="#000000">
+    <path id="orbit-main" d="M 782,422 C 917,377 1068,418 1090,548 C 1120,706 974,879 812,983 C 653,1086 449,1137 306,1117 C 198,1101 143,1045 162,964 C 172,920 194,884 220,855 C 205,901 201,940 220,978 C 260,1055 386,1071 514,1048 C 682,1017 835,927 945,808 C 1014,733 1040,655 1024,577 C 1007,492 914,430 782,422 Z"/>
+    <path id="orbit-trailing" d="M 265,620 C 327,508 448,418 592,377 C 470,432 355,514 265,620 Z"/>
+  </g>
+  <!-- Spark: four cubic Bézier segments. -->
+  <path id="spark" fill="#000000" d="M 693,150 C 707,273 739,311 866,330 C 739,349 707,387 693,510 C 679,387 647,349 520,330 C 647,311 679,273 693,150 Z"/>
+  <!-- Knowledge graph: four editable circles and five edges. -->
+  <g id="knowledge-network" fill="#000000">
+    <g id="edges" fill="none" stroke="#000000" stroke-width="36" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="488,548 298,858 690,869 916,660"/>
+      <line x1="488" y1="548" x2="690" y2="869"/>
+    </g>
+    <circle id="node-1" cx="488" cy="548" r="58"/>
+    <circle id="node-2" cx="298" cy="858" r="58"/>
+    <circle id="node-3" cx="690" cy="869" r="58"/>
+    <circle id="node-4" cx="916" cy="660" r="58"/>
+  </g>
+</svg>

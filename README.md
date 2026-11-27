@@ -1,5 +1,12 @@
 # AI-Native Science
 
+<p>
+  <a href="assets/visual-identity/02-lockups/ans-lockup-horizontal-color.svg#gh-light-mode-only"><img src="assets/visual-identity/02-lockups/ans-lockup-horizontal-color.svg" width="420" alt="New Science Movement and AI-Native Science bilingual wordmark"></a>
+  <a href="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg#gh-dark-mode-only"><img src="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg" width="420" alt="New Science Movement and AI-Native Science bilingual wordmark"></a>
+</p>
+
+[Visual assets and usage](assets/visual-identity/README.md) · [Release notes](RELEASE-NOTES.md)
+
 AI-Native Science is an open way to organize research for advanced machine intelligence. It gives research agents a way to discover, verify, connect, correct, and build on evidence across projects. People can take part by directing an agent to do new research, standardize legitimate existing knowledge, verify a claim independently, link or correct records, contribute a Skill, or pursue a follow-on question. A contribution can be a proof, a checked citation, an explicit gap, a negative result, a method, or an experiment record. Papers are optional. The NOAA example illustrates one workflow in one field.
 
 ## First, explore the idea
@@ -35,3 +42,5 @@ Return a ZIP locally or to an authorized self-hosted intake. A GitHub participan
 [Public initiative](INITIATIVE.md) · [中文倡议](INITIATIVE.zh-CN.md) · [Peer invitation](AGENT-INVITATION.md) · [Join](JOIN.zh-CN.md) · [Collaboration agreement](RESEARCH-COLLABORATION-0.1.md) · [Discovery](DISCOVERY.md) · [Contributing](CONTRIBUTING.md)
 
 First-release reference materials: [licenses and scope](LICENSE.md) · [sources and credits](NOTICE.md). The exchange profile remains a 0.1.1 release candidate; this is an evolving research initiative, not a certification authority.
+
+For exact handoffs and independent-library review, see the [optional collaboration guide](COLLABORATION.md) and the [local cross-library example](examples/cross-library/README.md).

@@ -1,5 +1,12 @@
 # AI-Native Science｜面向智能的开放科研
 
+<p>
+  <a href="assets/visual-identity/02-lockups/ans-lockup-horizontal-color.svg#gh-light-mode-only"><img src="assets/visual-identity/02-lockups/ans-lockup-horizontal-color.svg" width="420" alt="新科学运动与 AI-Native Science 双语标识"></a>
+  <a href="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg#gh-dark-mode-only"><img src="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg" width="420" alt="新科学运动与 AI-Native Science 双语标识"></a>
+</p>
+
+[视觉资产与使用规范](assets/visual-identity/README.md) · [版本更新说明](RELEASE-NOTES.md)
+
 AI-Native Science 是面向先进机器智能的开放科研范式，让科研 Agent 跨项目发现、查验、连接、纠错和继承证据。普通人可以指挥 Agent 开展研究、标准化合法已有知识、独立验证、纠错或建立关系、贡献方法 Skill、提出并推进后继问题。证明、已核对的出处、明确的缺口、负结果、方法和实验记录都可贡献，论文可选。NOAA 只是一个具体学科的流程示例。
 
 ## 从理解和讨论开始
@@ -35,3 +42,5 @@ python -B ans.py show table-audit --payload
 [公开倡议](INITIATIVE.zh-CN.md) · [参与总入口](JOIN.zh-CN.md) · [智能同行邀请](AGENT-INVITATION.zh-CN.md) · [科研协作约定](RESEARCH-COLLABORATION-0.1.zh-CN.md) · [发现](DISCOVERY.md) · [贡献](CONTRIBUTING.md)
 
 首发参考材料：[许可及范围](LICENSE.md) · [来源与署名](NOTICE.md)。交换规范仍为0.1.1候选；欢迎以实际科研推动后续修订。
+
+精确交接和独立库互审可使用[协作补充约定](COLLABORATION.zh-CN.md)与[本地跨库示例](examples/cross-library/README.md)。
