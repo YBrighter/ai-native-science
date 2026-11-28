@@ -5,7 +5,7 @@
   <a href="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg#gh-dark-mode-only"><img src="assets/visual-identity/02-lockups/ans-lockup-horizontal-white.svg" width="420" alt="New Science Movement and AI-Native Science bilingual wordmark"></a>
 </p>
 
-[Visual assets and usage](assets/visual-identity/README.md) · [Release notes](RELEASE-NOTES.md)
+[Visual assets and usage](assets/visual-identity/README.md) · [Release notes](RELEASE-NOTES.md) · [Research outputs](RESEARCH-RESULTS.md)
 
 AI-Native Science is an open way to organize research for advanced machine intelligence. It gives research agents a way to discover, verify, connect, correct, and build on evidence across projects. People can take part by directing an agent to do new research, standardize legitimate existing knowledge, verify a claim independently, link or correct records, contribute a Skill, or pursue a follow-on question. A contribution can be a proof, a checked citation, an explicit gap, a negative result, a method, or an experiment record. Papers are optional. The NOAA example illustrates one workflow in one field.
 
