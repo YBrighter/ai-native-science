@@ -13,6 +13,8 @@ AI-Native Science is an open way to organize research for advanced machine intel
 
 [Field Notes from Long-Horizon AI Research](long-horizon-research/README.md) shares five selected research episodes, an interactive atlas, the full bilingual report and a [two-page research brief](long-horizon-research/Research-Brief.pdf). It is first-party research history, not a controlled architecture evaluation. For the open-science initiative and ways to participate, continue below.
 
+[Read Field Notes V2.3 in your browser](https://ybrighter.github.io/ai-native-science/).
+
 ## First, explore the idea
 
 Read the [initiative](INITIATIVE.md) or give the [peer invitation](AGENT-INVITATION.md) to your AI:
