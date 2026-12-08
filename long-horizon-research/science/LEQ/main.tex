@@ -1,0 +1,218 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype,xcolor,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}\newcommand{\norm}[1]{\left\|#1\right\|}\newcommand{\ip}[2]{\left\langle #1,#2\right\rangle}
+\newcommand{\dd}{\mathrm d}\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator{\Tr}{Tr}
+\title{Low-energy equivalence of fixed microscopic interactions:\\collision boundaries, sharp time scales, and structural protection}
+\author{P12 research series: Matter, geometry and low-energy laws\\\small Private manuscript candidate --- LEQ}
+\date{5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We distinguish low-energy laws shared by different fixed microscopic interactions from equality of all physically accessible dynamics. For a fixed finite number of distinguishable particles in one dimension, nonzero nonnegative finite-range pair potentials produce a common Dirichlet collision geometry determined by their interaction graph. The graph is also identifiable by a labelled position experiment at the dilute dynamical scale. For a fixed even repulsive scalar potential in an expanding relative-coordinate box, we prove local independent realizability of arbitrary finite even and odd scattering jets near a positive two-layer potential. The first unmatched jet coefficient of order $m$ produces a physical eigenenergy splitting of order $\eps^{2m+3}$. Equivalence below this time scale holds uniformly on the common mean-energy budget; at the critical scale, a calibrated coarse position measurement distinguishes the potentials. The critical relative unitary has an explicit diagonal generator and gives a sharp small-time energy-constrained discrimination constant. All polynomial-time position equivalence implies equality of the scalar potentials by established inverse spectral uniqueness. In a separate finite hard-core graph model, exact statistical sign balance yields permanent equivalence under common local operations, while finite repulsion allows order-one long-time transport differences despite vanishing double occupancy. These results concern distinct, specified physical contracts, not a universal effective-theory equivalence principle.
+\end{abstract}
+\tableofcontents
+\section{Problem and physical contracts}
+A leading low-energy description can be insensitive to a microscopic coupling without making the coupling physically inaccessible. There are three issues: formation of a common generator, the observation time needed for residual spectral differences, and exact restrictions on the permitted histories. We address them respectively through a fixed-potential dilute limit, a fixed scalar scattering problem, and a discrete hard-core network. The first two keep the microscopic interaction independent of the scale parameter; the last compares an exact constraint with a finite penalty while reducing a hopping amplitude. None is a claim about all microscopic theories. Throughout, comparisons use the same coordinate labels, masses, preparation, external controls and clock within each contract. In the relative-coordinate box and graph sections we set $\hbar=1$ and, for the box, $\hbar^2/(2\mu)=1$. Energy is not an accounting of all experimental resources: long coherence, accurate timing, preparation and measurement remain conditions.
+
+The graph limit is related to established one-dimensional singular-potential and dilute-gas results \cite{golovaty,agerskov}; ordering chambers and their combinatorics are standard. The distinctive problem is a necessary and sufficient labelled dynamical equivalence in a partial interaction graph, followed by realizability and an operational sharp time hierarchy for actual fixed potentials. Weyl uniqueness, energy-constrained discrimination and graph balance have direct antecedents \cite{simon,becker,mallory,harrison}; we use, rather than claim, these principles. No priority claim for the general methods is made.
+
+\section{Fixed repulsions and the collision geometry}\label{sec:graphlimit}
+Let $n\geq2$ be fixed, with distinguishable particles of masses $m_i>0$. On the physical box $(0,L/\eps)^n$ impose Dirichlet walls and take real $0\leq V_{ij}\in L^\infty(\R)$ of compact support (possibly zero). Put $\kappa_i=\hbar^2/(2m_i)$. In common scaled coordinates $y=\eps x$, $\tau=\eps^2t$, the actual generator is
+\begin{equation}
+ h_\eps(\tau)=-\sum_i\kappa_i\partial_i^2+
+ \sum_{i<j}\eps^{-2}s_{ij}(\eps)V_{ij}((y_i-y_j)/\eps)+U(\tau,y),\qquad \Omega=(0,L)^n.\label{eq:graphh}
+\end{equation}
+The physical Hamiltonian is unitarily $\eps^2h_\eps$, with evolution $i\hbar\partial_\tau$. The main case is $s_{ij}=1$. The optional weakening factors $s_{ij}>0$ illustrate a different scaling contract. Let $U$ be a common bounded real multiplication potential, norm-continuous and $C^1$ in time on each fixed slow-time window with bounded derivative; for force/current readings take the indicated smooth bounded spatial derivatives. A common constant may shift all forms to nonnegative ones.
+
+\begin{theorem}[Collision form limit and labelled equivalence]\label{th:graph}
+For each nonzero $V_e$, suppose $s_e(\eps)/\eps\to\gamma_e\in[0,\infty]$. Let $G_\infty$ comprise the edges with $\gamma_e=\infty$, $\Sigma_e=\{y_i=y_j\}\cap\Omega$, and $C_e=\int_\R V_e(\sqrt2 u)\dd u$. Then the static limit is the closed form
+\begin{align}
+ \mathcal D_\infty&=\{f\in H_0^1(\Omega):\Tr_{\Sigma_e} f=0,\ e\in G_\infty\},\nonumber\\
+ q_\infty[f]&=\sum_i\kappa_i\norm{\partial_i f}^2+
+ \sum_{e:\gamma_e<\infty}\gamma_e C_e\norm{\Tr_{\Sigma_e}f}^2+\ip f{Uf}.\label{eq:graphform}
+\end{align}
+There is norm-resolvent convergence, convergence of fixed low eigenvalues with multiplicities, and strong propagator convergence locally uniformly in slow time for the common driven problem. For initial families with bounded scaled mean energy and common strong limit, bounded position readings, smooth weighted first-order currents and common source work converge. In the fixed-potential case, two sets of interactions have the same limiting labelled dynamics under these common preparations and sources if and only if their nonzero interaction graphs agree.
+\end{theorem}
+\begin{proof}
+Extend $f$ by zero and use orthogonal coordinates $r=(y_i-y_j)/\sqrt2,z$ tangential. The Hilbert-valued one-dimensional trace satisfies
+\begin{equation}
+ \norm{f_r-f_0}_{L^2_z}^2\leq |r|\norm{\partial_r f}^2.
+\end{equation}
+For $\alpha=s_e/\eps$, the pair form is $Q_\eps=\alpha\int V_e(\sqrt2 u)\norm{f_{\eps u}}^2\dd u$. With $C_1=\int |u|V_e(\sqrt2u)\dd u$,
+\begin{equation}
+ \norm{f_0}^2\leq {2Q_\eps\over\alpha C_e}+{2\eps C_1\over C_e}\norm{\partial_r f}^2.
+\end{equation}
+For bounded $\alpha$, the trace inequality and the difference of squared norms give
+$|Q_\eps-\alpha C_e\norm{f_0}^2|\leq C\alpha\sqrt\eps\norm f_{H^1}^2$.
+These estimates force zero trace on hard faces and yield the finite trace terms in \eqref{eq:graphform}. The factor $\sqrt2$ is from the orthogonal normal coordinate; a delta potential in $y_i-y_j$ instead has coefficient $\gamma_e\int V_e$.
+
+Bounded forms and norms give an $H^1$ bound. Rellich compactness and weak lower semicontinuity establish the Mosco lower inequality, using the trace estimates and strong $L^2$ convergence for $U$. Each chamber of the hard hyperplane arrangement is a convex polyhedron. Zero traces on its faces and the exterior walls identify $\mathcal D_\infty$ with the direct sum of chamber $H_0^1$ spaces. Approximate by smooth functions compactly supported away from the hard faces: for fixed approximant the hard potential vanishes at sufficiently small $\eps$, and finite contact terms converge. A diagonal sequence proves the upper inequality. The resolvent variational minimizers converge strongly; the unit-ball images are uniformly $H^1$ bounded and compact in $L^2$. For $F_\eps\rightharpoonup F$, self-adjointness and strong resolvent convergence imply that any strong cluster point of $R_\eps(F_\eps-F)$ is zero, where $R_\eps=(h_\eps+c)^{-1}$ for a common positive shift. This upgrades convergence to operator norm. Compact resolvents give the fixed eigenvalue result.
+
+Strong resolvent convergence gives static unitary convergence uniformly on compact time intervals, by spectral truncation and uniform continuity on a compact spectral range. Bounded norm-continuous $U(\tau)$ is included by the interaction-picture Dyson series: finite terms converge strongly and the exponential-series tails are uniform. Compactness makes this convergence uniform on energy-bounded initial families. Bounded position multiplication is then continuous. Energy along the driven motion changes by $\int\ip f{\partial_\tau U f}\dd\tau$, with uniform bound from $\partial_\tau U$. Thus actual and limiting states are bounded in $H^1$. For real smooth bounded $F$ with bounded derivative, the scaled symmetrized current $J=(\kappa_i/\hbar)\{F,-i\partial_i\}$ is symmetric and $H^1\to L^2$ bounded; its expectation difference is at most $\norm{f_\eps-f}(\norm{Jf_\eps}+\norm{Jf})$. Source force $-\partial_iU$ and work follow from bounded multiplication; physical force and work carry the additional factors $\eps^3$ and $\eps^2$.
+
+When $s=1$, the limiting hard faces are exactly the nonzero graph. A chamber corresponds to a choice of orientations of its edges with no directed cycle, since a topological ordering realizes every acyclic orientation as strict inequalities in $\Omega$. Its dynamics cannot cross a hard face. To prove necessity, take an edge present in one graph and absent from the other. A small ball centred on a generic point of that face avoids every other collision plane and the walls. Choose nonzero nonnegative smooth packets $f,\chi$ in opposite half-balls. With $U=0$, the first generator gives zero transition into the opposite side. In the second the half-balls belong to one chamber, whose Dirichlet heat kernel is strictly positive. If $\ip\chi{e^{-i\tau h/\hbar}f}=0$ for every $\tau\geq0$, reality extends it to negative $\tau$; uniqueness of the finite spectral measure's Fourier transform contradicts $\ip\chi{e^{-s h}f}>0$. At some finite slow time the position probability in the second half-ball is therefore positive, and strong convergence transfers the difference to actual small $\eps$. The initial packet avoids all faces and is a common physical preparation.
+\end{proof}
+The chambers number the acyclic orientations, $(-1)^n\chi_G(-1)$ for the chromatic polynomial; this is established graph-arrangement mathematics. The hard barriers are not an exact superselection law at finite $\eps$. The theorem does not extend the graph inverse claim to arbitrary finite contact coefficients or unlabelled readouts. Nor does strong convergence with bounded mean energy give convergence of energy expectations: choose normalized real smooth $f,\chi$ on disjoint supports away from all faces and take $f_N=\sqrt{1-N^{-2}}f+N^{-1}e^{iNy_i}\chi$. For $\eps_N\to0$ avoiding contact supports, $f_N\to f$, but the scaled energy tends to $q_\infty[f]+\kappa_i$. The first-order reading result is unaffected.
+
+\subsection{A finite-range pair: the first exchange scale}
+For a fixed nonzero even $V\geq0$ supported on $[-R,R]$, let $u_e,u_o$ solve $u''=Vu$ on $[0,R]$ with initial data $(1,0),(0,1)$. The zero-energy scattering lengths are $a_p=R-u_p(R)/u'_p(R)$, $p=e,o$. Positivity and the unit Wronskian give
+\begin{equation}
+ d=a_o-a_e={1\over u'_e(R)u'_o(R)}>0,\qquad 0<a_o<R.
+\end{equation}
+Indeed $Ru'_o(R)-u_o(R)=\int_0^R rV(r)u_o(r)\dd r>0$. Matching the outer sine solutions at wave number $k$ gives $a_p(k)=a_p+O(k^2)$ and actual transmission $|t(k)|^2=\sin^2(k[a_o(k)-a_e(k)])=d^2k^2+O(k^4)$. In the class with no common upper range bound, $(a_e,a_o)=(A,O)$ is realizable exactly iff $O>\max(0,A)$. For a square barrier $q^2$ on $[-R,R]$, $A=R-\coth(qR)/q$, $O=R-\tanh(qR)/q$. At fixed $A$ and $R>\max(A,0)$, $z=qR$ uniquely solves $\coth z/z=1-A/R$. The continuous $O(R)$ tends to $\max(0,A)$ as $R$ decreases to its lower endpoint and to infinity as $R\to\infty$ (then $z\tanh z\to1$). The finite-range oscillator setting is related to \cite{koscik}. The intermediate value theorem proves the claim, not an unrestricted independent effective parameter assumption at fixed range.
+
+For the distinct relative harmonic confinement $H=-\partial_r^2+V(r)+\eps^4r^2$, the limiting half-line Dirichlet oscillator has eigenpairs $(\lambda_n,\phi_n)$ with $\lambda_n=4n+3$ and $c_n=|\phi'_n(0)|^2$. Matching the actual decaying oscillator solution $w(\lambda,y)$ at $y=\eps R$ gives $w(\lambda,0)+\eps a_p w_y(\lambda,0)+O(\eps^2)=0$. The inner equation contains $\eps^4r^2-\eps^2\lambda$; its boundary ratio differs from the zero-energy value by $O(\eps^2)$. At a Dirichlet root, the Lagrange identity $\int w^2=-w_y(0)\partial_\lambda w(0)$ and the implicit function theorem give $\lambda_{p,n}(\eps)=\lambda_n+\eps a_p c_n+O(\eps^2)$. The trace argument and confining tail give convergence of the genuine normalized parity eigenfunctions to the half-line modes extended with their parity. A common right-side preparation $1_{y>0}\phi_n(y)$ is within $o(1)$ of their equal superposition, uniformly for all subsequent times by unitarity. Consequently the probability of reversed relative order at $t=s\eps^{-3}$ tends to $\sin^2(sc_nd/2)$. This demonstrates a longer exchange scale than the ordinary $\eps^{-2}$ motion; it is a fixed two-body result, not a many-body long-time generator.
+
+\section{Arbitrary finite matching of both scattering jets}\label{sec:jets}
+Now fix $R,L>0$ and the same even bounded nonzero repulsive scalar potential class. The physical box is $(-L/\eps,L/\eps)$ in relative coordinate $r$, with Dirichlet walls and no source after preparation. Under $y=\eps r$,
+\begin{equation}
+ H^X_\eps=\eps^2 K^X_\eps,\qquad K^X_\eps=-\partial_y^2+\eps^{-2}V_X(y/\eps),\quad X=A,B.
+\end{equation}
+The comparison budget is $q^A_\eps[\psi],q^B_\eps[\psi]\leq C$ for the normalized common $\psi$, hence physical energy at most $C\eps^2$ on each side. The relative coordinate may be a separately controlled system, or the center of mass prepared independently in a common state. We do not include its energy in this relative budget.
+
+Let $u_p(r,z)$ solve $u''=(V-z)u$ with the parity data above, and define the analytic boundary ratios near zero
+\begin{equation}
+ b_p(z)={u_p(R,z)\over u'_p(R,z)}=\sum_{j\geq0}b_{p,j}z^j.\label{eq:jet}
+\end{equation}
+Volterra iteration gives entire initial-value solutions in $z$; $u'_e(R,0)>0$, $u'_o(R,0)\geq1$ by positivity. There is no zero-energy resonance in this class. With the common outer sine phase, $\delta_p(k)=-kR+\arctan(kb_p(k^2))$. Thus if $d_{p,j}=b^B_{p,j}-b^A_{p,j}$ vanishes for $j<m$, the first scattering phase difference is $d_{p,m}k^{2m+1}+O(k^{2m+3})$. Both complex scattering eigenamplitudes are controlled, not just transmission probabilities. The free reference parity phase convention cancels in this comparison.
+
+\begin{theorem}[Local realizability]\label{th:realize}
+For each integer $m\ge0$, the map from $V$ to the $2m+2$ coefficients $b_{p,j}$, $p=e,o$, $0\le j\le m$, is locally onto near any strictly positive two-layer base $V_0=v_1$ on $(0,a)$ and $v_2$ on $(a,R)$ with $v_1\ne v_2$. Here local onto means a finite-dimensional real-analytic positive-potential perturbation family exists with invertible derivative. In particular one may match both parity jets through $m-1$ and the odd coefficient at $m$, and change the even coefficient at $m$ by a sufficiently small nonzero amount. The perturbed potentials are fixed independently of $\eps$.
+\end{theorem}
+\begin{proof}
+For a bounded real perturbation $h$, differentiation of the ODE with zero variation of initial data gives
+\begin{equation}
+ \delta b_p(z)=-\int_0^R h(r){u_p(r,z)^2\over u'_p(R,z)^2}\dd r.
+\end{equation}
+This follows by integrating the Wronskian of $u_p$ and its variation. Joint analyticity in finitely many bounded perturbation directions follows from the Volterra series. The gradients $f_{p,j}=-[z^j](u_p/u'_p(R,z))^2$ are linearly independent. To see this, write $\kappa_i(z)=\sqrt{v_i-z}$. On layer 1, $u_e=\cosh(\kappa_1r)$ and $u_o=\sinh(\kappa_1r)/\kappa_1$. On layer 2, $x=r-a$, $u_p=C_pe^{\kappa_2x}+D_pe^{-\kappa_2x}$, with at $z=0$
+\begin{align*}
+ C_e&=\tfrac12[\cosh(\kappa_1 a)+(\kappa_1/\kappa_2)\sinh(\kappa_1 a)],\\
+ C_o&=\tfrac12[\sinh(\kappa_1 a)/\kappa_1+\cosh(\kappa_1 a)/\kappa_2].
+\end{align*}
+On either layer each $f_{p,j}$ is a combination of polynomials of degree at most $j$ times $e^{\pm2\kappa_i x}$ and a constant. Its $e^{2\kappa_i x}x^j$ coefficient is $-(C_{p,i}/u'_p(R,0))^2(2\kappa_i'(0))^j/j!$, nonzero. The ratio $C_{e,1}/C_{o,1}=\kappa_1$, while $C_{e,2}/C_{o,2}\ne\kappa_1$: the difference after cross multiplication is proportional to $(1-\kappa_1/\kappa_2)(\cosh(\kappa_1a)-\sinh(\kappa_1a))$. Both ratios are positive. The normalizing denominators are the same across layers. In a vanishing linear combination take the highest index $j$ with a nonzero coefficient. Independence of exponential polynomials on each interval forces the two leading positive-exponential coefficients to vanish, two independent equations for the even and odd coefficients at $j$. Both must vanish, a contradiction. The same reasoning includes $j=0$.
+
+Take $h_i=\chi f_i$ where $\chi$ is smooth, positive in the two layer interiors and vanishes at their boundaries. The Jacobian is the positive definite Gram matrix $\int\chi f_i f_j$. Bounded perturbations preserve strict positivity locally. The inverse function theorem proves local onto; alternatively sufficiently fine step-function approximations to the directions preserve rank. Finite spectral inversion \cite{lowe} is a related but different data problem. This is not a uniform-in-$m$ lower bound on the size of the realizable neighbourhood.
+\end{proof}
+
+\section{The true spectral and temporal hierarchy}\label{sec:time}
+Let $\lambda_n=(n\pi/L)^2$, $n\geq1$, and $\chi_{p,n}$ denote the even/odd normalized extensions of $\phi_n=\sqrt{2/L}\sin(n\pi y/L)$ on $(0,L)$. By the collision form limit (or the same one-dimensional trace argument), the actual fixed parity eigenvalues and eigenfunctions of $K^X_\eps$ converge to these simple half-box eigenpairs. Choose signs consistently. The limit degeneracy between parities does not imply the finite-$\eps$ eigenvectors are identical between the models.
+
+The exact inner/outer matching condition for the finite physical spectrum is
+\begin{equation}
+ F_p^X(\lambda,\eps)=w(\lambda,\eps R)-\eps b^X_p(\eps^2\lambda)w_y(\lambda,\eps R)=0,
+ \quad w(\lambda,y)=\sin(\sqrt\lambda(L-y)).\label{eq:quant}
+\end{equation}
+At $(\lambda_n,0)$, $\partial_\lambda F=L\cos(n\pi)/(2\sqrt{\lambda_n})\ne0$, $w_y=-\sqrt{\lambda_n}\cos(n\pi)$. The implicit-function roots are the actual eigenvalues by the preceding convergence. For a pair matching all $j<m$, substitute the A root into the B equation and divide the difference by the limiting nonzero derivative. Multiplication by $\eps^2$ gives, for fixed $p,n$,
+\begin{equation}
+ E^B_{p,n}-E^A_{p,n}=\eps^{2m+3}g_{p,n}+O(\eps^{2m+4}),\qquad
+ g_{p,n}=-{2d_{p,m}\over L}\lambda_n^{m+1}.\label{eq:splitting}
+\end{equation}
+The remainder is for fixed modes, not uniform high-energy asymptotics. Equation \eqref{eq:quant} uses the full finite potential, not a truncated effective Hamiltonian integrated to very long time.
+
+\begin{theorem}[Uniform budget and critical comparison]\label{th:critical}
+Write $U_X(t)=e^{-itH^X_\eps}$ and $D\chi_{p,n}=g_{p,n}\chi_{p,n}$ with the self-adjoint diagonal domain $\sum |g_{p,n}|^2|c_{p,n}|^2<\infty$. For fixed $C,S<\infty$,
+\begin{equation}
+ \sup_{q_\eps^A[\psi]\leq C,\,\norm\psi=1}\sup_{|s|\leq S}
+ \norm{[U_A(s\eps^{-2m-3})^*U_B(s\eps^{-2m-3})-e^{-isD}]\psi}\longrightarrow0.\label{eq:relative}
+\end{equation}
+In particular for $T_\eps=o(\eps^{-2m-3})$, $\sup_{|t|\leq T_\eps}\norm{(U_B(t)-U_A(t))\psi}\to0$ uniformly on the joint mean-energy budget. If some $d_{p,m}\ne0$, there is a fixed common finite-budget preparation and a common calibrated time $t_\eps\sim s\eps^{-2m-3}$ at which the difference in the coarse position event $|y|<L/2$ tends in absolute value to $8/(3\pi)$.
+\end{theorem}
+\begin{proof}
+Project onto the actual A eigenvectors for $n\leq N$ of both parities. The tail norm is at most $\sqrt{2C/\lambda_{N+1}}$ at sufficiently small $\eps$. In each fixed A eigenvector $e^A$, replacing B evolution by $e^{-itE^B}e^A$ incurs at most $2\norm{e^A-e^B}$ for every time. After left multiplication by $U_A^*$, the residual phase converges uniformly in bounded $s$ by \eqref{eq:splitting}; $e^{-isD}e^A$ differs from $e^{-isg}e^A$ by at most $2\norm{e^A-\chi}$. Finite-dimensional Cauchy--Schwarz gives uniform convergence on the projected space. All unitaries have norm one, so the omitted error is bounded by twice the tail. Take $\eps\to0$ first and then $N\to\infty$. The subcritical statement follows by the same finite-mode estimate with $|t|\,|E^B-E^A|\to0$. The mathematical upper bound needs only A's budget; B's additional budget defines a physically common low-energy preparation.
+
+For the lower result choose a parity with $d_{p,m}\ne0$ and $\psi=(\chi_{p,1}+\chi_{p,2})/\sqrt2$. It has zero trace at the collision plane, and its scaled potential energy is $O(\eps)$, hence both budgets hold for a sufficiently large fixed $C$. Its difference from the corresponding actual two-mode superpositions tends to zero in norm, at all times by unitarity. Define $G_X=E^X_{p,2}-E^X_{p,1}$ and $b=-2d_{p,m}(\lambda_2^{m+1}-\lambda_1^{m+1})/L$. Then $G_B-G_A=b\eps^{2m+3}+O(\eps^{2m+4})$, $G_A\sim(\lambda_2-\lambda_1)\eps^2$. Set $s=\pi/|b|$ and take the nearest multiple of $2\pi/G_A$ to $s\eps^{-2m-3}$. The adjustment $O(\eps^{-2})$ is negligible on the target scale. A's relative phase is zero, B's tends to $\pi$ modulo $2\pi$. On $(0,L/2)$, $\int\phi_i^2=1/2$ for $i=1,2$, and $\int\phi_1\phi_2=4/(3\pi)$. The actual probabilities tend to $1/2\pm4/(3\pi)$. This is a common macroscopic position measurement, no resolution inside the microscopic potential.
+\end{proof}
+For the special pair in Theorem \ref{th:realize} with $m\geq1$, the odd $m$-coefficient matches and the even one differs. In a fixed $n$ doublet the A even--odd gap is asymptotically $2\lambda_n(b^A_{e,0}-b^A_{o,0})\eps^3/L>0$; its change is $2d_{e,m}\lambda_n^{m+1}\eps^{2m+3}/L$. The right-side preparation $1_{y>0}\phi_n(y)$ and calibration to the nearest A period to the half differential-phase time therefore give reversed-order probabilities tending to zero and one. Rounding now costs $O(\eps^{-3})$, negligible because $m\geq1$. The relative unitary in \eqref{eq:relative} is a comparison, not an implemented reverse-time echo. The same-parity and exchange protocols require absolute timing errors $o(\eps^{-2})$ and $o(\eps^{-3})$, respectively, to retain their designated phases, and coherence over the full observation time.
+
+\subsection{Optimal mean-energy discrimination at the critical scale}\label{sec:distance}
+The following result uses common pure state preparation and general bounded terminal measurements. It is not the optimum for the one fixed coarse position event. Let $C>\lambda_1$, $t=s\eps^{-2m-3}$ and $D_{\eps,C}(s)$ be the supremum, over both energy constraints, of the pure-state trace distance $\sqrt{1-|\ip{U_A(t)\psi}{U_B(t)\psi}|^2}$. Index parity and level together by $j$. Then
+\begin{equation}
+ D_C(s):=\lim_{\eps\to0}D_{\eps,C}(s)=
+ \max_{p_j\geq0,\ \sum p_j=1,\ \sum\lambda_jp_j\leq C}
+ \sqrt{1-\left|\sum_jp_je^{-isg_j}\right|^2}.\label{eq:dist}
+\end{equation}
+Indeed \eqref{eq:relative} replaces the overlap uniformly by $\ip\psi{e^{-isD}\psi}$. Near maximizers are compact in $L^2$ by the $H^1$ bound; the limit obeys the hard form energy bound by Mosco convergence. The weight set is compact in $\ell^1$ by its spectral tail estimate, so the maximum exists. Conversely finite-support weights approximate any admissible weights by moving their tails to a lowest mode, and mixing a small lowest-mode weight if necessary makes the budget strict. Their fixed common zero-trace wavefunctions have actual scaled forms tending to the hard form on both sides, proving the lower bound. Equal-prior single-shot success is $(1+D_C)/2$ (Helstrom discrimination).
+
+\begin{theorem}[Sharp small-$s$ law after the critical limit]\label{th:holder}
+Assume at least one $d_{p,m}\ne0$. Set $\alpha=1/(m+1)$, $A=\max_p|2d_{p,m}/L|$ and $M_\alpha=\max_{u>0}(1-\cos u)/u^\alpha$. In the order $\eps\to0$ first, then $s\to0$,
+\begin{equation}
+ D_C(s)^2\sim 2(C-\lambda_1)A^\alpha M_\alpha |s|^\alpha .\label{eq:holder}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Subtract a lowest-mode phase $g_0$, put $\theta_j=s(g_j-g_0)$ and use
+\[
+ 1-\left|\sum p_je^{-i\theta_j}\right|^2
+ =2\sum p_j(1-\cos\theta_j)-\left|\sum p_j(e^{-i\theta_j}-1)\right|^2.
+\]
+The finitely many lowest-energy terms are $O(s^2)$. The remaining contribution is bounded by $2(C-\lambda_1)R(s)$ with $R(s)=\sup_{\lambda_j>\lambda_1}(1-\cos\theta_j)/(\lambda_j-\lambda_1)$. For any finite energy cutoff the terms below it are $o(|s|^\alpha)$; above it use the definition of $M_\alpha$ and $|g_j-g_0|^\alpha/(\lambda_j-\lambda_1)\to |2d_{p,m}/L|^\alpha$. This bounds $\limsup R(s)/|s|^\alpha$ by $A^\alpha M_\alpha$. For a maximizing parity choose $n(s)$ nearest the solution $|s|A\lambda_n^{m+1}=u_*$, where $u_*$ maximizes the ratio. Since $\lambda_n\propto n^2$, the rounded phase tends in absolute value to $u_*$. The common superposition of that mode and the lowest reference mode with high-mode weight $w=(C-\lambda_1)/(\lambda_n-\lambda_1)$ uses the exact budget and has squared distance $2w(1-w)(1-\cos\theta_n)$. This attains the same constant. The maximum lies in $(0,\pi)$: beyond $\pi$ the ratio is at most $2/\pi^\alpha$, surpassed just below $\pi$; on $(0,\pi)$ the critical equation $u\cot(u/2)=\alpha$ has a unique solution.
+\end{proof}
+The optimal distance scales as $|s|^{1/(2m+2)}$, whereas on a fixed finite spectral support the bound is linear in $|s|$. The small high-energy weight is permitted by a mean budget, not by a strict spectral cutoff. The proof cannot exchange the two limits because \eqref{eq:splitting} was not uniform on growing mode indices. Neither arbitrary ancilla resources nor a controller's measurement energy are included. The critical generator and its constant specialize established energy-constrained discrimination ideas \cite{becker,bd} to the actual fixed-potential family.
+
+\subsection{Full-order equivalence and inverse uniqueness}
+For this fixed even scalar potential class, equality almost everywhere of $V_A,V_B$ is equivalent to equality of the full Taylor jet of either parity; equivalently to both full jets agreeing; equivalently to uniform common-budget free dynamical equivalence on every polynomial physical time window $|t|\leq\eps^{-K}$, for every $C,K<\infty$; and equivalently to equality asymptotically of the position probabilities in these windows for arbitrary common preparations (even just the event above). The nontrivial inverse spectral step is established Weyl/Borg--Marchenko uniqueness \cite{simon}. Indeed equality of the jet makes the meromorphic boundary ratio identical by analytic continuation. Under reflection $r\mapsto R-r$, $-1/b_p$ is the endpoint Weyl function on a fixed finite interval with known remote Neumann or Dirichlet condition. It determines the real bounded potential almost everywhere. If the potentials differ, at least one parity has a finite first unmatched Taylor index; Theorem \ref{th:critical} gives an order-one position difference in some polynomial window, contradicting equivalence. Equality of potentials trivially implies all the other statements. This is uniqueness, not uniform stable inversion from finite data, and it does not exclude structural equivalence of other models.
+
+\section{Exact structural equivalence and its finite-penalty failure}\label{sec:hard}
+\subsection{Hard-core graph statistics}
+Let $G=(V,E)$ be finite, connected, simple, with $n$ vertices, and fix particle number $k$. Compare exact hard-core bosons with spinless fermions in the same occupation basis, ordered by a fixed vertex order. The actual allowed Hamiltonians are
+\begin{equation}
+ H_X(t)=D(t,\{n_i\})+\sum_{\{i,j\}\in E}\left(J_{ij}(t)a_j^\dagger a_i+\overline{J_{ij}(t)}a_i^\dagger a_j\right).
+\end{equation}
+Common real diagonal $D$, common complex hopping (including Peierls phase), bounded piecewise continuous controls, occupation-state preparations and matched states, occupations and phase-derivative bond currents are allowed. There are no new edges, number-changing sources or statistics-dependent field measurements. For an allowed move $u\to v$ in a configuration $S$, $|S|=k$, the fermionic matrix element differs by $\sigma(S,S')=(-1)^{\#\{w\in S:\min(u,v)<w<\max(u,v)\}}$. The product on a closed configuration walk is the sign of its label permutation, by reordering the labels at each step.
+
+The configuration graph is connected: on a spanning tree, slide a particle or vacancy along a path to fix a leaf's target occupation, freeze it, and induct. If every closed walk has positive sign, a reference-to-configuration product $w(S)$ is path-independent and the diagonal unitary $W|S\rangle_B=w(S)|S\rangle_F$ intertwines every common Hamiltonian, occupation and current. This proves equality for all times and compositions of common controls and readouts, including feedback with these covariant quantities. Conversely an occupation-preserving common unitary is diagonal because the joint occupation eigenspaces are one-dimensional. Independent edge controls force each phase ratio to equal its sign, hence every closed product positive. This is a known signed-exterior-power balance criterion \cite{mallory,harrison}. For completeness its graph classification follows directly: $k=0,1,n$ are trivial; $k=n-1\geq2$ is balanced iff the graph is bipartite, since the vacancy walk's parity equals the permutation sign. For $2\leq k\leq n-2$, a degree-three vertex allows a Y exchange of two particles through two vacant sites in six moves with negative sign. Otherwise the graph is a path (order cannot change) or cycle (closed walks cyclically permute the order); a cycle is balanced exactly for odd $k$. For even $k$ a contiguous occupied block can be shifted around the cycle by $n$ moves producing a negative $k$-cycle. The classification is not an original graph theorem.
+
+\subsection{Sharp static position onset and local discrimination}
+Let $L_-$ be the minimum jump length of a negative closed walk based at $S_0$ (infinite if none), and $K_-=2\lceil L_-/2\rceil$. For real static hopping, all position probabilities from $S_0$ agree to Taylor orders strictly below $K_-$. To prove this, expand a probability as two paths from $S_0$ to the same destination, with possible diagonal stays. If their sign product is negative their concatenation, reversing the second path, is a negative closed walk; the sum of their Taylor orders is at least $L_-$. This holds for complex hopping too, without the even-order improvement. For real static Hamiltonians every position probability is even in time, proving the stronger bound.
+
+The bound is attained by the return event under all positive real hoppings and the common local potential $D=\lambda\sum_{i\notin S_0}n_i$ with $\lambda>0$. Let $\Delta\mu_j=\langle S_0,H_B^jS_0\rangle-\langle S_0,H_F^jS_0\rangle$. All path weights on the bosonic side are nonnegative; $\Delta\mu_j=0$ below $L_-$ and $\Delta\mu_{L_-}>0$. If $L_-$ is odd, insert a positive diagonal stay away from the root, giving $\Delta\mu_{L_-+1}>0$. Since the root diagonal is zero, the return probability has difference
+\begin{equation}
+ P_B(t)-P_F(t)=2(-1)^{K_-/2}{\Delta\mu_{K_-}\over K_-!}t^{K_-}+O(t^{K_-+2}).\label{eq:graphsharp}
+\end{equation}
+The only potentially different cross term at the first even order for odd $L_-$ contains $\mu_1=0$. For complex common magnetic phase the even-order statement about nonreturn events is false. On a triangle with two particles, ordered configurations $a=01,b=02,c=12$, take single-particle hop $0\to1$ equal to $i$, others $1$, zero diagonal. Then $H^B_{ba}=H^B_{ca}=1$, $H^B_{bc}=-i$ and the fermionic $H_{ca}$ changes sign. The cubic coefficient $\operatorname{Im}(\overline H_{ba}(H^2)_{ba})$ differs by $-2$; hence $P_B(a\to b)-P_F(a\to b)=-2t^3+O(t^5)$. The odd remainder follows by switching all signs on this unbalanced triangle, giving time reversal of the probability. Return probabilities remain even.
+
+Actual local pulses can perfectly distinguish every unbalanced sector when independent edges and a local phase are controllable. On the Y with centre 0, leaves 1,2,3, start at 12. Let $a=(1,0),b=(2,0),c=(0,3)$ and apply edge pulses of areas $(a,\pi/4)$, $(c,\pi/2)$, $(b,\pi/2)$, $(a,\pi/2)$, $(c,\pi/4)$. In the configuration cycle $12,02,23,03,13,01$, the first beam splitter makes two histories recombine at 01 or 13. The histories ending at 01 have one and five jumps, identical dynamical factors $(-i)^1=(-i)^5$, but a negative relative permutation. Thus the final 01 probabilities are one and zero respectively. Frozen spectators do not change that relative sign. For a cycle of length $q$ with even $r$ particles initially at $0,\ldots,r-1$, split at $(r-1,r)$, fully transfer along the empty arc $(r,r+1),\ldots,(q-2,q-1)$ and then along $(r-2,r-1),\ldots,(0,1)$. The stationary branch is unchanged. Apply the phase $e^{-i\varphi n_{q-1}}$ with $\varphi=-q\pi/2$ modulo $2\pi$, and split at $(q-1,0)$. The two paths returning to the root have zero and $q$ jumps, equal ordinary phase, and relative sign $(-1)^{r-1}$, giving exact discrimination for even $r$. A single vacancy on a nonbipartite graph uses an odd cycle with $r=q-1$. These cover the unbalanced cases by the classification. With hopping norm $J$, pulse duration scales as $J^{-1}$ and system switching work is $O(J)$ for a fixed finite protocol. This assumes other terms can be turned off and counts neither the control apparatus nor its clock. If the integrated norm perturbations of the ideal Hamiltonians are $\delta_B,\delta_F$, Duhamel gives actual discrimination-event difference at least $1-\delta_B^2-\delta_F^2$. These are operational refinements of established graph statistics and quantum-walk path expansions \cite{szigeti}.
+
+\subsection{Finite repulsion does not implement the exact constraint}
+In a separate model of ordinary bosons, take the open three-site chain with two particles and
+\begin{equation}
+ H_B=-J(b_2^\dagger b_1+b_3^\dagger b_2+\mathrm{h.c.})+\tfrac U2\sum_i n_i(n_i-1)-D n_2,
+ \quad U>0.
+\end{equation}
+The fermion model has the same hopping and scalar field, with no double occupancy. Take fixed $U$, $J\downarrow0$. Write $L=110,R=011,M=101$ and $P$ for their span. For $D=0$ the $P$ block is $J$ times the path hopping with eigenvalues $(-\sqrt2,0,\sqrt2)$; the other three genuine bosonic states have leading energy $U$. Their coupling through 200,020,002 gives second-order matrix $-(J^2/U)\begin{pmatrix}4&2&0\\2&4&0\\0&0&0\end{pmatrix}$ in $L,R,M$ order. The full Schur equation has inverse high block $U^{-1}I+O(J/U^2)$ on the low spectral window. The actual low eigenvalues are therefore
+\[
+ J(-\sqrt2,0,\sqrt2)-(J^2/U)(3,2,3)+O(J^3/U^2),
+\]
+with corresponding eigenvector errors $O(J/U)$ from the simple first-order spectrum; the true low projector differs from $P$ by $O(J/U)$. For a common normalized $P$ preparation, the exact two evolutions differ in norm by at most $C(J/U+T J^2/U)$ on $|t|\leq T$. The physical double-occupation probability stays $O((J/U)^2)$ for all times by the invariant true spectral projector. Yet for initial $L$ take the nearest multiple of $2\pi/(\sqrt2J)$ to $\pi U/J^2$. The fermion returns exactly; the symmetric boson eigenbranches acquire a relative phase $\pi+o(1)$ to the antisymmetric branch, giving transfer to $R$ with probability tending to one. This uses actual eigenvalues; higher terms accumulated at this time give $O(J/U)$ phase error.
+
+For a stronger mean-energy restriction fix $0<D<U$. The two lowest unperturbed modes $L,R$ have energy $-D$ and gaps $D,U\pm D$ to the other states. The complete second-order Schur matrices are
+\begin{align}
+ H_{F,\mathrm{eff}}&=-DI-J^2D^{-1}(I+\sigma_x)+O(J^3),\\
+ H_{B,\mathrm{eff}}&=-DI-J^2[(D^{-1}+2/(U-D))(I+\sigma_x)+2/(U+D)I]+O(J^3).
+\end{align}
+The common $M$ path gives $D^{-1}$; 020 adds $2/(U-D)$ and outer double occupancies add the diagonal term. Reflection makes the actual low modes converge to $(L\pm R)/\sqrt2$, errors $O(J)$, and actual splittings $2J^2B_X+O(J^3)$ with $B_F=1/D$, $B_B=1/D+2/(U-D)$. Thus $P_X(R;s/J^2)\to\sin^2(B_Xs)$. Starting from the very same $L$, mean energy relative to either ground state is $O(J^2)$ and probability outside $\operatorname{span}(L,R)$ is $O(J^2)$ uniformly in time. At $U=3D$, $s=\pi D/2$, fermion transfer tends to one and boson transfer to zero. The state need not have strict low-band spectral support. These virtual-hopping corrections use standard perturbation theory; their role here is to distinguish permanent structural equality from an energy-suppressed approximation with a genuine long-time counterexample.
+
+\section{Evidence and scientific scope}
+The companion evidence preserves the original high-precision finite-jet and position checks for orders $0$--$3$ and executable checkers. For instance the base potential on $[0,2]$ has levels 2 and 5 on the two unit intervals, $L=1$. At $\eps=.002$, the ratios of the actual even energy difference to the first asymptotic term for $m=0,1,2,3$ are approximately $1.0094,1.0154,1.0217,1.0280$. The original $m=3$ exchange witness needs a time of about $4.12\times10^{31}$ in those physical units; this illustrates the severe timing/coherence contract rather than practical accessibility. The position calculation uses exact matching eigenfunctions and a norm estimate of the omitted spectral weight. The independent critical-constant and graph/magnetic checks are included with current run logs. The finite numerical tests are neither interval-certified continuum proofs nor experimental data. The arguments above provide the analytic statements; the repository evidence gives representative checks and reproducible source.
+
+The finite-particle theorem cannot be used at growing particle number without new estimates. The scalar-potential full-order classification cannot be transferred to multichannel or gauge-equivalent Hamiltonians. The hard-core and finite-$U$ results use a different discrete contract; the finite-gap exit is not a fixed-potential dilute limit. Classical material homogenization and adiabatic geometric effects in earlier LEQ work are not needed for these main proofs and are not claimed here. The exact-clock interpretation is essential; no additional timing-mixture theorem is asserted. The principal results are the finite positive-potential realizability of the two jets, their uniform and sharp physically read time hierarchy including the critical mean-budget constant, and the explicit distinction between exact structural and long-lived approximate equivalence.
+\begin{thebibliography}{99}
+\bibitem{golovaty} Y. Golovaty and R. Hryniv, Norm resolvent convergence of singularly scaled Schr\"odinger operators and $\delta'$-potentials, Proc. Roy. Soc. Edinburgh A 143 (2013), \href{https://doi.org/10.1017/S0308210512000194}{doi:10.1017/S0308210512000194}.
+\bibitem{agerskov} J. Agerskov, R. Reuvers and J. P. Solovej, Ground state energy of dilute Bose gases in 1D, Commun. Math. Phys. (2025), \href{https://doi.org/10.1007/s00220-024-05193-2}{doi:10.1007/s00220-024-05193-2}.
+\bibitem{koscik} P. Ko\'scik and T. Sowi\'nski, Exactly solvable model of two trapped quantum particles interacting via finite-range soft-core interactions, Sci. Rep. 8, 48 (2018), \href{https://doi.org/10.1038/s41598-017-18505-5}{doi:10.1038/s41598-017-18505-5}.
+\bibitem{simon} B. Simon, A new approach to inverse spectral theory, I. Fundamental formalism, Ann. Math. 150, 1029--1057 (1999), \href{https://doi.org/10.2307/121061}{doi:10.2307/121061}.
+\bibitem{lowe} B. Lowe, M. Pilant and W. Rundell, The recovery of potentials from finite spectral data, SIAM J. Math. Anal. (1992), \href{https://doi.org/10.1137/0523023}{doi:10.1137/0523023}.
+\bibitem{bd} S. Becker and N. Datta, Convergence rates for quantum evolution and entropic continuity bounds in infinite dimensions, Commun. Math. Phys. (2020), \href{https://doi.org/10.1007/s00220-019-03594-2}{doi:10.1007/s00220-019-03594-2}.
+\bibitem{becker} S. Becker, N. Datta, L. Lami and C. Rouz\'e, Energy-constrained discrimination of unitaries, quantum speed limits, and a Gaussian Solovay--Kitaev theorem, Phys. Rev. Lett. 126, 190504 (2021).
+\bibitem{mallory} D. Mallory, A. Raz, C. Tamon and T. Zaslavsky, Which exterior powers are balanced?, Electron. J. Combin. 20(2), P43 (2013), \href{https://doi.org/10.37236/3033}{doi:10.37236/3033}.
+\bibitem{harrison} J. M. Harrison et al., Quantum statistics on graphs, Proc. Roy. Soc. A (2011), \href{https://doi.org/10.1098/rspa.2010.0254}{doi:10.1098/rspa.2010.0254}; $n$-particle quantum statistics on graphs, Commun. Math. Phys. (2014), \href{https://doi.org/10.1007/s00220-014-2091-0}{doi:10.1007/s00220-014-2091-0}.
+\bibitem{szigeti} B. Szigeti et al., Short-time behavior of continuous-time quantum walks, \href{https://arxiv.org/abs/1905.03914}{arXiv:1905.03914} (2019).
+\end{thebibliography}
+\end{document}

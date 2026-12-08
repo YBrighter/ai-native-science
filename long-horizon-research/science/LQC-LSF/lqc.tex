@@ -1,0 +1,224 @@
+\section{Part I: statement of the problem and results}\label{sec:lqc-summary}
+We count the total free carrier-field energy at the end of sending, in infinite space above vacuum. For $K$ unknown qubits, a converse is allowed to use the mean energy of the uniformly distributed $2^K$ basis inputs, while a construction bounds the worst input energy including entangled inputs. We distinguish local algebraic operations (A), finite controlled linear Weyl circuits (W), and smooth external-background field--field scattering with local logic adapters (D). In D, $E_C$ is the carrier energy and $E_{\rm tot}=E_C+E_P$ includes the outgoing sending probe. No bound includes all receiver operations, external background production, instantaneous power, or autonomous logic control. All sending is normal, deterministic, and supported in a bounded double cone; after sending the carrier propagates freely to the specified receiver. No side channel, feedback or postselection of messages is allowed. Shared entanglement, when used, is normal, initially message-independent and independent of the pure carrier vacuum.
+
+Our main claims, identified for independent citation within this part, are the following.
+\begin{itemize}
+\item \textbf{LQC-E:} The maximum whole-field entropy on $\Sset_R(E)$ is attained and of sharp order $(RE)^{3/4}$ for large $RE$. The maximizing state is unique, uses all its budget, and is faithful for $E>0$. A common compact-resolvent auxiliary energy and a uniform continuity modulus are available.
+\item \textbf{LQC-C:} A nuclearity bound on equiprobable message success holds even with arbitrary normal shared entanglement. With complete propagated canonical support, exact algebraic transfer of $K$ qubits has $RE_{\min}=\Theta(K^{4/3})$.
+\item \textbf{LQC-G:} Strictly separated double cones have trivial common real solution subspace. For every finite $E$, their normal communication has a strictly positive error floor uniform over shared auxiliary dimension; exact transfer is excluded even without an energy bound.
+\item \textbf{LQC-P:} In a fixed strictly separated aperture with an open light-ray connection, the energy exponent is nevertheless attained at positive error, including $\delta(K)\geq e^{-aK^\beta}$ for fixed $a>0$, $\beta<1/3$. Two smooth scattering operations retain this result with $E_{\rm tot}$ counted.
+\end{itemize}
+The proofs follow. Additional limited-control, spectral-tail, and vacuum-boundary results are in Appendix~\ref{app:other}. Part I does not assert a common lower bound for the optimal precision scaling or any result at boundary tangency.
+
+\section{Nuclearity, success probability, and compactness}\label{sec:nuclear}
+We use the established Buchholz--Wichmann type nuclearity estimate for the free massless scalar double cone \cite{bdl,bj}:
+\begin{equation}\label{eq:nuc}
+ \Theta_b(X)=e^{-bH}X\Omega,\quad \nu_R(b)=\norm{\Theta_b}_{1},\qquad
+ \log\nu_R(b)\le C(R/b)^3 \quad (0<b/R\le b_0).
+\end{equation}
+The norm is the Banach nuclear norm. In particular this is not a global Gibbs trace. The conformal estimate with fixed nested-region ratios bounds the nuclearity by the conformal heat trace at parameter comparable to $b/R$ \cite[Secs.~6, 8]{bdl}. The scalar one-particle heat trace is $\sum_{n\ge1}n^2 e^{-sn}=O(s^{-3})$; the bosonic log trace is its sum at $ms$ with weights $1/m$, hence also $O(s^{-3})$. These phase-space results are mature inputs. Below we explicitly use the ordinary nuclear decomposition, not an assumption of complete nuclearity.
+
+\begin{theorem}[LQC-C1: operational nuclearity]\label{thm:success}
+For $M$ equiprobable classical messages encoded by local normal deterministic operations, mean carrier energy $E$, and any normal message-independent shared auxiliary entanglement, the success probability $p_s$ of any decoding measurement (even global) obeys, for $b,\Lambda>0$,
+\begin{equation}\label{eq:success}
+ \sqrt{p_s}\le \sqrt{E/\Lambda}+\frac{e^{b\Lambda}\nu_R(b)}{\sqrt M}.
+\end{equation}
+For fixed $p_s\ge p_0>0$ this implies $\log M\le C_{p_0}[1+(RE)^{3/4}]$. For unknown $K$-qubit transmission with $\delta\le\delta_0<1$, it gives $RE\ge c_{\delta_0}K^{4/3}$ at sufficiently large $K$. If $RE=o(K^{4/3})$, basis-message success tends to zero.
+\end{theorem}
+\begin{proof}
+Use a nuclear expansion $\Theta_b=\sum_l\varphi_l\otimes\xi_l$ with $\sum_l\norm{\varphi_l}\norm{\xi_l}<\infty$. Let $P_\Lambda=1_{[0,\Lambda]}(H)$ and $L=e^{bH}P_\Lambda$. Purify the shared resource as $\eta\in S\otimes D$ with Bob's state $\tau$. The message-$j$ encoding is a local isometry $V_j:\F\otimes S\to\F\otimes G_j$ with matrix entries in $\A$ (the case without auxiliaries is a local Kraus column). Write $\Psi_j=(V_j\otimes I)(\Omega\otimes\eta)$. The POVM effects $D_j$ act on field and Bob. The square root of $Mp_s$ is the Hilbert direct-sum norm of $(\sqrt{D_j}\Psi_j)_j$. The contribution above $\Lambda$ is bounded by $\sqrt{ME/\Lambda}$ via the energy spectral projection and $D_j\le I$.
+
+The low-energy vector equals $\sum_l L\xi_l\otimes (T_{jl}\otimes I)\eta$, where $T_{jl}$ has entries $\varphi_l((V_j)_{ab})$. Taking arbitrary unit auxiliary matrix slices gives $\norm{T_{jl}}\le\norm{\varphi_l}$, since every corresponding slice of the isometry has norm at most one. The Bob reduction $\tau_{jl}$ of $(T_{jl}\otimes I)\eta$ satisfies $\tau_{jl}\le\norm{\varphi_l}^2\tau$ in operator order. Therefore
+\[
+ \sum_j\Tr D_j\bigl(|L\xi_l\rangle\langle L\xi_l|\otimes\tau_{jl}\bigr)
+ \le \norm{\varphi_l}^2\norm{L\xi_l}^2,
+\]
+using $\sum_j D_j\le I$. Triangle inequality over the nuclear index and the high-energy estimate give \eqref{eq:success} upon taking the infimum of the nuclear norm. Infinite normal auxiliary systems follow by vector slices and finite-support limits of the shared purification; the nuclear expansion is absolutely norm summable. No finite auxiliary entropy is assumed. At $E=0$ the pure carrier vacuum cannot correlate with Bob, so $p_s\le1/M$.
+
+If $E>0$ take $\Lambda=4E/p_0$ and optimize $b/R$ of order $(RE)^{-1/4}$ at large $RE$ (use fixed small $b/R$ for bounded $RE$). The basis test gives $M=2^K$, $p_s\ge1-\delta$. Superdense encoding could use $M=4^K$ with extra Bell pairs, with the same mean input; it changes no exponent. Finally let $m=\log M$ and choose $R\Lambda=a m^{4/3}$, $b/R$ of order $(R\Lambda)^{-1/4}$, with $a>0$ sufficiently small. Then $b\Lambda+\log\nu_R(b)\le m/4$, so $p_s\le(\sqrt{RE/(am^{4/3})}+e^{-m/4})^2$. This is not a strong converse at every fixed coefficient of the mean-energy budget.
+\end{proof}
+
+\begin{lemma}[Normal preparation and uniform projection]\label{lem:compact}
+Every $\rho\in\Sset_R$ has the form $\rho=\sum_a |K_a\Omega\rangle\langle K_a\Omega|$ with $K_a\in\A$, $\sum K_a^*K_a=I$ strongly. Conversely each such output belongs to $\Sset_R$. Given $b,\Lambda>0$, there are projections $Q_m\le P_\Lambda$ of rank at most $m$, independent of the output and any reference, satisfying
+\begin{equation}\label{eq:projection}
+ \Tr\rho(I-Q_m)\le \Tr\rho 1_{H>\Lambda}+\frac{4\nu_R(b)^2e^{2b\Lambda}}{m+1}.
+\end{equation}
+In particular $\Sset_R(E)$ is trace-norm compact at every finite $E$.
+\end{lemma}
+\begin{proof}
+For the reverse preparation implication, purify $\rho$ to $\Xi\in\F\otimes\K$. On the dense set $\A'\Omega$ define $V X'\Omega=(X'\otimes I)\Xi$. Exterior equality makes $V$ isometric; Reeh--Schlieder gives density. The extension intertwines $\A'$, so its auxiliary components are the claimed $K_a$. The forward implication is immediate by commutation and column normalization. Haag duality here can be seen from CCR symplectic complement: orthogonality to all exterior Cauchy tests means support in the closed ball; inward dilation followed by mollification approximates such data in the homogeneous half-order Sobolev spaces by strict interior tests. The CCR commutant theorem \cite{araki} then identifies the algebra. $\Sset_R(E)$ is closed by equality of bounded expectations and lower semicontinuity of energy.
+
+Normalize the nuclear decomposition to $\sum_l a_l g_l\otimes\eta_l$, $a_l\ge0$, $\norm{g_l}=\norm{\eta_l}=1$, $\nu'=\sum a_l\le2\nu_R(b)$. From the Kraus column norm, $\sum_a|g_l(K_a)|^2\le1$. Define $T e_l=\sqrt{a_l}L\eta_l$ for the nuclear index space. Then $\norm T_{\HS}^2\le\nu'e^{2b\Lambda}$ and the low-energy purification is $(T\otimes I)\zeta$ with $\norm\zeta^2\le\nu'$. Take the top $m$ directions of $TT^*$ as $Q_m$; the discarded operator norm squared is at most $\norm T_{\HS}^2/(m+1)$. The high and low energy omissions are orthogonal, proving \eqref{eq:projection}. For every $\rho$ the first term is at most $E/\Lambda$, so one can choose $\Lambda$ and then $m$ for uniformly small omission. The gentle projection estimate $\norm{\rho-Q_m\rho Q_m}_1\le2\sqrt{\Tr\rho(I-Q_m)}$ gives total boundedness, and closedness gives compactness. The same omission bound holds on the field marginal of every joint state.
+\end{proof}
+
+\section{Whole-field entropy with exactly vacuum exterior}\label{sec:entropy}
+\begin{theorem}[LQC-E: maximum entropy]\label{thm:entropy}
+Let $F_R(E)=\sup_{\Sset_R(E)}S(\rho)$, where $S=-\Tr\rho\log\rho$ is the entropy of the \emph{whole} field. At every finite $E$ the supremum is a maximum, and entropy is continuous on $\Sset_R(E)$. At large $x=RE$,
+\begin{equation}\label{eq:ent}
+ F_R(E)=\Theta(x^{3/4}),\qquad F_R(E)=F_1(x).
+\end{equation}
+It is continuous, strictly increasing, strictly concave, vanishes at $E=0$, and has a unique maximizer $\rho_E$ of energy exactly $E$ (thus also the maximizer at equality). The maximizing state is rotationally invariant. For $E>0$ and any supergradient $\lambda$ of $F_R$ at $E$, $\lambda>0$, and every finite-energy $\sigma\in\Sset_R$ of energy $e$ satisfies
+\begin{equation}\label{eq:entropy-gap}
+ D(\sigma\|\rho_E)\le F_R(E)-S(\sigma)+\lambda(e-E).
+\end{equation}
+In particular $\rho_E$ is faithful, and for $e\le E$ the entropy gap is at least $\norm{\sigma-\rho_E}_1^2/2$.
+\end{theorem}
+\begin{proof}
+Let $\lambda_i(\rho)$ be the decreasing eigenvalues. By Ky Fan's principle, \eqref{eq:projection} controls $\sum_{i>m}\lambda_i$. Put $\alpha=3/4$. Optimizing $b/R$ at order $(R\Lambda)^{-1/4}$ bounds the second term in \eqref{eq:projection} by $\exp[C(R\Lambda)^\alpha]/(m+1)$. For $t\ge t_0$, take $m=\lfloor e^t\rfloor$ and $R\Lambda$ a sufficiently small constant times $t^{1/\alpha}$. Then
+\begin{equation}\label{eq:tail}
+ \sum_{\log i>t}\lambda_i\le\min\{1,Cx t^{-1/\alpha}+Ce^{-t/2}\}.
+\end{equation}
+Integrating this tail from $0$ to infinity, splitting at order $\max(1,x^\alpha)$, gives $\sum_i\lambda_i\log i\le C(1+x^\alpha)$. Discrete Gibbs inequality against $q_i=i^{-2}/\zeta(2)$ gives $S(\rho)\le\log\zeta(2)+2\sum_i\lambda_i\log i$. For $\tau_m=\sum_{i>m}\lambda_i$, apply the same comparison to the normalized tail; the entropy beyond $m$ is bounded by
+\[
+ -\tau_m\log\tau_m+\tau_m\log\zeta(2)+2\sum_{i>m}\lambda_i\log i.
+\]
+The last sum tends uniformly to zero at fixed $E$ by \eqref{eq:tail}, since $1/\alpha>1$. Ordered eigenvalues vary continuously in trace norm. Thus finite spectral entropy sums converge uniformly to $S$, and compactness gives attainment. At $E\downarrow0$, compactness in a fixed larger budget forces all limit states to be the pure vacuum, hence the maximum tends to zero.
+
+For the lower bound use the $K$ exact local logical bits of Theorem~\ref{thm:exact}: their $2^K$ basis states occupy orthogonal whole-field supports and have energy at most $CK^{4/3}/R$. Their equally weighted mixture has entropy at least $K\log2$. Choosing $K$ of order $x^{3/4}$ proves \eqref{eq:ent}. Massless dilation is a one-particle unitary transporting the local class to radius one and multiplying energy by $R$; it preserves entropy.
+
+Convexity of the feasible class and linearity of energy give concavity and monotonicity of $F_R$. A flat interval would, by concavity and monotonicity, force it to be bounded above, contrary to \eqref{eq:ent}. Thus $F_R$ is strictly increasing, and an optimizer must use all of $E$. If two distinct states maximize at the same $E$, their average $m$ has strictly greater entropy by the identity $S(m)-[S(\rho)+S(\sigma)]/2=[D(\rho\|m)+D(\sigma\|m)]/2>0$. The identity applies because all three entropies are finite. Hence the optimizer is unique. Mixtures of different-energy maximizers give strict concavity. Finiteness and concavity imply continuity on the interior; continuity at zero was shown above. Rotational invariance follows from uniqueness.
+
+At $E>0$ a finite supporting slope $\lambda$ exists and must be positive by unbounded growth. Thus $\rho_E$ maximizes $S-\lambda\Tr H\rho$ over finite-energy exterior-vacuum states. For $m_t=(1-t)\rho_E+t\sigma$, optimality and the mixture entropy identity give
+\[
+ (1-t)D(\rho_E\|m_t)+tD(\sigma\|m_t)
+ \le t[F_R(E)-S(\sigma)+\lambda(e-E)].
+\]
+Discard the first term, divide by $t$, and use lower semicontinuity as $t\downarrow0$ to obtain \eqref{eq:entropy-gap}. Pinsker's inequality gives the stated gap. Every smooth strict local Weyl vacuum vector has finite energy and is in the feasible class at its own energy; by \eqref{eq:entropy-gap} it lies in the support of $\rho_E$. Such vectors linearly span a dense subspace by Reeh--Schlieder. Hence $\rho_E$ is faithful. We do not assert differentiability of $F_R$, a closed form for $\rho_E$, or a global Gibbs state of $H$.
+\end{proof}
+
+\begin{corollary}[Common auxiliary energy and continuity]\label{cor:effective}
+There is a nonnegative compact-resolvent operator $G$ on the whole Fock space (not the physical Hamiltonian), depending on the sending region, with
+\[
+ \Tr\rho G\le2RE+C_0,\qquad \log\operatorname{rank}1_{[0,g]}(G)\le C_1(1+g)^{3/4}
+\]
+for all finite-energy $\rho\in\Sset_R$. At fixed budget $x=RE$, for $\epsilon=\Dtr(\rho,\sigma)\le1/2$,
+\begin{equation}\label{eq:continuity}
+ |S(\rho)-S(\sigma)|\le C(1+x)^{3/4}\epsilon^{1/4}+h_2(\epsilon),
+\end{equation}
+with binary entropy in nats.
+\end{corollary}
+\begin{proof}
+Let $z_n=2^nz_0$ with $z_0$ large. In \eqref{eq:projection} use $R\Lambda=z_n$, optimal $b$, and $m_n=\lceil\exp(C_2z_n^{3/4})\rceil$ so the low-energy omission is at most $e^{-c z_n^{3/4}}$. Join the first $n+1$ projections and the vacuum into $J_n$; these are nested, contained in $1_{RH\le z_n}$ and have rank at most $\exp(C_3 z_n^{3/4})$. For each finite-energy output their increasing union supports that state, since the omission is bounded by its true high-energy tail plus the stated exponential. This union is dense on the full Fock space by the local Weyl vectors. Set $G=\sum_{n\ge0}(z_{n+1}-z_n)(I-J_n)$ by its diagonal spectral decomposition. Its eigenvalue on $J_j-J_{j-1}$ is $z_j-z_0$, and the rank count follows. Integrating the pointwise inequality $\sum_{z_n<y}(z_{n+1}-z_n)\le2y$ against the physical energy spectral measure and summing the exponential omissions proves the expectation bound. No commutation of $G$ with $H$ is used.
+
+For continuity merge the decreasing eigenvalue tail beyond $m$ into one probability. Their total variation distance is at most $\epsilon$ by the trace-norm eigenvalue perturbation inequality. Finite-dimensional Fannes--Audenaert gives the entropy difference of merged distributions at most $\epsilon\log m+h_2(\epsilon)$. The entropy lost by merging is the tail mass times its conditional entropy; comparison with $q_i$ bounds it by $Cxt^{1-1/\alpha}+C(1+t)e^{-t/2}$ for $t=\log m\ge t_0$, using \eqref{eq:tail} and layer integration. Choose $t$ of order $[(1+x)/\epsilon]^\alpha$ for \eqref{eq:continuity}. The modulus is not claimed optimal.
+\end{proof}
+
+The low-energy behavior cannot be a universal linear entropy bound: a mixture with weight $p$ of one nontrivial local coherent vector of energy $e_0$ and vacuum has smaller nonzero eigenvalue $\tfrac12(1-\sqrt{1-4p(1-p)(1-u)})$ with $u$ its vacuum overlap squared. Its energy is $pe_0$, entropy asymptotic to $(1-u)p\log(1/p)$. This example and the radiative exponent have Page/Olum antecedents \cite{page,olum1,olum2}. The contribution here is the continuum sharp order, compactness and variational structure, not the discovery of the exponent, of the problem, or of the low-energy violation. Relative-entropy versions of entropy bounds, e.g. \cite{casini}, are different. For arbitrary prior classical messages, Holevo information is at most $S(\bar\rho)$, or at most $2S(\bar\rho)$ when Bob has a common normal auxiliary marginal: $I(M:FD)=I(M:F|D)\le2S(F)$ by conditional-entropy inequalities (finite-entropy field marginal, with normal auxiliary limits). Thus accessible information also obeys the $O(1+x^{3/4})$ bound, separately from the single-shot success result.
+
+\section{Complete propagation support: exact transfer}\label{sec:exact}
+\begin{theorem}[LQC-C2: exact algebraic capacity]\label{thm:exact}
+If the receiver can access the actual propagated canonical modes of the sender, $K$ unknown qubits can be transmitted exactly by local algebraic operations with worst-input $E_C\le CK^{4/3}/R$. Consequently the optimal mean-energy and worst-energy orders both match Theorem~\ref{thm:success}, uniformly at fixed $\delta_0<1$ including zero error.
+\end{theorem}
+\begin{proof}
+Pack $K$ buffered balls of radius $r\asymp RK^{-1/3}$ inside the sender. On each choose real smooth strict local tests $F_i,G_i$ with $\int F_iG_i=1$, $Q_i=\phi(F_i)$, $P_i=\pi(G_i)$, and $b_i=(Q_i+iP_i)/\sqrt2$. These are exact independent canonical pairs (not independent vacuum states). The regular CCR representation of finitely many modes has the oscillator factor with multiplicity. Decompose oscillator number $2l+s$ into a parity qubit $s$ and a gauge index $l\ge0$. Matrix units $e_{as}=\sum_l |2l+a\rangle\langle2l+s|$ converge strongly and are in the local factor. The self-adjoint unitary $W_i$ swaps the input qubit with this parity factor. It changes oscillator number by at most one, moves the initial local qubit and its correlations to the sending register, and installs the unknown qubit exactly, without requiring a pure local vacuum. The receiver performs the inverse swap on the same propagated CCR, exactly returning the input including an independent reference.
+
+For the energy use $H$ rather than oscillator number. Write $q_i(k)=[a(k),Q_i]$, $p_i(k)=[a(k),P_i]$. The identity for $a(k)\prod W_i$ on initial vacuum and input registers is the sum of $-ip_i(k)[Q_i,W_i]$ and $iq_i(k)[P_i,W_i]$ acting on the initial vector with the other commuting swaps. It follows by the CCR symplectic decomposition of the annihilation kernel; the complementary term commutes with the swaps and kills vacuum. The relevant weighted Grams are
+\[
+ \int\omega\overline q_i q_j=\tfrac12\int F_iF_j,\qquad
+ \int\omega\overline p_i p_j=\tfrac12\int\nabla G_i\cdot\nabla G_j.
+\]
+They are separately diagonal by disjoint support, not necessarily across the two families. Let $\nu_i=\langle b_i^\dagger b_i\rangle_\Omega$. Since $Q_i^2+P_i^2=2b_i^\dagger b_i+1$ and $|\Delta n_i|\le1$, the sum of the two squared commutator-vector norms is at most $(\sqrt{2\nu_i+3}+\sqrt{2\nu_i+1})^2$. Use $F_r(x)=r^{-2}F(x/r)$ and $G_r(x)=r^{-1}G(x/r)$ with translation; $\nu_i$ is unchanged, and each Gram weight is $O(1/r)$. The energy quadratic form $\int\omega\norm{a(k)\Psi}^2\dd^3k$ is bounded by summing the two Gram estimates with triangle inequality, so $E_C\le CK/r$. For domain justification the finitely many one-particle test columns span a finite subspace in $\operatorname{Dom}\sqrt\omega$; a finite-mode symplectic completion has vacuum with finite number moments, and the bounded parity swaps change total completed oscillator number by at most $K$. In this finite subspace finite number controls the energy form. Thus the commutator calculation is justified by number cutoffs and their form limits; the estimate does not depend on a uniform completion norm. The construction is valid on all logical inputs and references, so its worst energy is the asserted bound. Together with the mean-energy converse this proves both matching orders.
+\end{proof}
+
+Complete support is a substantive geometry condition: e.g. a region containing the evolved shell with a time-slice buffer, not a free assumption of collection at a small distant detector. The parity encoding and bosonic logic have prior quantum-information antecedents; the point is the exact local support and the true energy form, not a new logical gate. A model of finitely many Weyl gates has a different exact-control limitation (Appendix~\ref{app:other}).
+
+\section{Strictly separated apertures and a uniform error floor}\label{sec:geometry}
+Let the receiver double cone have center $(T,x_B)$, radius $R_B$, with $T>0$, $d=|x_B|$, $s=R+R_B$. Let $\B$ be its algebra. Strict disjointness of the closed double cones is $T+d>s$; an internal light-ray connection is $|T-d|<s$. The results below require the first inequality. Positive high-frequency examples require both. For $|T-d|>s$, strong Huygens propagation gives commuting sending and receiving Weyls and no signal; the tangent limiting geometry is not treated here.
+\begin{lemma}[Geometry and nonzero products]\label{lem:intersection}
+If $T+d>s$, then $\A\cap\B=\C I$. Moreover $YX\ne0$ for all nonzero $X\in\A$, $Y\in\B$.
+\end{lemma}
+\begin{proof}
+The closed real Cauchy subspaces, in $\dot H^{1/2}\oplus\dot H^{-1/2}$, have data supported in their respective closed balls at times $0,T$. A common mode has both support properties. Apply the spatial Radon transform in direction $n$ to the real solution to obtain the one-dimensional wave $v(t,u)$; compact support at fixed times makes the distributional transform well-defined. The derivative $w=\partial_t v-\partial_u v$ is translated by $+T$. On an open set of directions $|T-n\cdot x_B|>s$, its translated support interval is disjoint from the receiving interval; hence it vanishes. Fourier slicing gives $\widehat p(\xi n)-i\xi\widehat q(\xi n)=0$. For positive and negative $\xi$ this yields respectively $\widehat p(k)\mp i|k|\widehat q(k)=0$ on nonempty open cones. The Fourier transforms of compactly supported distributions are real analytic; both equations extend on connected $\R^3\setminus\{0\}$. Hence both data vanish. Multiplication by $i$ in \eqref{eq:phase} preserves this zero intersection. The CCR lattice theorem \cite{araki} gives $\A\cap\B=\C I$.
+
+This intersection alone is not a no-zero-product theorem for arbitrary algebras. If $YX=0$, let $P$ be the support projection of $Y^*Y$ in $\B$. Then $PX=0$. Every Weyl in the symplectic complement of the sending space is in $\A'$ and normalizes $\B$ by scalar Weyl phases. Its conjugates of $P$ all kill $X$. Their join is nonzero, belongs to $\B$, and commutes with the generating Weyls of $\A'$; it is thus in $\A\cap\B$. The join must be $I$, forcing $X=0$, a contradiction.
+\end{proof}
+\begin{theorem}[LQC-G: exact and finite-energy obstruction]\label{thm:floor}
+For $T+d>s$, every deterministic normal local preparation has a faithful receiver restriction; two distinct messages cannot be distinguished exactly. Even with arbitrary normal shared auxiliary systems, zero error is impossible. At each finite mean carrier energy $E$ there exists $\varepsilon_{AB}^{\rm EA}(E)>0$ bounding from below the minimum equiprobable binary error uniformly over auxiliary dimension and all allowed protocols. Consequently a $K\ge1$ qubit identity with the basis-mean energy $E$ has half diamond error at least $\varepsilon_{AB}^{\rm EA}(2E)$.
+\end{theorem}
+\begin{proof}
+For a nonzero positive effect in $\B$, its square root times any nonzero local Kraus operator is nonzero by Lemma~\ref{lem:intersection}. This product belongs to a bounded larger double-cone algebra for which $\Omega$ is separating, so its action on vacuum is nonzero. Summing the Kraus expectations proves faithfulness. Without shared auxiliaries, compactness of the two output state sets at energy at most $2E$, and continuity of their restricted-state norm difference, attain the best binary success. It cannot be one.
+
+For the stronger conclusion, first consider a normal joint state with exterior field marginal vacuum, represented by a vector $\Xi\in\F\otimes\K$, with auxiliary algebra $N\subset B(\K)$ and auxiliary marginal $\varphi$. Purification if necessary is absorbed into $\K$. Compress to the support $p$ of $\varphi$ in $N$. There $\varphi$ is faithful; we use the compressed algebra and unit. Lemma~\ref{lem:compact}'s isometry $V$ intertwines $\A'$ and $V\Omega=\Xi$. Suppose a nonzero positive $D\in\B\overline\otimes N$ has zero expectation. Then $D^{1/2}V\Omega=0$. Every vector slice of $D^{1/2}V$ is a field operator commuting with the complement of a larger double cone containing both regions. Its vacuum action vanishes; separation gives that slice zero. Thus $D^{1/2}V=0$. The join $Q$ of the $\A'$ Weyl conjugates of its support projection is nonzero, in $\B\overline\otimes N$, kills $V$, and commutes with $\A'\otimes I$. By tensor slices and Lemma~\ref{lem:intersection}, $Q=I\otimes q$, $q\in N$ nonzero, contradicting $\varphi(q)=0$. Hence the joint receiver restriction is faithful on the compressed auxiliary support. In particular two messages with a common auxiliary marginal cannot be distinguished exactly, even if their full joint exterior-field/auxiliary marginal is not a product.
+
+The uniform finite-energy claim needs more than compactness for fixed auxiliary dimension. Suppose a sequence of binary protocols with error tending to zero has purifications $\Xi_{j,n}\in\F\otimes\K_n$, $j=0,1$, with a common Bob marginal on each Bob algebra $N_n$ (lifted through purification), and field energy at most $2E$. By \eqref{eq:projection}, for every $\eta>0$ a finite-rank field projection has omission at most $\eta$ for both messages and all $n$. Take a nonprincipal ultrafilter and the Hilbert ultraproduct $\K_{\mathcal U}$ of the $\K_n$. The natural map
+\[
+ J:\F\otimes\K_{\mathcal U}\longrightarrow\prod_{\mathcal U}(\F\otimes\K_n),\qquad
+ f\otimes[k_n]\longmapsto[f\otimes k_n]
+\]
+is isometric. Finite-rank field truncations of the ultraproduct output vectors belong to its image, by expansion in a finite field basis. Uniform omissions and closedness of the image imply that the actual two limit vectors belong to $\F\otimes\K_{\mathcal U}$. Thus the field factor remains the original normal Fock representation, not a nonnormal limit. Let $N$ be the von Neumann algebra generated by bounded Bob-operator sequences on the ultraproduct. The two vector states have identical restrictions to $N$, since finite products are again Bob sequences and the states are normal; their field restrictions on $\A'$ are still vacuum.
+
+Compress the ultraproduct of the binary receiver effects to the image of $J$, writing it as an operator on $\F\otimes\K_{\mathcal U}$. It commutes with $\B'\otimes I$ by the same relation in each factor and the intertwining of $J$. Each field-basis matrix element is a bounded Bob sequence and belongs to $N$. The tensor commutant theorem therefore puts the effect in $\B\overline\otimes N$. Its expectations on the two limit vectors are one and zero. This violates the joint faithfulness just proved on their common auxiliary support. The contradiction establishes a positive uniform error floor without any quantitative decay law or auxiliary entropy bound.
+
+For the qubit claim at least two distinct basis messages have energy at most $2E$ under the uniform basis mean (for two messages both do); on their binary test the output identity error bounds the error of an induced two-label decision. This gives the stated conservative bound. No assumption of normality of an ultraproduct of arbitrary field states was used: uniform field projections supply it.
+\end{proof}
+
+If $|T-d|\ge s$ the open cones miss the light cone (strictly spacelike or strictly timelike pairs); locality and the massless four-dimensional strong Huygens property give commuting algebras and no signal. Shared entanglement cannot transmit by itself. The equality $T+d=s$ when the light cones otherwise connect is not classified by Lemma~\ref{lem:intersection}; massive fields have different timelike propagation. The exact obstruction is not a statement about one spatial dimension or all interacting fields.
+
+\section{High-precision communication through a fixed aperture}\label{sec:precision}
+\begin{theorem}[LQC-P1: open phase-space connection]\label{thm:precision}
+For fixed scaled geometry with $T+d>s$ and $|T-d|<s$, in class A and for every fixed $0<\gamma<1$, there are constants $C,C',c>0$ such that for sufficiently large $K$ and $0<\delta\le\delta_0<1$,
+\begin{equation}\label{eq:precision}
+ cK^{4/3}\le RE_{\min}(K,\delta)
+ \le CK\max\{K^{1/3},[\log(C'/\delta)]^{1/\gamma},1\}.
+\end{equation}
+In particular the exponent is sharp for fixed positive error or $\delta\ge e^{-aK^\beta}$ with fixed $a>0$, $\beta<1/3$. The upper bound holds for worst input, and the lower for mean basis input as well as worst input. The theorem is not a joint large-distance or shrinking-aperture limit, nor a sharp two-variable precision lower bound.
+\end{theorem}
+\begin{proof}
+Scale to $R=1$; use a frequency scale $L_f\ge1$ (not receiver distance). Open light-ray connection gives a small closed sender cube $S$ and a compact momentum box $P_0$ away from zero, with $S+T\{k/|k|:k\in P_0\}$ strictly inside the receiver ball. There are fixed real smooth spatial cutoffs $\mu_0,\mu_T$ equal to one with buffers on those sets and supported inside the respective balls. Choose compact Gevrey cutoffs of order $1/\gamma$, a spatial window $w$ equal to one on a cube of side $\ell$ and a frequency window $\chi$ supported in $P_0$, equal to one on a buffered smaller box $D$. Use the carrier lattice $k_m=(2\pi/\ell)m$ in $L_fD$ with functions $\ell^{-3/2}w(x)e^{ik_m\cdot(x-a)}$. Their number is $\Theta(L_f^3)$ and their synthesis $F_{L_f}$ satisfies $I\le F_{L_f}^*F_{L_f}\le C I$: on the inner cube the exponentials are orthogonal; finitely many translates cover the window support. The Gevrey Fourier tail gives an exponentially small norm difference between $\widehat F_{L_f}$ and $B_{L_f}=\chi(\cdot/L_f)\widehat F_{L_f}$, even after the factor $\sqrt{\#m}$ in a column bound. The orthonormal synthesis $H_{L_f}=B_{L_f}(B_{L_f}^*B_{L_f})^{-1/2}$ thus has $\norm{\sqrt\omega H_{L_f}}\le C\sqrt{L_f}$. Every reference combination $h$ has form $\chi(k/L_f)\widehat f(k)$ with $\supp f\subset S$, $\norm f_2\le C\norm{\text{coefficients}}_2$.
+
+Appendix~\ref{app:gevrey} proves the uniform propagation estimate: at $t=0,T$, truncate the true Cauchy data of the reference columns $h_j,ih_j$ by $\mu_t$, pull back to the common time, and denote their solution-coordinate synthesis by $Z_t$. If $J_f$ is the real isometry with those reference columns, then
+\[
+ \norm{Z_t-J_f}+\norm{\sqrt\omega(Z_t-J_f)}\le C e^{-cL_f^\gamma}.
+\]
+Crucially this is uniform on the whole coefficient space, not a count of single-ray probabilities. Form the actual Segal synthesis $iZ_t$ and comparison $iJ_f$. With $M_t$ the imaginary inner-product matrix of the actual columns and $J_0$ the standard canonical skew matrix, $\Delta=M_t-J_0$ has norm $O(e^{-cL_f^\gamma})$. Along $M(u)=J_0+u\Delta$, solve $R'(u)=-\tfrac12 M(u)^{-1}\Delta R(u)$, $R(0)=I$. Differentiation gives $R(u)^TM(u)R(u)=J_0$ exactly, and $R(1)-I$ has the same small norm. The corrected actual labels $Y_t=iZ_tR(1)$ remain strictly local; their weighted error also retains the exponential order after absorbing $\sqrt{L_f}$. The operators $c_j=(\Phi(y_{2j-1})+i\Phi(y_{2j}))/2=a(u_j)+a^\dagger(v_j)$ are exact canonical oscillators. Their complex column matrices obey (write $H'_f=iH_{L_f}$)
+\begin{equation}\label{eq:gram}
+ \norm{U-H'_f}+\norm V\le C e^{-cL_f^\gamma},\qquad
+ \norm{\sqrt\omega U}^2+\norm{\sqrt\omega V}^2\le C L_f.
+\end{equation}
+These bounds are invariant under the common phase change from solution to Segal labels.
+
+For completeness the parity swap stability estimate is proved in Appendix~\ref{app:swap}. If the ideal next mode is vacuum and the total ideal particle number at most $m$, the norm difference of actual and ideal swaps on any such input with reference is at most $C\sqrt{m+1}\epsilon_f$, where $\epsilon_f=Ce^{-cL_f^\gamma}$. Telescoping over $K$ sending swaps gives $CK\sqrt{K+1}\epsilon_f$; self-adjointness permits the same bound for the receiver by comparison in the reverse direction starting at its ideal final output. Unitarity and tracing out all fields give a uniform half diamond error of this order. No actual vacuum projection or postselection is performed. Since $K\le c_0L_f^3$, the polynomial factor is absorbed into $C'e^{-c'L_f^\gamma}$.
+
+Energy is not obtained by declaring overlapping modes independent. The finite CCR decomposition gives $a(k)=a_\perp(k)+\sum_j(u_j(k)c_j-v_j(k)c_j^\dagger)$, with the complement commuting with the swaps. Thus on initial vacuum the output annihilation kernel is $\sum_j(u_j(k)A_j-v_j(k)B_j)$, with each commutator vector norm bounded by a constant from the parity number change and the bounded initial $\norm{v_j}^2$. The two vector sums are bounded in the weighted tensor-product norm by the two operator norms in \eqref{eq:gram} times $O(\sqrt K)$. Consequently $E_C\le CK L_f$; unweighted gives $N\le CK$. Finite-mode number domain justification is as in Theorem~\ref{thm:exact}. Choosing $L_f$ of order the maximum in \eqref{eq:precision} suffices. Restore $R$ by massless dilation; apply Theorem~\ref{thm:success} for the converse. Choosing $\gamma>3\beta$ proves the stretched-exponential statement. The endpoint $\beta=1/3$ is not proved.
+\end{proof}
+
+\section{Smooth field--field scattering and actual energy}\label{sec:scatter}
+Take two real species of the same massless scalar field (carrier and probe), with a fixed smooth compactly supported external time connection $a(t,x)J$, $J^T=-J$, $J^2=-I$. The Lagrangian and canonical equations are
+\begin{equation}\label{eq:lag}
+ \mathcal L=\tfrac12|\dot q+aJq|^2-\tfrac12|\nabla q|^2,\quad
+ p=\dot q+aJq,\quad\dot q=p-aJq,\quad\dot p=\Delta q-aJp.
+\end{equation}
+This normal hyperbolic system is genuinely local. In a buffered spatial plateau where $a=h(t)$ with $\int h=\pi/2$, the free solution multiplied by $\exp(-J\int^t h)$ solves the system. Finite propagation speed gives exact species exchange of the whole core Cauchy pair, with an appropriate fixed sign. The exterior causal complement is unchanged. This local exchange mechanism is known, in particular from Fewster's scalar-field probe construction \cite{fewster}; we use it rather than claim it as a new interaction.
+
+\begin{lemma}[Free-end implementation and energy]\label{lem:scat}
+For smooth compact spacetime $a$, the free-end scattering is a bounded invertible symplectic map on the one-particle real space and on its energy space. Its antilinear block $\beta$ satisfies
+\begin{equation}\label{eq:hs}
+ \iint (1+|k|+|l|)^m|\beta(k,l)|^2\dd^3k\dd^3l<\infty\quad(m\ge0).
+\end{equation}
+A normal Fock unitary $U$ implements scattering and is local in a double cone containing the interaction. For a normalized input of finite $N_{\rm in}$ and $E_{\rm in}$ (also with spectator registers),
+\begin{equation}\label{eq:scatE}
+ \sqrt{E_{\rm out}}\le\norm{\sqrt\omega\alpha\omega^{-1/2}}\sqrt{E_{\rm in}}+\norm{\sqrt\omega\beta}_{\HS}\sqrt{N_{\rm in}+1}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For the classical free energy $e=(\norm p^2+\norm{\nabla q}^2)/2$, the only uncancelled derivative in \eqref{eq:lag} is $-\sum_i\int\partial_i q\cdot(\partial_i a)Jq$. Compact support of $\nabla a$ and the three-dimensional homogeneous Sobolev inequality bound its absolute value by $C_a(t)e$. Forward/backward Gronwall control the energy space, symplectic duality controls $L^2\oplus\dot H^{-1}$, and interpolation gives $\dot H^{1/2}\oplus\dot H^{-1/2}$. The detailed high/low frequency kernel proof of \eqref{eq:hs} is in Appendix~\ref{app:scat}. Shale's theorem \cite{shale} gives implementability; causal-complement identity and duality place the implementing unitary in the stated local algebra. For the energy inequality use the Bogoliubov annihilation formula, triangle inequality for the weighted Hilbert-valued annihilation kernel, and $\norm{a^\dagger(g)\Psi}^2\le\norm g^2(N_{\rm in}+1)$, then integrate the creation contribution. Energy and particle cutoffs justify the form extension (one does not assume the conclusion that the output is already finite-energy). The same argument without $\omega$ weights controls output number. The estimates refer to the free ends only; massless energy does not control particle number and no instantaneous free Fock implementation during the pulse is claimed.
+\end{proof}
+
+\begin{theorem}[LQC-P2: communication by two scatterings]\label{thm:scatter}
+The exact complete-support order of Theorem~\ref{thm:exact} and the finite-aperture bound \eqref{eq:precision} remain valid with two local smooth same-species probe/carrier exchanges, with logical adapters at the two probes. For the upper bounds count both sending probe and carrier free-end energy, $E_{\rm tot}$. The converses hold on the carrier energy $E_C\le E_{\rm tot}$.
+\end{theorem}
+\begin{proof}
+For complete support, use the localized canonical pairs of Theorem~\ref{thm:exact} on the sending probe, swap their buffered cores to the carrier using a scaled version of \eqref{eq:lag}, and use a receiving exchange into a fresh probe covering the propagated pairs. Choose orientations to absorb the exchange sign. A single buffered cell of radius $r$ has $O(1/r)$ total outgoing energy and bounded particle number by dilation of the finite unit-scale estimate and \eqref{eq:scatE}. Additivity for buffered mutually spacelike cells follows from locality, not independence: for their local preparation/scattering unitaries $T_i$, the vacuum expectation of $T^*e^{itH}T$, $T=\prod_iT_i$, is the expectation of $\prod_i T_i^*\alpha_t(T_i)$ for small $t$. The free translation acts trivially on the initial register state. The norm squared of $(T_i^*\alpha_t(T_i)-I)$ on the initial vector is $o(|t|)$ by its finite first energy moment. Terms with two or more such differences are $o(|t|)$ in expectation by commuting the distinct local factors, boundedness and Cauchy--Schwarz. The combined vector has finite energy (finite local logic and finite-energy scattering); differentiation at zero gives the sum of the cell energy expectations. Thus $E_{\rm tot}\le CK/r$. Exact local exchange and complete propagation support transport the entire logical subsystem.
+
+For a finite aperture use the local modes of Theorem~\ref{thm:precision} in smaller buffered cores. Fix the two pulses, independent of $K,L_f,\delta$, with genuine positive time margins and ordered sending then receiving. The first couples $P,C$, the second $C,Q$ with a fresh receiving probe $Q$. In a common Heisenberg free reference choose exchange orientation with
+\[
+ U_A^*c_{C,A,j}U_A=c_{P,A,j},\qquad U_B^*c_{Q,B,j}U_B=c_{C,B,j}.
+\]
+With $U=U_BU_A$ and $d_j=U^*c_{Q,B,j}U$ we have the exact pullback identity
+\begin{equation}\label{eq:pull}
+ d_j-c_{P,A,j}=U_A^*(c_{C,B,j}-c_{C,A,j})U_A.
+\end{equation}
+The fixed real Weyl-label map of $U_A$ and its inverse are bounded, so the ordinary one-particle discrepancy between $d_j$ and the sending-probe ideal modes is exponentially small with the same order as \eqref{eq:gram}. The $d_j$ are exact canonical modes. The physical adapter circuit $W_Q U W_P$ equals $U W_d W_P$; the final $U$ acts only on discarded fields. The induced register channel and reference state can therefore be estimated in the true \emph{initial} three-field vacuum using the parity comparison, not an assumed post-scattering vacuum. Sending adaptation costs $E_{\rm pre}\le CK L_f$, $N_{\rm pre}\le CK$, by the Gram bound. Equation \eqref{eq:scatE} gives $E_{\rm tot}\le CK L_f$ for fixed pulse. The carrier state is a normal local preparation and its receiver is a local normal induced operation; the carrier-only converse and the uniform positive error floor apply. The probe $P$ is never an extra receiving channel. This proves the stated order with the sender double-field cost. It does not supply the physical generation of all endpoint parity gates, the background cost, or the receiver's total work. The distinction between abstract local operations and realizability by a specified probe coupling is substantive \cite{fv,msn}.
+\end{proof}
+
+\paragraph{Part I conclusion.} The physical capacity exponent, exact geometric recovery, and actual scattering layer are logically separate results. The sharp order and unique entropy maximizer are statements about a normal exterior-vacuum class, not equilibrium thermodynamics in a box. The finite-aperture error floor is qualitative in $E$; no matching precision lower bound, tangent geometry, or general autonomous device is established. The proofs use standard free-field phase-space, CCR, microlocal and quantum-information inputs, with the quantitative normal-state and access connections as the contributions under consideration.

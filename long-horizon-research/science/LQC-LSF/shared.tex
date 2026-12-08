@@ -1,0 +1,24 @@
+\section{Common field, distinct access contracts}\label{sec:common}
+The issue is not merely how much energy a signal carries, but which quantum degrees of freedom a specified receiver can use. A finite sender, a detector covering an entire propagated mode, a fixed finite aperture, and a fixed finite set of canonical observables are not interchangeable constraints. The Page--Olum entropy problem \cite{page,olum1,olum2}, nuclearity in algebraic quantum field theory \cite{bdl,bj}, and quantum transmission through fields \cite{simidzija} motivate these distinctions. We prove statements in an established free field, rather than introducing a new field model or using a finite-volume density of states as an assumption.
+
+In both parts let $h=L^2(\R^3,\dd^3 k)$, $\omega(k)=|k|$, $\F=\Gamma_s(h)$, $H=d\Gamma(\omega)$ and $\Omega$ the unique zero-energy vacuum. Natural units and the unitary spatial Fourier transform are used. Annihilation is antilinear in its argument. With $\Phi(f)=a(f)+a^\dagger(f)$ and $W(f)=e^{i\Phi(f)}$, the equal-time smearing conventions are
+\begin{equation}\label{eq:seg}
+ \phi(g)=\Phi(\omega^{-1/2}\widehat g)/\sqrt2,\qquad
+ \pi(g)=\Phi(i\sqrt\omega\widehat g)/\sqrt2.
+\end{equation}
+The real solution coordinate and the actual local Segal label are, respectively,
+\begin{equation}\label{eq:phase}
+ z(q,p)=\frac{\sqrt\omega\widehat q+i\omega^{-1/2}\widehat p}{\sqrt2},\qquad y=iz(q,p),\qquad \Phi(y)=\pi(q)-\phi(p).
+\end{equation}
+Thus compactly supported real Cauchy data give local Weyl operators. In this convention $\Phi(z(q,0))=\phi(|D|q)$ would generally not be local: the fractional Laplacian of a nonzero nonnegative compactly supported $q$ has a nonzero exterior tail. We use the rotation by $i$ for \emph{all} actual and comparison columns in the mode constructions. It commutes with free evolution $e^{-it\omega}$ and the energy weight, and preserves the imaginary inner product and all relevant norms. A real symplectic map on solution coordinates must likewise be converted to Weyl labels, with the inverse as appropriate for a Heisenberg pullback.
+
+The sending double cone $O_R=\{(t,x):|t|+|x|<R\}$ has von Neumann algebra $\A=\A(O_R)$. In the vacuum representation define the strict exterior-vacuum class by
+\begin{equation}\label{eq:ext}
+ \Sset_R=\{\rho\geq0:\Tr\rho=1,\ \rho|_{\A'}=\vac|_{\A'}\},\qquad
+ \Sset_R(E)=\{\rho\in\Sset_R:\Tr H\rho\le E\}.
+\end{equation}
+Here $\A'$ is the causal-complement algebra (Haag duality for the free scalar double cone), and all whole-field states are normal. In particular, the condition fixes every exterior bounded observable, not just mean fields. It does not say that inside and outside are tensor factors. For finite canonical systems we use their regular type I factors only. The relative-energy problem with a prescribed product of two vacuum marginals across a collar, studied separately in H03, is a different constraint. It uses the same phase convention and local nuclearity, not an identification of its minimum with our maximum entropy.
+
+A deterministic normal sender from an independent pure vacuum is described by local matrix Kraus operators (possibly using input and auxiliary registers). It leaves \eqref{eq:ext} invariant. A state-level theorem for \eqref{eq:ext} need not assume an actual sender implementation. Conversely, in a multi-use protocol we require the actual operations to be local, not merely to preserve a marginal. We use half trace distance $\Dtr=\norm{\rho-\sigma}_1/2$, half diamond distance $\delta$ from a logical identity, Bell overlap $F=\Tr(\rho\Phi_d)$ for the normalized maximally entangled projector $\Phi_d$, root fidelity $f=\norm{\sqrt\rho\sqrt\sigma}_1$, and purified distance $P=\sqrt{1-f^2}$. The distinction between root fidelity and Bell overlap is essential. Entropies use natural logarithms in Part I and bits (base two) in Part II. Constants denoted by $c,C$ may change, and asymptotic orders always hold under the fixed geometries or angular orders stated.
+
+\paragraph{Reading the two parts.} Part I (LQC) concerns energy and the recovery of an arbitrary $K$-qubit register, with whole propagated canonical support or a fixed double-cone aperture. It permits shared normal entanglement in converses, but no extra transmission. Part II (LSF) concerns a restricted spectrum or fixed finitely many detector profiles, even when sending energy is unbounded over protocols. Its one-shot unknown-state contract has no shared sender--receiver entanglement or separate classical channel; its repeated-resource contract explicitly permits classical feedback and independent fresh fields. The dimensionless small parameters in Part II do not appear in the Part I capacity theorem. In particular high-frequency modes whose shapes change with distance are not the fixed detector profiles of Part II. Neither part contradicts the other.
