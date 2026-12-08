@@ -1,0 +1,31 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,array}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hidelinks,pdftitle={Local preparation and quantum communication in the massless scalar field}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\A}{\mathcal A}\newcommand{\B}{\mathcal B}\newcommand{\F}{\mathcal F}\newcommand{\K}{\mathcal K}\newcommand{\Sset}{\mathcal S}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\dd}{\,\mathrm d}\newcommand{\id}{\mathrm{id}}\newcommand{\norm}[1]{\left\|#1\right\|}\newcommand{\ip}[2]{\langle #1,#2\rangle}\newcommand{\vac}{\omega_0}\newcommand{\Sep}{\operatorname{Sep}}\newcommand{\HS}{\mathrm{HS}}\newcommand{\supp}{\operatorname{supp}}\newcommand{\Dtr}{D_{\rm tr}}\newcommand{\Drel}{D_{\rm rel}}
+\title{Local preparation and quantum communication\\in the massless scalar field\\[6pt]\large I. Energy, capacity and geometric recovery\quad\newline II. Soft spectra and fixed local receivers}
+\author{P12 working manuscript}
+\date{Private scientific manuscript, 5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study two different information tasks for the vacuum representation of the real massless Klein--Gordon field in four-dimensional Minkowski spacetime. Part I establishes the sharp order $(RE)^{3/4}$ of the maximum whole-field entropy at energy at most $E$ with exactly vacuum restriction outside a ball of radius $R$. A local nuclearity argument yields compactness, attainment, uniqueness and quantitative entropy continuity, and an operational bound uniform over normal shared entanglement. Exact qubit transfer with complete propagation support has energy order $K^{4/3}/R$. Strictly separated double cones instead exclude exact transfer and impose a positive finite-energy error floor even with arbitrarily large normal auxiliary systems. In a fixed light-connected aperture, overlapping local canonical modes and two smooth field--field scattering operations attain the same capacity exponent at nonzero, including certain stretched-exponentially small, errors. Part II treats a receiver confined to an ideal soft spectral band or to fixed finitely many local canonical pairs. Exterior-vacuum preparation forces the entire accessible state close to a measure-and-prepare comparison, uniformly in energy and, for the spectral task, in the number of compressed modes. Relative entropy and purified distance give distinct asymptotic and one-shot resource bounds. At finite distance, a causal nonzero Weyl response with a prior preparation region suffices for strict nonclassical deterministic transfer, but not a quantitative rate. The two parts use different receiver and resource contracts; neither is a theorem about the total cost of autonomous instruments.
+\end{abstract}
+\tableofcontents
+\input{shared}
+\clearpage
+\part{Energy, capacity and geometric recovery (LQC)}\label{part:lqc}
+\input{lqc}
+\clearpage
+\part{Soft spectra and fixed local receivers (LSF)}\label{part:lsf}
+\input{lsf}
+\clearpage
+\appendix
+\input{technical}
+\input{references}
+\end{document}

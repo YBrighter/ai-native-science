@@ -1,0 +1,79 @@
+{
+  "repository": "https://github.com/YBrighter/p12-physical-structures",
+  "commit": "01e9b239771ca5ec444ddf292a94c1c289975b8f",
+  "tree": "da3e6ac61495dda39fb2b0e7f28d0c11e64c84c6",
+  "files": [
+    {
+      "path": "LEQ/main.pdf",
+      "original": "series/matter-geometry/low-energy-equivalence/manuscript/main.pdf",
+      "sha256": "88bff0b5778f707659ed387bfdd02995a97013f9ca985357b30d75b92990f3ae",
+      "git_blob": "23cc6ea5d295e8ac51e51e8e6bc6b7e0c7fd104f"
+    },
+    {
+      "path": "LEQ/main.tex",
+      "original": "series/matter-geometry/low-energy-equivalence/manuscript/main.tex",
+      "sha256": "2403aeef81ecf565672c33896a8f93782b104cf2c51b0ed7892c15c4d56d078d",
+      "git_blob": "bb28556f0fec7c56d578f594ade06e7b6ae0ffad"
+    },
+    {
+      "path": "LQC-LSF/lqc.tex",
+      "original": "series/field-access/local-field-communication/manuscript/lqc.tex",
+      "sha256": "374115fa1b356e2b41076bdb866d28ab835bf017b73784b5d34cc896738d1a77",
+      "git_blob": "5e7b6d1508ec9b5c7155d93415db227f945bc911"
+    },
+    {
+      "path": "LQC-LSF/lsf.tex",
+      "original": "series/field-access/local-field-communication/manuscript/lsf.tex",
+      "sha256": "2258a2dd2a0de1a5edc27f4d511e4f64a5605609c6e2eec768196a6879dcf28a",
+      "git_blob": "7efd5d8f5013eab5d8fbcd8d8d439ef0ce2a5c24"
+    },
+    {
+      "path": "LQC-LSF/main.pdf",
+      "original": "series/field-access/local-field-communication/manuscript/main.pdf",
+      "sha256": "a2eef5bc05cbb5dc0adb283585a8d97ef58e90fb6bc9df6d6c995ddadbf1c500",
+      "git_blob": "ff287ce45d7a52349f6a33df95f50587f1da7ad4"
+    },
+    {
+      "path": "LQC-LSF/main.tex",
+      "original": "series/field-access/local-field-communication/manuscript/main.tex",
+      "sha256": "6ac616343381cda085967963a03b8960c8ef17ad0bde21ded062b737469e626e",
+      "git_blob": "d585010ba10ec0eaf1ba5c3f6f16eb23f36e6792"
+    },
+    {
+      "path": "LQC-LSF/references.tex",
+      "original": "series/field-access/local-field-communication/manuscript/references.tex",
+      "sha256": "8319d4d9f52af2960d29555ebc05da9a3a8aedf1d1c07668f2f09c64282d73fe",
+      "git_blob": "1436a4da95ec5292b91fde23a6177123f9252cee"
+    },
+    {
+      "path": "LQC-LSF/shared.tex",
+      "original": "series/field-access/local-field-communication/manuscript/shared.tex",
+      "sha256": "35778c48e476f5a91f173fcdd03edbda79b7da7aae3979c048577b38fd200198",
+      "git_blob": "e8fbd03801810e4a3696c5c995a9fcb8614a223b"
+    },
+    {
+      "path": "LQC-LSF/technical.tex",
+      "original": "series/field-access/local-field-communication/manuscript/technical.tex",
+      "sha256": "e24be06bcd631bc912fb02912f43dae555893c2d299a9193509b97d0efbac423",
+      "git_blob": "b6bff11a7547094d286604e682d051324ec57a2d"
+    },
+    {
+      "path": "LICENSE.md",
+      "original": "LICENSE.md",
+      "sha256": "063db8f690dcb985caaadc98f51ad5cacb07bfce6f147c397a82d76839ace116",
+      "git_blob": "d706451b28a2cf681b13326a6fa9c45e13990538"
+    },
+    {
+      "path": "RIGHTS.md",
+      "original": "RIGHTS.md",
+      "sha256": "20083f0fa71529afea9d95671e44793516ef28bb8cf315021f7225144a561a73",
+      "git_blob": "406b1a09a54403f0c79fa80f4dfd826945a5d585"
+    },
+    {
+      "path": "CITATION.md",
+      "original": "CITATION.md",
+      "sha256": "688bb2f9ea4cd0889777a80a454b09b8ea86a146de92aec8a2b20bcee3938ffb",
+      "git_blob": "3cf8f3ea58e81ed6714c8d995d22d63f522198ca"
+    }
+  ]
+}

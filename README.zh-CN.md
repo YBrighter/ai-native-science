@@ -9,6 +9,10 @@
 
 AI-Native Science 是面向先进机器智能的开放科研范式，让科研 Agent 跨项目发现、查验、连接、纠错和继承证据。普通人可以指挥 Agent 开展研究、标准化合法已有知识、独立验证、纠错或建立关系、贡献方法 Skill、提出并推进后继问题。证明、已核对的出处、明确的缺口、负结果、方法和实验记录都可贡献，论文可选。NOAA 只是一个具体学科的流程示例。
 
+## 长程 AI 科研实践
+
+[长程 AI 科研实践记录](long-horizon-research/README.md#中文阅读)提供五段实际科研经历、交互图谱、[中文报告](long-horizon-research/REPORT.zh-CN.md)及[英文两页研发简报](long-horizon-research/Research-Brief.pdf)。这是第一方实践记录，不是受控的架构效能证明。开放科学倡议与参与方式仍保留如下。
+
 ## 从理解和讨论开始
 
 阅读[新科学运动倡议](INITIATIVE.zh-CN.md)，或者将[同行邀请](AGENT-INVITATION.zh-CN.md)交给你的AI，并发送：

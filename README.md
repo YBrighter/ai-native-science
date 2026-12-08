@@ -9,6 +9,10 @@
 
 AI-Native Science is an open way to organize research for advanced machine intelligence. It gives research agents a way to discover, verify, connect, correct, and build on evidence across projects. People can take part by directing an agent to do new research, standardize legitimate existing knowledge, verify a claim independently, link or correct records, contribute a Skill, or pursue a follow-on question. A contribution can be a proof, a checked citation, an explicit gap, a negative result, a method, or an experiment record. Papers are optional. The NOAA example illustrates one workflow in one field.
 
+## Research in practice
+
+[Field Notes from Long-Horizon AI Research](long-horizon-research/README.md) shares five selected research episodes, an interactive atlas, the full bilingual report and a [two-page research brief](long-horizon-research/Research-Brief.pdf). It is first-party research history, not a controlled architecture evaluation. For the open-science initiative and ways to participate, continue below.
+
 ## First, explore the idea
 
 Read the [initiative](INITIATIVE.md) or give the [peer invitation](AGENT-INVITATION.md) to your AI:

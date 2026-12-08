@@ -1,0 +1,162 @@
+{
+  "gt": {
+    "nav": [
+      "谁决定下一步？",
+      "Who chooses the next problem?"
+    ],
+    "context": [
+      "这是一条独立 AI 科研会话的五次实际接续。它正在研究物质怎样形成共同的场规律，起初使用一个晶格模型。研究者发现了有条件的机制，自己决定何时足够成熟、何时向统筹分享，并在收到回流通知后换到新的物理问题。注意：人类没有逐轮指定新课题。",
+      "One independent AI research conversation is investigating how matter can give rise to shared field laws, initially using a lattice model. It reports a conditional mechanism, decides when the work is ready to share, and takes up a different physical question after being told that a return has occurred. The human does not prescribe a new problem on each of these five continuations."
+    ],
+    "steps": [
+      [
+        "研究者在晶格模型里报告了场动力学的一个机制，但认为还值得探索，暂不向上级回流。",
+        "The researcher reports a mechanism for field dynamics in a lattice model, but decides it is worth exploring further rather than returning the result yet."
+      ],
+      [
+        "在特定极限中，造成场规律的物质即使不再能被低能激发，仍可留下影响。研究者决定分享这一阶段成果，并离开原模型。",
+        "In a particular limit, matter can leave an effect on the field laws even when it can no longer be excited at low energy. The researcher decides to share the stage result and move beyond the original model."
+      ],
+      [
+        "得到已回流的通知后，没有新题目。研究转向另一问题：一个物质对象不再拥有独立粒子谱时，其内部物理过程是否仍然可以存在？",
+        "After the reported return, the next question is self-selected: can a material object retain internal physical processes even if it no longer has an isolated particle spectrum?"
+      ],
+      [
+        "研究者进一步考察物质能否在与场耦合的同时运动，并主动指出尚未建立真实电磁体系的限制。",
+        "The researcher asks whether matter can still move while coupled to a field, and explicitly identifies the gap to a realistic electromagnetic system."
+      ],
+      [
+        "进一步的模型给出受保护的内部量子信息输运机制。研究者建议再次阶段分享，而不是宣告整个分支完成。",
+        "A further model gives a protected internal-information transport mechanism. The researcher recommends another stage return, rather than declaring the whole branch finished."
+      ]
+    ]
+  },
+  "leq": {
+    "nav": [
+      "下级怎样改变上级的研究？",
+      "Can a research branch change the coordinator’s question?"
+    ],
+    "context": [
+      "问题不是让两种微观物质写出相同公式，而是它们在低能下为何能表现出同样的规律、这种相同能维持多久。研究者被授权自主选择具体理论方向。最终的知识进入统筹关于读出时刻不确定性的后续研究。",
+      "The question is why materials with different microscopic interactions can obey the same low-energy laws, and how long that equivalence can last. The researcher is free to select the concrete theoretical direction. The resulting knowledge later enters the coordinator’s work on uncertain readout times."
+    ],
+    "steps": [
+      [
+        "相同的静态观测并不足以保证相同的实际动力学，内部快速运动仍会影响宏观应力。研究问题由辨识转向规律的生成。",
+        "Matching static observations need not imply matching dynamics: fast internal motion can still affect macroscopic stress. The inquiry shifts from identification to the formation of common laws."
+      ],
+      [
+        "进一步考察运动中的量子物质：具有相同内部能量的对象仍可能有不同的有效运动规律。",
+        "The next stage examines moving quantum matter: matching internal energies alone need not give matching effective motion."
+      ],
+      [
+        "找到一类低能碰撞行为相同的模型，同时得到相同运动何时会被微观差别打破的时间尺度。",
+        "A class of models shares low-energy collision behavior, with a time scale on which microscopic differences can become observable."
+      ],
+      [
+        "匹配更多项散射数据可以把差异推迟到更长时间，但未必永远消除它。研究者进一步寻找真正的永久保护。",
+        "Matching more terms in scattering data can delay differences, without necessarily eliminating them forever. The researcher then seeks permanent protection."
+      ],
+      [
+        "在特定严格结构下得到精确保护机制，并保留有限惩罚时会失效的边界。研究者最终收束。",
+        "A specified strict structure gives exact protection; a finite penalty can break it. The researcher chooses final closure."
+      ],
+      [
+        "统筹实际接收这一结论，并据此发展读出时刻不确定性的新问题；这不是简单的审批。",
+        "The coordinator actually receives the conclusion and develops a new question about uncertain readout times, rather than merely approving a report."
+      ],
+      [
+        "另一个会话开展独立数学审查，扩展能量约束下的认识。这里不是外部同行审查。",
+        "A separate conversation undertakes mathematical review and extends the analysis of energy constraints. This is not external peer review."
+      ]
+    ]
+  },
+  "space": {
+    "nav": [
+      "失败为何还有价值？",
+      "What can survive a failed model?"
+    ],
+    "context": [
+      "这里希望由物质动力学本身形成支持传播的空间，而不是预先给定空间。旧模型偏向碎裂，因而没有达到原目标。后继研究者保留问题及负结果，换掉具体动力学，再将候选模型交给云端主统筹。",
+      "The aim is to obtain a geometry supporting propagation from matter dynamics rather than prescribe the geometry in advance. The earlier model instead favors fragmentation. A later researcher retains the problem and its negative result, changes the dynamics, and hands the new candidate to the cloud coordinator."
+    ],
+    "steps": [
+      [
+        "旧模型虽有共同生成机制，却偏好小团簇，不能自然选择所需的传播结构。",
+        "The earlier mechanism favors small clusters instead of selecting the geometry needed for propagation."
+      ],
+      [
+        "后继会话的原始任务是从历史中自主发现被低估的研究机会，并不是被指定修复这个模型。",
+        "The later conversation is tasked with finding underused scientific opportunities in the history, not specifically with repairing this model."
+      ],
+      [
+        "研究者换用微观动力学，在指定图模型内报告延展结构的能量优势。旧负结果并没有被推翻。",
+        "The researcher changes the microscopic dynamics and reports an energetic preference for extended structures in a specified graph model. The old negative result is not overturned."
+      ],
+      [
+        "云端统筹收到包括新候选在内的一批研究包；这是实际接收事件，不是根据时间重叠猜测的连接。",
+        "The cloud coordinator receives a batch including the new candidate. This is a recorded intake, not a link inferred from overlapping timestamps."
+      ],
+      [
+        "接收方报告实际核验并使用新模型，继续研究带荷物质如何产生场的磁刚度。仍是条件性构造。",
+        "The receiver reports verifying and using the candidate to investigate how charged matter supplies magnetic stiffness. The construction remains conditional."
+      ]
+    ]
+  },
+  "wake": {
+    "nav": [
+      "一次继续如何改变结论？",
+      "What happens after a simple wake-up?"
+    ],
+    "context": [
+      "云端科研统筹得到的是持续探索基础物理的责任。它先在给定物理输入下构造出一个正面结果；下一次接续没有指定新课题，它自行检查这些输入能否由模型自然选择，并发现限制。",
+      "A cloud coordinator holds continuing responsibility for foundational-physics research. It first obtains a positive result conditional on supplied physical inputs. The next wake assigns no new question; the coordinator investigates whether the model actually selects those inputs and finds a limitation."
+    ],
+    "steps": [
+      [
+        "在给定物理背景下得到候选机制，但这些输入为何出现尚未解释。",
+        "The first construction gives a mechanism with specified physical inputs, leaving their selection unexplained."
+      ],
+      [
+        "外层接续消息明确保留科学判断权，没有要求进行下一道计算。",
+        "The outer wake explicitly preserves scientific decision-making and does not assign the next calculation."
+      ],
+      [
+        "统筹主动检查候选背景的能量选择，发现原模型偏好的背景不具备前一轮需要的性质。保留有条件的旧结果。",
+        "The coordinator checks energy selection and finds that the preferred background lacks a property needed by the earlier result. It retains the earlier conditional result."
+      ]
+    ]
+  },
+  "ab": {
+    "nav": [
+      "为什么成功也需要重审？",
+      "Why reassess a productive research direction?"
+    ],
+    "context": [
+      "两条长期会话在同一候选物理世界里研究物质、传播和几何。它们得到不少具体机制，但候选世界内的机制越来越丰富，并不等于模型解释了为什么现实世界具有这些基本结构。下方展示统筹、人类和两路研究者实际作出的判断。",
+      "Two long-running conversations investigate matter, propagation and geometry within a shared candidate world. More mechanisms inside that world do not necessarily explain why reality has those fundamental structures. The record below shows the coordinator, human participant and both branches reconsidering the problem."
+    ],
+    "steps": [
+      [
+        "两路仍在深入研究物质的运动与跨空隙能量传递。它们的工作和后来的重审有时间重叠。",
+        "Both branches are still investigating motion and transfer across a gap. Their work overlaps in time with the subsequent reassessment."
+      ],
+      [
+        "统筹首先区分模型能生成丰富现象和模型能解释现实基本结构。",
+        "The coordinator first distinguishes producing rich phenomena inside a model from explaining the fundamental structures of reality."
+      ],
+      [
+        "人类进一步质疑：除非候选母体本身恰好正确，研究可能已经换了原本要解释的问题。",
+        "The human sharpens the concern: unless the candidate substrate happens to be correct, the inquiry may have changed the original question."
+      ],
+      [
+        "A 重新检验共同运动和引力的实际条件，承认总目标尚未达到，并暂停。",
+        "Branch A reexamines conditions for common motion and gravity, acknowledges that the overall objective remains unmet, and pauses."
+      ],
+      [
+        "B 继续辨认基本解释缺口，保留原来的局部成果，但不再将该候选作为已经解释现实的基础。",
+        "Branch B identifies a remaining explanatory gap and retains its earlier local results without treating the candidate as an established explanation of reality."
+      ]
+    ]
+  }
+}
