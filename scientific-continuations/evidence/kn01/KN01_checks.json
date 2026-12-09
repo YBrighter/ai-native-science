@@ -1,0 +1,24 @@
+{
+  "precision_decimal_digits": 80,
+  "status": "passed",
+  "clock_rows": 7,
+  "word_marginal_checks": "passed",
+  "two_reversible_CTM_controls": "passed",
+  "integer_alias_controls": "passed",
+  "half_integer_reversal_controls": "passed",
+  "shape": {
+    "dilation": {
+      "A": "Matrix([[1, 0], [0, 1]])",
+      "I": "x**2 + y**2",
+      "v_curl": "0",
+      "connection_curl": "0"
+    },
+    "trace_zero_shear": {
+      "A": "Matrix([[1, 0], [0, -1]])",
+      "I": "x**2 + y**2",
+      "v_curl": "0",
+      "connection_curl": "4*x*y/(J + x**2 + y**2)**2"
+    }
+  },
+  "scope": "finite algebra/numerical checks of inherited models, not full proof or experimental data"
+}

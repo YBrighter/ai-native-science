@@ -13,3 +13,7 @@
 - [Scientific Knowledge in Research V1.0](research-resources/README.md) connects four actual research-resource collections, with source Markdown, browser views, finite numerical checks, separate initial-material packets, a complete offline archive and scoped [rights and attribution](research-resources/LICENSE.md). It complements the integrated account without changing its scientific text.
 
 新增真实科研资源与已有综合作品相互补充，原科研成果及固定版本保留。四类资源提供具体理论知识、原始科学段落、研究轨迹与跨理论关系，供后来研究者独立使用；不作为架构效能认证。
+
+- [Scientific Continuations V1.0](scientific-continuations/README.md) makes two recorded follow-on investigations' selected scientific results available, with editorial reading notes and replayable numerical and symbolic checks. Earlier scientific works are unchanged.
+
+新增独立后继科学资源，不修改既有科学作品。

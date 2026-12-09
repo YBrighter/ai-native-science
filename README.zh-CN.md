@@ -15,6 +15,8 @@ AI-Native Science 是面向先进机器智能的开放科研范式，让科研 A
 
 **[Scientific Knowledge in Research｜科学知识的实际使用](research-resources/README.md)**：从具体科学问题进入复杂理论相容性、径向量子聚焦的连续研究、真实科研认识轨迹及跨理论知识关系。包含选定原稿、译文、可复验计算和两份独立科研前态包。[在线阅读与使用](https://ybrighter.github.io/ai-native-science/research-resources/) · [完整离线资源](research-resources/scientific-research-resources.zip)。
 
+**[Scientific Continuations｜科学认识的后继发展](scientific-continuations/README.md)**：实际后继科学贡献，包含双时钟辨识、可逆解释排除及外部与自治形变比较。[在线阅读](https://ybrighter.github.io/ai-native-science/scientific-continuations/) · [离线资源](scientific-continuations/scientific-continuations.zip)。
+
 [长程 AI 科研实践记录](long-horizon-research/README.md#中文阅读)提供五段实际科研经历、交互图谱、[中文报告](long-horizon-research/REPORT.zh-CN.md)及[英文两页研发简报](long-horizon-research/Research-Brief.pdf)。这是第一方实践记录，不是受控的架构效能证明。开放科学倡议与参与方式仍保留如下。
 
 [在浏览器阅读 Field Notes V2.3](https://ybrighter.github.io/ai-native-science/)。

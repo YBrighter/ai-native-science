@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two sampling clocks and continuous-time identification</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}} main{min-width:0} math[display="block"]{max-width:100%;overflow-x:auto} @media(max-width:520px){main{padding:18px 14px 48px}}</style></head><body><main><nav><a href="index.html">Scientific Continuations / 科研后继</a><a href="two-clocks.md">Source Markdown</a><a href="LICENSE.html">Rights / 许可</a></nav><h1 id="two-sampling-clocks-and-continuous-time-identification">Two
+sampling clocks and continuous-time identification</h1>
+<p>Editorial scientific note from OP01 (2026-12-09). <a
+href="index.html">Collection</a> · <a
+href="original-language/OP01-science.zh-CN.html">Selected original Chinese
+text</a></p>
+<h2 id="observation-contract-and-inherited-results">Observation contract
+and inherited results</h2>
+<p>Consider a finite, time-homogeneous continuous-time Markov generator
+G, a common known n-state space and positive stationary distribution π,
+a fixed known strictly positive row-stochastic emission matrix E with
+pairwise distinct rows and rank 2 ≤ r &lt; n, and conditionally
+independent emissions. Each clock samples the same stationary dynamics.
+Let K_t = exp(tG), D_a = diag(E[:,a]), and h = n − r + 1. Observed word
+probabilities are</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>t</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>a</mi><mn>1</mn></msub><mi>…</mi><msub><mi>a</mi><mi>l</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>π</mi><msub><mi>D</mi><msub><mi>a</mi><mn>1</mn></msub></msub><msub><mi>K</mi><mi>t</mi></msub><msub><mi>D</mi><msub><mi>a</mi><mn>2</mn></msub></msub><mi>⋯</mi><msub><mi>K</mi><mi>t</mi></msub><msub><mi>D</mi><msub><mi>a</mi><mi>l</mi></msub></msub><mn>𝟏</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">p_t(a_1\ldots a_l)=\pi D_{a_1}K_tD_{a_2}\cdots K_tD_{a_l}\mathbf 1.</annotation></semantics></math></p>
+<p>The adjoint and operator norm are in L²(π); ordinary detailed balance
+means G=G*. We inherit the following conditional results from <a
+href="https://github.com/YBrighter/calibrated-time-arrow/blob/75edf01e2b9bab876c3244f02c223d99706a1dca/paper/MANUSCRIPT.md">P10-R01,
+Parts I, III and IV</a>. A nonsingular non-self-adjoint sampled
+transition differs from each same-contract self-adjoint
+positive-semidefinite comparator on a word of length at most 2h−1. A
+reversal witness can require length 2h. With a common weighted
+singular-value floor s&gt;0, the maximum discrepancy η over words of
+length at most 2h+1 controls transition distance by C_s η. These are
+different statements; the shorter exact horizon is not a Lipschitz
+bound. The manuscript’s general proofs were not all independently
+re-proved by OP01 or KN01.</p>
+<p>For maximal exit rate R&gt;0, uniformization G=R(S−I) with S
+stationary stochastic gives ||G||≤2R and σ_min(K_t)≥exp(−2Rt). The
+sufficient principal-log condition tR&lt;π_const follows from the
+imaginary spectral bound by Gershgorin and analytic functional calculus.
+Single-clock aliasing can persist even with bounded rates when that
+sufficient condition is absent.</p>
+<h2 id="a.-noncommensurate-clocks">A. Noncommensurate clocks</h2>
+<p>Let t,u&gt;0 and t/u irrational. If both K_t and K_u are
+self-adjoint, their commuting integer powers, including inverses, have
+self-adjoint products. Hence exp(vG) is self-adjoint for every v in the
+dense additive group tℤ+uℤ. Continuity extends this to all real v;
+differentiation at zero gives G=G*. Thus a non-detailed-balance
+generator has a non-self-adjoint sampled transition at least at one
+clock, and the inherited exact comparison theorem applies there to each
+ordinary reversible CTMC comparator.</p>
+<p>If two generators G,H have identical words of lengths up to 2h+1 at
+both clocks, take a finite common exit-rate bound for that pair. The
+inherited long-window inverse yields equality of their sampled matrices
+at both clocks. Their exponentials agree on the same dense group, hence
+everywhere; differentiation yields G=H. No prior numerical bound on exit
+rates is needed for exact pairwise uniqueness. A uniform stability
+assertion is different.</p>
+<h2 id="b.-commensurate-clocks-with-a-sufficient-rate-restriction">B.
+Commensurate clocks with a sufficient rate restriction</h2>
+<p>Let t=pd, u=qd, for positive coprime integers p,q and d&gt;0. Bézout
+gives integers m,k with mp+kq=1. Then exp(dG)=K_t^m K_u^k. If both
+long-window observations agree for G,H, they give the same exp(dG). If
+the common maximal rate bound satisfies dR&lt;π_const, the principal
+logarithm recovers dG and dH, proving equality. If both original sampled
+transitions are self-adjoint, the recovered matrix is self-adjoint and,
+by the principal-strip condition, positive definite; its principal
+logarithm gives G=G*. This works even if tR and uR exceed π_const.</p>
+<p>Without a rate restriction, a three-state circulating generator with
+clockwise and counterclockwise rates a,b&gt;0 and a−b=4π_const/(√3 d)
+has centered eigenvalues −3(a+b)/2 ± i√3(a−b)/2. At d its phase is an
+integer turn. At every integer multiple of d the transition equals that
+of a reversible generator whose two rates both equal (a+b)/2. The two
+clocks give exactly the same all-word laws. This extends the original
+single-clock witness; dR≥π_const is not asserted to imply aliasing for
+every model.</p>
+<h2 id="c.-a-deterministic-stability-estimate">C. A deterministic
+stability estimate</h2>
+<p>Take positive integers m,k and δ=mt−ku&gt;0 with δR&lt;π_const (for
+irrational ratios arbitrarily small positive such combinations exist;
+for commensurate clocks Bézout and its integer shifts work). Define
+A_G=K_t(G)^m, B_G=K_u(G)^k, C_G=exp(δG)=A_G B_G^−1, and analogously for
+H. Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>C</mi><mi>G</mi></msub><mo>−</mo><msub><mi>C</mi><mi>H</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>B</mi><mi>G</mi></msub><mo>=</mo><msub><mi>A</mi><mi>G</mi></msub><mo>−</mo><msub><mi>A</mi><mi>H</mi></msub><mo>−</mo><msub><mi>C</mi><mi>H</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>B</mi><mi>G</mi></msub><mo>−</mo><msub><mi>B</mi><mi>H</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">(C_G-C_H)B_G=A_G-A_H-C_H(B_G-B_H).</annotation></semantics></math></p>
+<p>This identity does not assume G and H commute. Stationary stochastic
+positive-time operators are contractions; telescoping powers and the
+inverse bound give</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>C</mi><mi>G</mi></msub><mo>−</mo><msub><mi>C</mi><mi>H</mi></msub><mo stretchy="false" form="postfix">∥</mo><mo>≤</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>R</mi><mi>k</mi><mi>u</mi></mrow></msup><mo stretchy="false" form="prefix">{</mo><mi>m</mi><mo stretchy="false" form="postfix">∥</mo><msub><mi>K</mi><mi>t</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>G</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>K</mi><mi>t</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">∥</mo><mo>+</mo><mi>k</mi><mo stretchy="false" form="postfix">∥</mo><msub><mi>K</mi><mi>u</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>G</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>K</mi><mi>u</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">∥</mo><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\|C_G-C_H\|\le e^{2Rku}\{m\|K_t(G)-K_t(H)\|+k\|K_u(G)-K_u(H)\|\}.</annotation></semantics></math></p>
+<p>Writing η_t,η_u for maximum long-window word discrepancies and
+s=exp(−2R max(t,u)), the inherited inverse and the principal-log
+Lipschitz bound C_log(δ) yield</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>G</mi><mo>−</mo><mi>H</mi><mo stretchy="false" form="postfix">∥</mo><mo>≤</mo><msub><mi>C</mi><mo>log</mo></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>e</mi><mrow><mn>2</mn><mi>R</mi><mi>k</mi><mi>u</mi></mrow></msup><msub><mi>C</mi><mi>s</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><msub><mi>η</mi><mi>t</mi></msub><mo>+</mo><mi>k</mi><msub><mi>η</mi><mi>u</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\|G-H\|\le C_{\log}(\delta)e^{2Rku} C_s(m\eta_t+k\eta_u).</annotation></semantics></math></p>
+<p>In the smaller explicit regime ρ=exp(2Rδ)−1&lt;1, log(I+X) and
+telescoping powers give C_log(δ)≤1/[δ(1−ρ)]. Otherwise use the inherited
+compact-class resolvent estimate if δR&lt;π_const. The constants may be
+very large. This is a comparison between physically admissible
+generators, not a prescription to take logarithms of arbitrary noisy
+estimates. Choosing H=G* connects long-window reversal differences to
+the generator skew; actual sample-size claims still require statistical
+assumptions and known clock accuracy.</p>
+<h2 id="d.-a-finite-illustration-not-an-experiment">D. A finite
+illustration, not an experiment</h2>
+<p>Set R=a+b=8, a−b=4π_const/√3, uniform π, and E rows
+(0.2,0.8),(0.5,0.5),(0.8,0.2). The pair of slow clocks 1 and 1.02 can
+recover the short-time transition at δ=0.02 algebraically. The explicit
+log-series multiplier before C_s is approximately 7.13×10^8. The
+original script evaluates the circle model and a noncommuting generator
+pair with 80-decimal arithmetic; it checks the exact identities and
+illustrates the potentially extreme noise amplification. See <a
+href="evidence/op01/replay.py">source</a>, <a
+href="evidence/op01/clock_scan.csv">clock scan</a> and <a
+href="evidence/op01/results.json">results</a>.</p>
+<p>The practical scientific distinction is between detecting an
+inconsistency with a reversible explanation, identifying an entire
+generator, and estimating its antisymmetric component with useful
+accuracy. More observations at the original aliased interval cannot
+break exact aliasing. A second clock may resolve exact ambiguity without
+resolving statistical conditioning. A directly accessible short
+observation interval can be much more useful than algebraically
+reconstructing one from long intervals.</p>
+<p>Related established literature: Yue, Thunberg &amp; Gonçalves,
+<em>Inverse Problems for Matrix Exponential in System Identification:
+System Aliasing</em> (2016), <a
+href="https://arxiv.org/abs/1605.06973">arXiv:1605.06973</a>, and <a
+href="https://arxiv.org/abs/1605.08590">Systems Aliasing in Dynamic
+Network Reconstruction</a>. The present note connects existing
+matrix-exponential tools with the inherited calibrated-word results; it
+makes no priority claim.</p>
+<footer>AI-Native Science / New Science Movement · Selected research-stage scientific material</footer></main></body></html>

@@ -19,4 +19,6 @@ Original third-party publications (including the NIST PDF), linked websites and 
 
 The later scientific collections have their own explicit rights and attribution statements: [Field Notes](long-horizon-research/LICENSE.md), [Scientific Knowledge in Use](scientific-knowledge-in-use/LICENSE.md), [How AI Research Becomes Cumulative Science](cumulative-science/LICENSE.md), and [Scientific Knowledge in Research](research-resources/LICENSE.md). These selected releases do not extend permission to underlying private archives.
 
+[Scientific Continuations](scientific-continuations/LICENSE.md) has its own selected-edition license and attribution.
+
 后续公开科学作品与资源的许可见各自目录的明确说明；不扩展至未公开的私人历史及科研原件。

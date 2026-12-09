@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KN01｜何时词法完全反演对称，却仍能排除普通可逆连续时间解释？</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}} main{min-width:0} math[display="block"]{max-width:100%;overflow-x:auto} @media(max-width:520px){main{padding:18px 14px 48px}}</style></head><body><main><nav><a href="../index.html">Scientific Continuations / 科研后继</a><a href="KN01-observations.zh-CN.md">Source Markdown</a><a href="../LICENSE.html">Rights / 许可</a></nav><h1
+id="kn01何时词法完全反演对称却仍能排除普通可逆连续时间解释">KN01｜何时词法完全反演对称，却仍能排除普通可逆连续时间解释？</h1>
+<p>来源：AI-Native Science contributors /
+KN01，2026-12-09。下文保留原科学使用笔记的两节科学正文；原件定位见 <a
+href="../index.html">README</a>。公开候选，尚未授权发布。</p>
+<h2 id="直接可用的判断">直接可用的判断</h2>
+<p>平稳齐次有限
+CTMC，正时延采样，共同校准，发射给定隐路径时独立，固定发射合同与平稳分布。普通详细平衡
+H=H*（L²(π) 中），不是带奇变量的广义反演。对选定符号 a，取条件发射概率
+e_i=P(Y=a|X=i)，已知边缘概率 m=πe，f=e−m，V=〈f,f〉_π。V
+是校准条件均值方差，不是观测 Bernoulli 方差。定义</p>
+<pre><code>C_k=P(Y_0=a,Y_{kt}=a)−m²=〈f,K_t^k f〉_π, k≥1.</code></pre>
+<p>普通可逆 CTMC 的 K_t=exp(tH) 自伴正定。于是
+C_1=||exp(tH/2)f||²≥0；任意自伴采样矩阵的 C_2=||K_tf||²，Cauchy–Schwarz
+给出 V C_2−C_1²≥0。若
+V=0，则这个符号没有区分能力，换用非恒定条件均值。若
+V&gt;0，可比较两个观测时刻或三个观测时刻（第二个时延通过三词的中间符号求和）。</p>
+<ul>
+<li>C_1&lt;0：排除普通可逆 CTMC（以及 PSD 采样比较者）。</li>
+<li>VC_2−C_1²&lt;0：排除共同校准的自伴采样比较者，包括但不限于普通可逆
+CTMC。</li>
+<li>两者不被违反：不能推断可逆或完整生成元唯一。</li>
+</ul>
+<p>若 m,V 已知，估计误差分别满足 |ĉ_k−C_k|≤ε_k，可用 ĉ_1+ε_1&lt;0 或
+V(ĉ_2+ε_2)−max(|ĉ_1|−ε_1,0)^2&lt;0
+作为保守排除条件。其余误差来源需要另建合同，不是有限样本最优率或经验可行性声明。</p>
+<h2
+id="用在已有科学原件的哪个具体例子">用在已有科学原件的哪个具体例子</h2>
+<p><a
+href="https://github.com/YBrighter/calibrated-time-arrow/blob/75edf01e2b9bab876c3244f02c223d99706a1dca/paper/MANUSCRIPT.md#L146-L189">原
+P10-R01 Part IV</a> 的三状态循环，OP01 §4 取均匀
+π、R=a+b=8、a−b=4π_const/√3、e=(.2,.5,.8)。m=.5，V=.06。直接利用既有循环谱可得</p>
+<pre><code>C_k=.06 exp(−12kt) cos(2π_const kt),
+V C_2−C_1²=−(.06)² exp(−24t) sin²(2π_const t).</code></pre>
+<p>整数 t：原可逆比较者与非可逆 G
+的采样矩阵完全相同，不能排除；非整数半整数 t（如 0.5 或 1.5）：采样 K_t
+自伴、所有词反演对称，但 C_1&lt;0，排除普通可逆连续时间解释。其余非整数
+t：后一个矩行列式严格负，排除同合同自伴采样矩阵。这个特定族的结论不是通用三词比较定理。不同目标仍需不同合同，尤其不能由这些判据获得
+G 完整辨识或不可逆通量的稳定估计。</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">t</th>
+<th style="text-align: right;">C_1</th>
+<th style="text-align: right;">C_2−C_1²/V</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0.02</td>
+<td style="text-align: right;">0.0468255039</td>
+<td style="text-align: right;">−5.8320654e−4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">−1.4872513e−4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3.6865274e−7</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">2.8770584e−7</td>
+<td style="text-align: right;">−2.2016832e−14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1.25</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−5.6145738e−15</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">−9.1379878e−10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2.2650807e−12</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>t=1.5 时，在固定边缘概率条件下，同符号二词概率对任何普通可逆 CTMC
+比较者的差至少
+9.1379878e−10，虽词反演差精确为零。若研究目标只是排除普通可逆解释，这提供比完整拟合更直接的判断；若可以直接选择
+t=.5，负协方差信号显著增强。t=1.02
+的矩缺口非常小，不能把精确排除当成可行统计。未估计实际混合、时钟误差、噪声或样本量。</p>
+<footer>AI-Native Science / New Science Movement · Selected research-stage scientific material</footer></main></body></html>
