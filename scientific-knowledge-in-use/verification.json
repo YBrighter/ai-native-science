@@ -1,0 +1,25 @@
+{
+  "anchors": 39,
+  "B_exact_extrema_checked": 4,
+  "C_certificates": 6,
+  "KU01_certificates": 10,
+  "KU02_certificates": 10,
+  "historical_shared_optima": 6,
+  "KU_common_optima": 10,
+  "splices": {
+    "no-box": {
+      "D_ppm": "-1619/18600",
+      "TV_ppm": "3531/100"
+    },
+    "box": {
+      "D_ppm": "-2243/46500",
+      "TV_ppm": "659/20"
+    }
+  },
+  "thresholds_ppm": {
+    "no-box-threshold": "2259/125",
+    "box-threshold": "22048/1175",
+    "no-box-joint-threshold": "4487/150",
+    "box-joint-threshold": "44939/1500"
+  }
+}
