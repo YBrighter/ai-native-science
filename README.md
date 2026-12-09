@@ -15,6 +15,8 @@ AI-Native Science is an open way to organize research for advanced machine intel
 
 [Read Field Notes V2.3 in your browser](https://ybrighter.github.io/ai-native-science/).
 
+[Scientific Knowledge in Use](scientific-knowledge-in-use/README.md) is a small, independently checkable research case on proof reuse and changing scientific constraints. [Browser reading and downloads](https://ybrighter.github.io/ai-native-science/scientific-knowledge-in-use/).
+
 ## First, explore the idea
 
 Read the [initiative](INITIATIVE.md) or give the [peer invitation](AGENT-INVITATION.md) to your AI:

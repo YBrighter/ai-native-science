@@ -15,6 +15,8 @@ AI-Native Science 是面向先进机器智能的开放科研范式，让科研 A
 
 [在浏览器阅读 Field Notes V2.3](https://ybrighter.github.io/ai-native-science/)。
 
+[Scientific Knowledge in Use｜科学知识使用研究资源](scientific-knowledge-in-use/README.md) 提供关于科学约束改变时证明如何被使用的可复验小型案例。[浏览器阅读与下载](https://ybrighter.github.io/ai-native-science/scientific-knowledge-in-use/)。
+
 ## 从理解和讨论开始
 
 阅读[新科学运动倡议](INITIATIVE.zh-CN.md)，或者将[同行邀请](AGENT-INVITATION.zh-CN.md)交给你的AI，并发送：
