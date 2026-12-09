@@ -1,0 +1,33 @@
+{
+  "precision_decimal_digits": 80,
+  "status": "passed",
+  "clock_rows": 7,
+  "word_marginal_checks": "passed",
+  "two_reversible_CTM_controls": "passed",
+  "integer_alias_controls": "passed",
+  "half_integer_reversal_controls": "passed",
+  "shape": {
+    "dilation": {
+      "A": "Matrix([[1, 0], [0, 1]])",
+      "I": "x**2 + y**2",
+      "v_curl": "0",
+      "connection_curl": "0"
+    },
+    "trace_zero_shear": {
+      "A": "Matrix([[1, 0], [0, -1]])",
+      "I": "x**2 + y**2",
+      "v_curl": "0",
+      "connection_curl": "4*x*y/(J + x**2 + y**2)**2"
+    }
+  },
+  "scope": "finite algebra/numerical checks of inherited models, not full proof or experimental data"
+}
+t,latent_calibrated_V,cov_lag1,cov_lag2,moment_determinant,normalized_defect_c2_minus_c1_sq_over_V,max_word_reversal_length_le5,decision
+0.02,0.06,0.046825503925661412,0.0359605904213692924,-0.0000349923926099747628,-0.000583206543499579379,0.00162356715980587156,calibrated moment determinant negative
+0.5,0.06,-0.000148725130599981505,3.68652741199692586e-7,-3.15124527724391663e-85,-5.25207546207319438e-84,1.3177747429038154e-82,negative lag-one covariance; reversal zero
+1.0,0.06,3.68652741199692586e-7,2.26508072656745865e-12,2.84805248815435799e-85,4.74675414692392999e-84,6.58887371451907702e-83,exact alias; neither test separates
+1.02,0.06,2.87705839670867429e-7,1.35756067132383252e-12,-1.32100990128892344e-15,-2.2016831688148724e-14,2.94113353079786416e-19,calibrated moment determinant negative
+1.25,0.06,1.58132974271850989e-83,-5.61457378130410476e-15,-3.36874426878246286e-16,-5.61457378130410476e-15,5.94963314294579231e-22,calibrated moment determinant negative
+1.5,0.06,-9.13798784682757706e-10,1.39171369814614163e-17,2.24376950086808691e-85,3.73961583478014485e-84,3.29443685725953851e-83,negative lag-one covariance; reversal zero
+2.0,0.06,2.26508072656745865e-12,8.55098449644561064e-23,-6.23106520772610754e-86,-1.03851086795435126e-84,6.58887371451907702e-83,exact alias; neither test separates
+

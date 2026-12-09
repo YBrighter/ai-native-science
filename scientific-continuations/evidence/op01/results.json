@@ -1,0 +1,19 @@
+{
+  "precision_decimal_digits": 80,
+  "a": "7.627598728468436",
+  "b": "0.3724012715315643",
+  "R": "8.0",
+  "stationary_generator_skew_norm": "12.56637061435917",
+  "t": "1.02",
+  "u": "1.0",
+  "delta": "0.02",
+  "rho": "0.3771277643359571",
+  "difference_clock_error_max_entry": "3.452813614735434e-77",
+  "reconstructed_generator_error_max_entry": "2.108445913964871e-75",
+  "explicit_log_series_bound_factor": "713317275.334516",
+  "noncommuting_pair_residual_max_entry": "4.888944296173155e-80",
+  "noncommuting_pair_generator_distance": "6.283185307179586",
+  "noncommuting_pair_upper_bound": "346905.1679640321",
+  "assertions": "passed",
+  "note": "Numerical residuals near 1e-80 indicate roundoff, not exact nonzero probabilities. Exact statements follow from algebra."
+}
