@@ -1,0 +1,37 @@
+A: fully quantized scale and shear; resolvent vs quadrature
+A lam=0.0 shear=False {'e': 1.4179366619869707, 'c': 0.6630050558960487, 'harm': 0.663005068443038, 'defect': -1.2546989225370453e-08, 'mean': 1.0719803947357034, 'var': 2.212491360779862} Ieff= 1.5082841240908849
+A lam=0.0 shear=True {'e': 1.417936661986725, 'c': 0.6630050558959961, 'harm': 0.6466841638259783, 'defect': 0.016320892070017856, 'mean': 1.0719803947355593, 'var': 1.7777632521299798} Ieff= 1.5082841240910045
+coarse truncation discrepancy 64 0.6787053960416873 0.6787058634272138
+A lam=0.15 shear=False {'e': 1.5188323043734107, 'c': 0.6787058319216427, 'harm': 0.6787058810763009, 'defect': -4.9154658232630766e-08, 'mean': 0.9849743090716438, 'var': 1.846010472794534} Ieff= 1.4733923785046408
+A direct momentum dispersion: 0.6786999103319146 0.6787043381535794 0.6787058140941343
+A lam=0.15 shear=True {'e': 1.4971025136100085, 'c': 0.6719716520442343, 'harm': 0.6574884824795535, 'defect': 0.014483169564680765, 'mean': 1.0334170309658934, 'var': 1.8230498266067912} Ieff= 1.4881580152345064
+A direct momentum dispersion: 0.6719654214208503 0.6719700925458482 0.6719716495875141
+A2: two independent coordinate deformations with bare kinetic mixing
+A2 cross= 0.0 C= [[0.8193077960349651, 2.832118729616337e-14], [2.832118729616337e-14, 0.6883053557771779]] pointwise inverse mean= [[0.8193077971372617, 0.0], [0.0, 0.6883053557772356]] defect eigenvalues= [-1.1022965880685365e-09, -5.773086958918683e-14]
+A2 cross= 0.42 C= [[0.92338076404748, -0.2682363388996226], [-0.2682363388996226, 0.770491140019304]] pointwise inverse mean= [[0.921548364788956, -0.26666507940217976], [-0.26666507940217976, 0.769005349628948]] defect eigenvalues= [7.830678198224382e-05, 0.003239882866897844]
+B: exact radial sector, common coordinate with N matter modes
+B N=   1, Ieff/N=1.1905217805, arithmetic/N=1.4316855882, energy excess=0.2212370171, Var(I)=0.98617757
+B N=   2, Ieff/N=1.2612735143, arithmetic/N=1.4147773064, energy excess=0.2318495390, Var(I)=1.5884296
+B N=   4, Ieff/N=1.3166693978, arithmetic/N=1.4069057281, energy excess=0.2386908844, Var(I)=2.8230888
+B N=  16, Ieff/N=1.3753367062, arithmetic/N=1.4015901069, energy excess=0.2448821054, Var(I)=10.295556
+B N=  64, Ieff/N=1.3935312196, arithmetic/N=1.4003867018, energy excess=0.2466198536, Var(I)=40.22583
+B N= 256, Ieff/N=1.3983625880, arithmetic/N=1.4000959536, energy excess=0.2470683294, Var(I)=159.9581
+B N=1024, Ieff/N=1.3995893620, arithmetic/N=1.4000239425, energy excess=0.2471813671, Var(I)=638.89005
+B N=4096, Ieff/N=1.3998972598, arithmetic/N=1.4000059828, energy excess=0.2472096846, Var(I)=2554.6186
+C soft-frequency distribution s=0.25 Omega=0.1: I=2, (I-K/Omega^2)/Omega^s=1.72454025, asymptote=1.72580897
+C soft-frequency distribution s=0.25 Omega=0.01: I=2, (I-K/Omega^2)/Omega^s=1.72578638, asymptote=1.72580897
+C soft-frequency distribution s=0.25 Omega=0.001: I=2, (I-K/Omega^2)/Omega^s=1.72580857, asymptote=1.72580897
+C soft-frequency distribution s=0.25 Omega=0.0001: I=2, (I-K/Omega^2)/Omega^s=1.72580896, asymptote=1.72580897
+C soft-frequency distribution s=0.70 Omega=0.1: I=0.714285714, (I-K/Omega^2)/Omega^s=0.537795889, asymptote=0.542610259
+C soft-frequency distribution s=0.70 Omega=0.01: I=0.714285714, (I-K/Omega^2)/Omega^s=0.542368733, asymptote=0.542610259
+C soft-frequency distribution s=0.70 Omega=0.001: I=0.714285714, (I-K/Omega^2)/Omega^s=0.542598154, asymptote=0.542610259
+C soft-frequency distribution s=0.70 Omega=0.0001: I=0.714285714, (I-K/Omega^2)/Omega^s=0.542609652, asymptote=0.542610259
+C soft-frequency distribution s=1.40 Omega=0.1: I=0.357142857, (I-K/Omega^2)/Omega^s=0.315565683, asymptote=0.367866502
+C soft-frequency distribution s=1.40 Omega=0.01: I=0.357142857, (I-K/Omega^2)/Omega^s=0.354721633, asymptote=0.367866502
+C soft-frequency distribution s=1.40 Omega=0.001: I=0.357142857, (I-K/Omega^2)/Omega^s=0.364564642, asymptote=0.367866502
+C soft-frequency distribution s=1.40 Omega=0.0001: I=0.357142857, (I-K/Omega^2)/Omega^s=0.367037112, asymptote=0.367866502
+C divergent moment s=-0.70 Omega=0.01: K/Omega^(2+s)=1.40352102, asymptote=1.43195706
+C divergent moment s=-0.70 Omega=0.0001: K/Omega^(2+s)=1.43082499, asymptote=1.43195706
+C divergent moment s=-0.20 Omega=0.01: K/Omega^(2+s)=1.9242682, asymptote=2.91953386
+C divergent moment s=-0.20 Omega=0.0001: K/Omega^(2+s)=2.52331056, asymptote=2.91953386
+All final checks passed.

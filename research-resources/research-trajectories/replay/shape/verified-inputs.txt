@@ -1,0 +1,3 @@
+Historical input lock, verified by EO03 against independently obtained Library documents. Private paths removed; hashes unchanged.
+93ca4ea98a2f7e1c462c5b3b734d63de3be29b1fdd636bd44ae7f8ec86f5c342  GT04_08_共同尺度变化的物质惯性与潮汐响应.md (16995 bytes)
+acbf2b8d2a6c8c0895c8a7f0805281419debc6d5e760f8f0269296ed24bcacae  GT04_09_相对论物质的形变惯性与真空曲率响应.md (21874 bytes)

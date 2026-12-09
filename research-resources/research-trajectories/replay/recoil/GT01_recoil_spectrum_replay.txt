@@ -1,0 +1,21 @@
+M=1, q=1, incoming uniform momentum density on [-8,8]; coefficients are transition probability / (g^2 T) at order g^2
+omega=0.80, pstar=1.89204087, rate_limit=1.79779795, numerical rates [T=100,400,1600,6400]
+   100: 1.94542507, quadrature err 1e-07
+   400: 1.84346703, quadrature err 1.5e-07
+  1600: 1.81180022, quadrature err 1.8e-07
+  6400: 1.80119724, quadrature err 1.8e-07
+omega=0.95, pstar=3.57929136, rate_limit=12.774808, numerical rates [T=100,400,1600,6400]
+   100: 16.9427814, quadrature err 3e-07
+   400: 13.4961508, quadrature err 7e-07
+  1600: 12.9176919, quadrature err 1.2e-06
+  6400: 12.8107124, quadrature err 1.3e-06
+omega=1.00, pstar=inf, rate_limit=0, numerical rates [T=100,400,1600,6400]
+   100: 18.7288627, quadrature err 9.1e-07
+   400: 6.97721789, quadrature err 5.8e-07
+  1600: 1.77777576, quadrature err 1.6e-07
+  6400: 0.378390999, quadrature err 3.8e-08
+omega=1.05, pstar=inf, rate_limit=0, numerical rates [T=100,400,1600,6400]
+   100: 0.538339146, quadrature err 4.9e-08
+   400: 0.246426674, quadrature err 2.3e-08
+  1600: 0.0788677804, quadrature err 1e-08
+  6400: 0.0198992491, quadrature err 9.9e-09

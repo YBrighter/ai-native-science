@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>gt02-19-results.zh — Scientific research resources</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}}</style></head><body><main><nav><a href="../../index.html">Research resources / start</a><a href="gt02-19-results.zh.md">Source Markdown</a></nav><h2 id="实际复演数值收敛及错误记录">7. 实际复演、数值收敛及错误记录</h2>
+<p>程序 replay.py 实际执行，输出 replay.txt。A 用 2D 谐振子及带 λ x²y² 的非因子化束缚母体，真实 H(0) 用截断 Fock 基求谱（D²保留），通过 reduced resolvent 求 C；独立 Gauss-Hermite 坐标积分取得 &lt;1/X&gt;。有额外交叉势时再直接求两个非零 P 的完整低能谱，Richardson 外推与响应式一致。n=64/80 的二维单形变检查结果如下，J=.9：</p>
+<table>
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 22%"/>
+<col style="width: 22%"/>
+<col style="width: 22%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>物质势</th>
+<th>形变</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: right;">&lt;1/X&gt;</th>
+<th style="text-align: right;">正缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>各向同频谐振</td>
+<td>整体伸缩</td>
+<td style="text-align: right;">.6630050559</td>
+<td style="text-align: right;">.6630050684</td>
+<td style="text-align: right;">理论 0，数值差−1.25e−8</td>
+</tr>
+<tr class="even">
+<td>各向同频谐振</td>
+<td>剪切</td>
+<td style="text-align: right;">.6630050559</td>
+<td style="text-align: right;">.6466841638</td>
+<td style="text-align: right;">.0163208921</td>
+</tr>
+<tr class="odd">
+<td>wx=.8,wy=1.3,λ=.15</td>
+<td>整体伸缩</td>
+<td style="text-align: right;">.6787058319</td>
+<td style="text-align: right;">.6787058811</td>
+<td style="text-align: right;">理论 0，数值差−4.92e−8</td>
+</tr>
+<tr class="even">
+<td>同上</td>
+<td>剪切</td>
+<td style="text-align: right;">.6719716520</td>
+<td style="text-align: right;">.6574884825</td>
+<td style="text-align: right;">.0144831696</td>
+</tr>
+</tbody>
+</table>
+<p>首个简谐对照的两种完整谱恰相同，是 y 坐标的 Fourier 酉变换将 D_y 变为 −D_y 且保持其裸 H 不变；不能因此误判联络缺口相同，物质真实位置分布不同。增加交叉位置势后完整谱差也出现。A2 独立双伸缩，J11=.9,J22=1.2，J12=0 时 C−&lt;X^−1&gt; 数值范数 1.10e−9；J12=.42 时正缺口的两个本征值分别约 7.83068e−5、.00323988。基截断 100/120 交叉收敛。初期单形变 n=22 不足以验证调和平均等号，差达 8.1e−4；n=64 时交叉势的缺口等号误差约 4.7e−7。双形变 n=64 的对角等号检查亦差 1.1e−6。通过提高截断、而非宣称物理负缺口修正。当前等号的残余负误差属于截断误差，严格正性由 (7)–(10) 保证。径向 N=1 的 n=40 截断起初相对误差超过 1e−8，已提升到 64/100。程序不声称以数值认证严格谱下界。</p>
+<p>B: N 个谐振自由度的真实 joint 基态 O(N) 对称且唯一，使用旋转 singlet 的 SU(1,1) 径向表示：裸能谱为 2n+N/2，D=i(K_+−K_-)，I=2K_0+K_++K_-，K_+ 的矩阵元 sqrt[(n+1)(n+N/2)]。完整定 P Hamiltonian 与矩阵 inverse 的两种算法核验 (13)；径向截断 64/100 一致。j0=.9，J_eff/N 从 N=1 的 1.1905217805，N=16 的 1.3753367062，N=256 的 1.3983625880，趋 N=4096 的 1.3998972598，解析极限 1.4。完整能量超额从 .22124 到 .24721，低于严格上界 1/(4j0)=.27778。Var(I) 在数值族近似 ∝N，但不是 (21) 的额外解析假设。</p>
+<p>C: 对 (25) 的频率积分使用低频重标度与独立对数积分，检查 s=.25,.7,1.4 的有限惯性修正；s=−.7,−.2 的发散族及慢收敛明确保留。端点指数接近零时不能以有限 Ω 的小偏差冒充渐近值；程序没有把 s=−.2 的慢收敛值称为已达到极限。所有最终断言通过，解析结果为主要证据。程序依赖 Python、NumPy、SciPy；非实验、非有限 N 完整 QFT 或量子引力的仿真。</p>
+<footer>AI-Native Science · Reading view of gt02-19-results.zh.md. Source Markdown is authoritative; refer to the accompanying source and rights statements.</footer></main></body></html>

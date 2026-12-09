@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Additional source: matching a rank-three product group to visible gauge couplings — Scientific research resources</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}}</style></head><body><main><nav><a href="../../index.html">Research resources / start</a><a href="README.md">Source Markdown</a></nav><h1 id="additional-source-matching-a-rank-three-product-group-to-visible-gauge-couplings">Additional source: matching a rank-three product group to visible gauge couplings</h1>
+<p><strong>Information boundary:</strong> this was not in the original 15-member KU03/04 selection. KU03 retrieved the complete CP202 archive to answer the gauge-matching question and read this manuscript. The original <code>replay.py</code> is newly included in this resource edition from that same locked parent; its execution here is EO01 reproduction, not a claim that KU03 ran it. No full CP202 archive is included.</p>
+<p><a href="unification/SCIENCE.html">Actual scientific manuscript</a> · <a href="unification/results.json">Actual saved numerical results</a> · <a href="unification/replay.py">Original matching solver</a></p>
+<p>The manuscript develops CP201 <code>chiral_parent</code>, <strong>not</strong> the two-condensate <code>uv_chiral</code> model. Read that <a href="../initial/sources/201/chiral_parent/SCIENCE.html">parent’s field table, action and §§3–6</a> first. The following is an English guide to the dependency, preserving the original scientific conditions.</p>
+<h2 id="what-you-can-inspect-and-use">What you can inspect and use</h2>
+<p>In §1 the link has a rank-three v VEV, r=4m_Q/(λv), m_X=λv/r. Gauge inverse couplings A_i=α_i⁻¹ are projected onto the two parent couplings by</p>
+<pre><code>(A1,A2,A3) = A5(1,1,1) + A4(8/5,0,1)
+D = A1 + 3 A2/5 − 8 A3/5 = 0
+K = A1/3 − 4 A2/5 + 7 A3/15 = A4 &gt; 0.</code></pre>
+<p>Read the actual mass table: the two physical color-octet poles have a joint product 2λ²v², and the auxiliary color chiral block has one gauge null direction. These relations prevent independent manipulation of threshold masses. At fixed μ_w and N, §2 uses the Higgs product <code>P_H = |ab−μ_H μ_C| μ_w/(v²|μ_H|)</code> in the projected matching equation. In the weak bounded-coupling, leading-log hierarchy the apparent gain from r≪1 disappears when the full SU(4) adjoint at m_X is decoupled above v; the corrected term is +(13/11)log r. For r≫1 one must evaluate SU(4) at its own breaking scale, giving −(20/11)log r. Both decrease the required positive inverse coupling. The minimal r=1 example at g5=.75, g4=2 gives a <em>formal</em> A4≈−6.785; it is not a matched physical solution. <code>minimal_model</code> in the JSON contains the fixed-coupling r scan, not fitted solutions at each r.</p>
+<p>Section 3 adds a vectorlike 10 pair and a propagating 24, with the actual renormalizable superpotential</p>
+<pre><code>W_new = Mcal Tr Σ²/2 + ζ Tr(Σ Q barQ)
+        + barU [m10 + η ρ_wedge²5(Σ)] U.
+δ = ζ v²/Mcal,    Σ_c = −2δ/5,    Σ_w = 3δ/5.
+m10 = μ_Q − ηδ/5.
+M_Q' = |μ_Q|,    M_U' = |μ_Q − ηδ|,    M_E' = |μ_Q + ηδ|.</code></pre>
+<p>The incomplete thresholds are thus derived from the link rather than assigned arbitrary masses. Their effects include positive differential logarithms in D and K, while the full 10 pair has equal total one-loop index (3,3,3). The small Q’ mass requires an additional cancellation. The 24 contributes its own mass blocks and visible threshold. The solver follows the actual pole list, confines/replaces preon degrees of freedom, and solves all three matching equations. Its default inputs are defined in <code>Inputs</code>; the source gives the precise fixed values and physical approximations.</p>
+<table>
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 26%"/>
+<col style="width: 26%"/>
+<col style="width: 26%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Existing matching case</th>
+<th style="text-align: right;">v (GeV)</th>
+<th style="text-align: right;">A4</th>
+<th style="text-align: right;">g4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>One-loop</td>
+<td style="text-align: right;">5.11383e16</td>
+<td style="text-align: right;">2.50723</td>
+<td style="text-align: right;">2.23876</td>
+</tr>
+<tr class="even">
+<td>Gauge-only two-loop light running, one-loop heavy matching</td>
+<td style="text-align: right;">5.13147e16</td>
+<td style="text-align: right;">3.36478</td>
+<td style="text-align: right;">1.93253</td>
+</tr>
+</tbody>
+</table>
+<p>The second case has an actual color-bridge relative coefficient of 1.31158e−6 at fixed same Yukawas, μ_w=3 TeV and the indicated normalization. The result is not a lifetime. The output provides the named physical poles, differential beta charges, residuals, and sensitivity cases, including α_s and an added fixed top-Yukawa trace. The original script can be rerun as-is (see <a href="../REPLAY.html">reproduction instructions</a>); this edition’s re-run matched the archived JSON byte for byte. This checks the original calculation, not independent validation of the assumed truncation, strong K, all higher-loop effects, or the low-energy measurements.</p>
+<p>The common-budget constraint is explicit: baseline visible b5=4; the 10 pair costs 3; the 24 costs 5. Above the full mediator threshold b5=−4. The original result demonstrates a positive finite-window match, not complete weak asymptotic freedom. The 10 here is a split spectator with vector charge, <strong>not</strong> automatically the propagating heavy-flavor 10 from <code>families</code>. The choice of a cutoff versus a full weak-UV requirement therefore changes how the same scientific resource can be used. Section 5 identifies what else must change in the stipulated renormalizable splitting class. No new proposed action is introduced here.</p>
+<footer>AI-Native Science · Reading view of README.md. Source Markdown is authoritative; refer to the accompanying source and rights statements.</footer></main></body></html>

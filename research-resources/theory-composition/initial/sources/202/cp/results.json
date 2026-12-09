@@ -1,0 +1,156 @@
+{
+  "CQ81_independent_local_mass_phase": {
+    "epsilon": 0.1865504385,
+    "c5_M_over_cutoff": 1e-06,
+    "plus_convention_theta_displacement": 6.0000000000010005e-06,
+    "max_elementwise_mass_matrix_error_after_rephasing": 1.1102230246254686e-16,
+    "max_pole_difference": 8.881784197001252e-16,
+    "J_left": [
+      -3.1600000035478194e-05,
+      -3.160000001389165e-05
+    ],
+    "J_right": [
+      -3.155054853716898e-05,
+      -3.155054853414818e-05
+    ],
+    "colored_Dirac_fundamentals_above_thresholds": 18,
+    "b3_above_thresholds": -1
+  },
+  "UV_parent_and_spectators": {
+    "b5_before_spectators": 3,
+    "b5_with_two_fundamental_pairs": 1,
+    "max_PQ_charged_invariant_degree_in_tested_class": 2,
+    "degree_upper_bound_if_zero_one_loop_beta_is_weakly_UV_complete": 3,
+    "tested_cyclic_moduli": [
+      2,
+      64
+    ],
+    "anomaly_free_phase_assignments_on_X_A_r": 127
+  },
+  "three_generation_color_thresholds": {
+    "real_reference": {
+      "abs_tau": 0.04,
+      "arg_tau": 0.0,
+      "arg_X": 0,
+      "plus_convention_theta_relative_to_real_mass_branch": 8.624766690202433e-14,
+      "unit_K_CKM_quartet": -3.157196726277789e-16,
+      "unit_K_up_degenerate": false,
+      "unit_K_Im_det_up_down_commutator": -2.3163434654699917e-60,
+      "unit_K_up_poles_ascending": [
+        0.5280922719595856,
+        0.5872478340848861,
+        0.613399163399463
+      ],
+      "unit_K_down_poles_ascending": [
+        8.067673778936934e-12,
+        1.3905880754325973e-09,
+        5.875047587676682e-07
+      ],
+      "max_abs_confining_scale_over_sX": 0.03995317650290702,
+      "max_abs_sX_over_preon_mass_threshold": 0.008305150722609504
+    },
+    "generic_complex": {
+      "abs_tau": 0.04,
+      "arg_tau": 0.75,
+      "arg_X": 0.32,
+      "plus_convention_theta_relative_to_real_mass_branch": 2.2499999999995124,
+      "unit_K_CKM_quartet": -0.0021288674464350343,
+      "unit_K_up_degenerate": false,
+      "unit_K_Im_det_up_down_commutator": -1.7136366548197765e-49,
+      "unit_K_up_poles_ascending": [
+        0.536259778036734,
+        0.5795568700138214,
+        0.6136279694405751
+      ],
+      "unit_K_down_poles_ascending": [
+        8.06433067334131e-12,
+        1.3902653787583455e-09,
+        5.875564608094073e-07
+      ],
+      "max_abs_confining_scale_over_sX": 0.03995317650290702,
+      "max_abs_sX_over_preon_mass_threshold": 0.008218292041073298
+    },
+    "same_tau_other_high_phase": {
+      "abs_tau": 0.04,
+      "arg_tau": 0.75,
+      "arg_X": -0.47,
+      "plus_convention_theta_relative_to_real_mass_branch": 2.24999999999892,
+      "unit_K_CKM_quartet": -0.0021288674464359225,
+      "unit_K_up_degenerate": false,
+      "unit_K_Im_det_up_down_commutator": -1.7136366547799605e-49,
+      "unit_K_up_poles_ascending": [
+        0.5362597780367339,
+        0.5795568700138215,
+        0.6136279694405748
+      ],
+      "unit_K_down_poles_ascending": [
+        8.064330673333006e-12,
+        1.3902653787583443e-09,
+        5.875564608094075e-07
+      ],
+      "max_abs_confining_scale_over_sX": 0.03995317650290702,
+      "max_abs_sX_over_preon_mass_threshold": 0.0082182920410733
+    },
+    "color_aligned_input": {
+      "abs_tau": 0.039999999999999994,
+      "arg_tau": 2.0943951023931953,
+      "arg_X": 0.32,
+      "plus_convention_theta_relative_to_real_mass_branch": 8.6330891863448e-12,
+      "unit_K_CKM_quartet": 0.002704550733896337,
+      "unit_K_up_degenerate": false,
+      "unit_K_Im_det_up_down_commutator": 1.6299757625268111e-49,
+      "unit_K_up_poles_ascending": [
+        0.5432583386640253,
+        0.5728511579395651,
+        0.6137686276760083
+      ],
+      "unit_K_down_poles_ascending": [
+        8.0622793284758e-12,
+        1.3900669840197842e-09,
+        5.875881535162637e-07
+      ],
+      "max_abs_confining_scale_over_sX": 0.03995317650290702,
+      "max_abs_sX_over_preon_mass_threshold": 0.008145441617101352
+    },
+    "exact_CP_hidden_pi_branch": {
+      "abs_tau": 0.04,
+      "arg_tau": 1.5707963267948966,
+      "arg_X": 1.5707963267948966,
+      "plus_convention_theta_relative_to_real_mass_branch": -1.570796326794338,
+      "unit_K_CKM_quartet": null,
+      "unit_K_up_degenerate": true,
+      "unit_K_Im_det_up_down_commutator": 6.819589573942782e-61,
+      "unit_K_up_poles_ascending": [
+        0.5581830764185032,
+        0.558183076418504,
+        0.613891933812408
+      ],
+      "unit_K_down_poles_ascending": [
+        8.060483434943258e-12,
+        1.3898930543703833e-09,
+        5.876158796944756e-07
+      ],
+      "max_abs_confining_scale_over_sX": 0.03995317650290702,
+      "max_abs_sX_over_preon_mass_threshold": 0.007999999999999998
+    }
+  },
+  "explicit_renormalizable_AF_hidden_portal": {
+    "remaining_su5_b": 1,
+    "unchanged_hidden_su2_b": 2,
+    "hidden_pq_deformation_deltaW_abs_GeV3": 4.5e+28,
+    "hidden_pq_deformation_deltaW_phase_rad": -2.9415926535897934,
+    "hidden_pure_scale_to_minimum_mass": 0.006026169619747393,
+    "second_hidden_pure_scale_to_minimum_mass": 0.05368072922547349,
+    "second_hidden_electric_scale_GeV": 24.730437216243455,
+    "actual_locked_tau": 0.029976287534840565,
+    "visible_spectator_mass_to_X": 1.6679850679269892,
+    "hidden_portal_radiative_exp_power": 0.75
+  },
+  "explicit_allowed_soft_portal_witness": {
+    "eta_f_squared_over_cutoff_squared": 1.7361111111111112e-14,
+    "condensation_on_shell_W_GeV3": 2.0625000000000002e+33,
+    "benchmark_QCD_chi_GeV4": 3.24928500625e-05,
+    "independent_soft_harmonic_height_GeV4": 3.2226562500000006e+23,
+    "independent_soft_harmonic_height_over_chi": 9.91804733595613e+27
+  }
+}

@@ -13,6 +13,8 @@ AI-Native Science is an open way to organize research for advanced machine intel
 
 **[How AI Research Becomes Cumulative Science](cumulative-science/README.md)** — an integrated account of autonomous mathematical-physics research, scientific continuity and the growth of scientific knowledge across researchers, with two readers' guides to actual scientific material. [Read online](https://ybrighter.github.io/ai-native-science/cumulative-science/).
 
+**[Scientific Knowledge in Research](research-resources/README.md)** — explore the actual scientific material: theoretical compatibility and gauge constraints, radial quantum focusing and physical continuation, research trajectories and changes of scientific questions, and cross-theory knowledge relations. The collection includes selected original manuscripts, translations, reproducible calculations and two separate initial-material packets. [Read and use the resources](https://ybrighter.github.io/ai-native-science/research-resources/) · [Complete offline collection](research-resources/scientific-research-resources.zip).
+
 [Field Notes from Long-Horizon AI Research](long-horizon-research/README.md) shares five selected research episodes, an interactive atlas, the full bilingual report and a [two-page research brief](long-horizon-research/Research-Brief.pdf). It is first-party research history, not a controlled architecture evaluation. For the open-science initiative and ways to participate, continue below.
 
 [Read Field Notes V2.3 in your browser](https://ybrighter.github.io/ai-native-science/).

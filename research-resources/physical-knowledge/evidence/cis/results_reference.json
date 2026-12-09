@@ -1,0 +1,87 @@
+{
+  "analytic_constants": {
+    "a_each": 1.0,
+    "U": 1.5,
+    "Delta_low": 0.01,
+    "Delta_high": 100.0,
+    "c": 0.8,
+    "L": 8.0,
+    "eta": 0.1,
+    "no_binding_margin": 0.28888888888888886,
+    "3D_full_high_trial_upper": -0.1705426909497092,
+    "3D_bare_static_trial_upper_both": -2.2915748624659575,
+    "one_edge_negative_bound_h": 8.500499987500625
+  },
+  "finite_lattice_binding": {
+    "dimension": 3125,
+    "spatial_dimension": 625,
+    "energies_low_high": [
+      0.22502766046720296,
+      -0.4355823485611502
+    ],
+    "residuals": [
+      6.405502912514474e-12,
+      6.5168901944346176e-12
+    ],
+    "bare_static_difference_norm": 0.0,
+    "warning": "1D relative periodic finite lattice, not a 3D continuum binding proof"
+  },
+  "finite_complex_resolvent": {
+    "E": -0.8,
+    "E_c": 0.4165245424087285,
+    "E_d": 0.4131102729776952,
+    "schur_error": 2.215801689825097e-16,
+    "difference_identity_error": 1.1032045858347797e-16,
+    "sigma_difference_norm": 0.0356853362796389,
+    "simple_integral_upper_bound": 0.30834613213515405
+  },
+  "finite_complex_time": {
+    "t": 2.2,
+    "convolution_residual": 4.236147595459452e-14,
+    "full_projected_unitary_difference_norm": 0.10324428353531065,
+    "integral_upper_bound_quadrature": 1.5285309612813982,
+    "quadrature_order": 20
+  },
+  "alternating_exact_bounds": [
+    {
+      "n": 4,
+      "TV": 0.016,
+      "bound_ground_gap_difference": 2.8571428571428595e-05,
+      "bound_low_unitary_t_le_1": 3.90625e-06,
+      "bound_low_unitary_t_le_0p7_pi_n": 0.7802959036786135,
+      "high_probe_probability_difference_at_pi_n": 0.04000000000000001
+    },
+    {
+      "n": 8,
+      "TV": 0.016,
+      "bound_ground_gap_difference": 9.712509712509697e-09,
+      "bound_low_unitary_t_le_1": 3.725290298461914e-12,
+      "bound_low_unitary_t_le_0p7_pi_n": 1.9671743572920293,
+      "high_probe_probability_difference_at_pi_n": 0.04000000000000001
+    },
+    {
+      "n": 16,
+      "TV": 0.016,
+      "bound_ground_gap_difference": 8.123393444926774e-16,
+      "bound_low_unitary_t_le_1": 1.3234889800848443e-26,
+      "bound_low_unitary_t_le_0p7_pi_n": 3.1257188979976487,
+      "high_probe_probability_difference_at_pi_n": 0.04000000000000001
+    },
+    {
+      "n": 32,
+      "TV": 0.016,
+      "bound_ground_gap_difference": 4.0655257291827416e-30,
+      "bound_low_unitary_t_le_1": 2.5489470578119237e-60,
+      "bound_low_unitary_t_le_0p7_pi_n": 1.9728953759699734,
+      "high_probe_probability_difference_at_pi_n": 0.04000000000000001
+    },
+    {
+      "n": 64,
+      "TV": 0.016,
+      "bound_ground_gap_difference": 7.242757707460377e-59,
+      "bound_low_unitary_t_le_1": 2.2013136429275837e-137,
+      "bound_low_unitary_t_le_0p7_pi_n": 0.1964953767238052,
+      "high_probe_probability_difference_at_pi_n": 0.04000000000000001
+    }
+  ]
+}

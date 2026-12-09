@@ -1,0 +1,15 @@
+# CP167 — What does it mean to compose a null region?
+
+This follows CT04 §3 on the same positive-area interval, with the actual Bessel operator and physical Weyl test labels. The fixed external corners and fixed representation are crucial. The two manuscripts below are complementary contributions, not successive lemmas of one proof.
+
+## A. Independent vacuum choices
+
+Read [the existing English translation, focusing §§1–4](focusing/SECTIONS-1-4.en.md), then [the full Chinese original](focusing/SCIENCE.zh.md) and [English guide to §§5–7](focusing/EXTENSIONS.en.md). The original defines a particular zero-at-the-cut profile `h_N`, not an arbitrary localized measurement. Its full-interval covariance grows as `log N`, while the short-interval covariance vanishes. The proof transfers from the flat comparison to the physical inverse-square form; the flat coefficient is not asserted to be the physical coefficient. The lower bound on full focusing cost is for normal states with fixed nonzero Weyl contrast and is not claimed optimal. Sections 5–6 add the common-representation collar result and a determinant/trace comparison.
+
+The original [reproduce.py](focusing/reproduce.py) gives data for two cut locations, actual Bessel-mode corrections, and the trace ratio for one neutral component. The stored [results](focusing/results.json) distinguish the comparison seminorm from the physical spectral calculation. These are different witnesses of the scientific argument. In particular, no numerical test implements the full disjointness theorem.
+
+## B. Positive composition in one representation
+
+Read [the complete English sewing manuscript](sewing/SCIENCE.md), not only its §1 already present in the published reading. It retains the same whole-slab Fock field and actual common overlap operators. In §2, the class of positive weights bounded below and continuous after periodization gives closed, lower-bounded forms on the total focusing form domain. A nonconstant weight need not have the vacuum in its operator domain. A true jump (including a mismatch of exterior endpoint values) can instead make the Wick form unbounded below. Complementary smooth positive weights give a Trotter composition; do not read this as separate sharp-cut local Hamiltonians. Sections 3–4 construct ordered affine transfer and Gauss matching **in a finite total-focusing spectral window**. The window is a real projection on a specified Fock space, not a proof of an unwindowed quantum clock or exact compressed CCR.
+
+Use [replay.py](sewing/replay.py) and [historical results](sewing/results.json) to inspect the vacuum-domain witness, form-block calculations and the ordered-vs-naive transfer comparison. A later researcher can use the actual weights, commutation relations and cut matching conditions to choose which kind of composition is needed in a new problem. If the intended observable changes (e.g. a dynamical boundary clock or transverse propagation), identify that new hypothesis rather than simply transplanting these results.

@@ -1,0 +1,88 @@
+{
+  "angular_bands": [
+    {
+      "fixed_row_squared_norm_in_band": 0.020117740283739576,
+      "galerkin_relative_frequency_refinement": 1.3988810110276972e-14,
+      "galerkin_row_norm_refinement": 9.460282773746084e-10,
+      "l": 320,
+      "radial_band": [
+        5,
+        15
+      ],
+      "radial_mode_count": 11,
+      "relative_deviation_from_limit": 0.291747539746832
+    },
+    {
+      "fixed_row_squared_norm_in_band": 0.02480271083509506,
+      "galerkin_relative_frequency_refinement": 2.55351295663786e-15,
+      "galerkin_row_norm_refinement": 9.542440064751591e-10,
+      "l": 640,
+      "radial_band": [
+        20,
+        63
+      ],
+      "radial_mode_count": 44,
+      "relative_deviation_from_limit": 0.12681142503353604
+    },
+    {
+      "fixed_row_squared_norm_in_band": 0.02664004647397814,
+      "galerkin_relative_frequency_refinement": 1.5543122344752192e-15,
+      "galerkin_row_norm_refinement": 6.705641534148529e-10,
+      "l": 960,
+      "radial_band": [
+        44,
+        142
+      ],
+      "radial_mode_count": 99,
+      "relative_deviation_from_limit": 0.062127346792325455
+    },
+    {
+      "fixed_row_squared_norm_in_band": 0.027945427949090954,
+      "galerkin_relative_frequency_refinement": 1.7763568394002505e-15,
+      "galerkin_row_norm_refinement": 4.011162265905011e-10,
+      "l": 1600,
+      "radial_band": [
+        120,
+        395
+      ],
+      "radial_mode_count": 276,
+      "relative_deviation_from_limit": 0.016170910916431747
+    }
+  ],
+  "fixed_first_focusing_row_squared_norm_band_limit": 0.028404758772808777,
+  "l_one_exact_killing_pair_test": [
+    {
+      "n": 1,
+      "scaled_cross_energy_pair_coefficient": [
+        -0.999936138355529,
+        -0.0047383627051634436
+      ]
+    },
+    {
+      "n": 8,
+      "scaled_cross_energy_pair_coefficient": [
+        -0.9999990022334381,
+        -0.0005923352162537559
+      ]
+    },
+    {
+      "n": 32,
+      "scaled_cross_energy_pair_coefficient": [
+        -0.9999999376396043,
+        -0.00014808395262065423
+      ]
+    },
+    {
+      "n": 64,
+      "scaled_cross_energy_pair_coefficient": [
+        -0.9999999844098573,
+        -7.404198002934647e-05
+      ]
+    }
+  ],
+  "limiting_phase_band": [
+    0.65,
+    2.15
+  ],
+  "optical_angular_potential_average": 0.0006311185173187423
+}

@@ -16,3 +16,7 @@ Original third-party publications (including the NIST PDF), linked websites and 
 [Collaboration update licenses](COLLABORATION-LICENSE.md) cover the additional tools, documentation and fixtures. [Visual identity rights](assets/visual-identity/LICENSE.md) cover the mark files and their accompanying text.
 
 后续协作工具、说明与合成用例见[协作更新许可](COLLABORATION-LICENSE.md)。标识文件及伴随文字见[视觉资产许可](assets/visual-identity/LICENSE.md)。
+
+The later scientific collections have their own explicit rights and attribution statements: [Field Notes](long-horizon-research/LICENSE.md), [Scientific Knowledge in Use](scientific-knowledge-in-use/LICENSE.md), [How AI Research Becomes Cumulative Science](cumulative-science/LICENSE.md), and [Scientific Knowledge in Research](research-resources/LICENSE.md). These selected releases do not extend permission to underlying private archives.
+
+后续公开科学作品与资源的许可见各自目录的明确说明；不扩展至未公开的私人历史及科研原件。
