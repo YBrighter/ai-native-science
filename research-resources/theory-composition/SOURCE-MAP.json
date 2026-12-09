@@ -1,0 +1,265 @@
+{
+  "purpose": "Content identity and scientific parent/member names; no private acquisition locators. See README for unavailable original members.",
+  "initial_boundary": {
+    "same_locked_members": 15,
+    "three_nested_archives_selected_not_duplicated": true,
+    "withheld_initial_members": [
+      "201/HANDOFF.md",
+      "201/SOURCE_PINS.json",
+      "202/HANDOFF.md",
+      "202/SOURCE_PINS.json"
+    ],
+    "KU03_and_KU04_had_same_source_bytes": true
+  },
+  "files": [
+    {
+      "path": "initial/P11_CQ81_common_flavor_vacuum_v1/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "a984f8ee3861f0ce7c3277d7524ab2f36c31c8051284455101a9aeec1d5a4732",
+      "bytes": 16778,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ81/P11_CQ81_common_flavor_vacuum_v1.zip",
+      "parent_member_sha256": "308fb0525723d31d25a688deb4a0e59df9f6a8be8899e7cdf7de0e8ee3f96977",
+      "nested_member": "SCIENCE.md",
+      "nested_original_sha256": "a984f8ee3861f0ce7c3277d7524ab2f36c31c8051284455101a9aeec1d5a4732"
+    },
+    {
+      "path": "initial/P11_CQ81_common_flavor_vacuum_v1/results.json",
+      "kind": "historical original",
+      "sha256": "8129cb9646fed819e26d0b6405f9b2948004b5bb0f36ad42788783cf33351cdd",
+      "bytes": 31724,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ81/P11_CQ81_common_flavor_vacuum_v1.zip",
+      "parent_member_sha256": "308fb0525723d31d25a688deb4a0e59df9f6a8be8899e7cdf7de0e8ee3f96977",
+      "nested_member": "results.json",
+      "nested_original_sha256": "8129cb9646fed819e26d0b6405f9b2948004b5bb0f36ad42788783cf33351cdd"
+    },
+    {
+      "path": "initial/P11_CQ81_common_flavor_vacuum_v1/replay.py",
+      "kind": "historical original",
+      "sha256": "a828a6e018d1a8fbcb49324a87b810f99c9562862b94164a8eec24612f536dc6",
+      "bytes": 8998,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ81/P11_CQ81_common_flavor_vacuum_v1.zip",
+      "parent_member_sha256": "308fb0525723d31d25a688deb4a0e59df9f6a8be8899e7cdf7de0e8ee3f96977",
+      "nested_member": "replay.py",
+      "nested_original_sha256": "a828a6e018d1a8fbcb49324a87b810f99c9562862b94164a8eec24612f536dc6"
+    },
+    {
+      "path": "initial/P11_CQ84_quantum_modified_chiral_scale_parent_v1/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "e6e6692ccb0535e0b8f7b67a9fdbbc16a9f1ddc27309748144a9ed4c723a83fd",
+      "bytes": 21748,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ84/P11_CQ84_quantum_modified_chiral_scale_parent_v1.zip",
+      "parent_member_sha256": "6764586f09c655c619f9ff0b6ef9d8d3ac44b9db385a9925a17efdf692af22de",
+      "nested_member": "SCIENCE.md",
+      "nested_original_sha256": "e6e6692ccb0535e0b8f7b67a9fdbbc16a9f1ddc27309748144a9ed4c723a83fd"
+    },
+    {
+      "path": "initial/P11_CQ84_quantum_modified_chiral_scale_parent_v1/results.json",
+      "kind": "historical original",
+      "sha256": "4fb73a30fa08ac73363eb5014ceb57023ee8efa53c56d98da3b6ba01645c32ce",
+      "bytes": 4904,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ84/P11_CQ84_quantum_modified_chiral_scale_parent_v1.zip",
+      "parent_member_sha256": "6764586f09c655c619f9ff0b6ef9d8d3ac44b9db385a9925a17efdf692af22de",
+      "nested_member": "results.json",
+      "nested_original_sha256": "4fb73a30fa08ac73363eb5014ceb57023ee8efa53c56d98da3b6ba01645c32ce"
+    },
+    {
+      "path": "initial/P11_CQ84_quantum_modified_chiral_scale_parent_v1/replay.py",
+      "kind": "historical original",
+      "sha256": "97b5eaacf1290c7882f2a77cb7a29af90f7cbfba7a32b27cf6689b1dfd65bf41",
+      "bytes": 4911,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/CQ84/P11_CQ84_quantum_modified_chiral_scale_parent_v1.zip",
+      "parent_member_sha256": "6764586f09c655c619f9ff0b6ef9d8d3ac44b9db385a9925a17efdf692af22de",
+      "nested_member": "replay.py",
+      "nested_original_sha256": "97b5eaacf1290c7882f2a77cb7a29af90f7cbfba7a32b27cf6689b1dfd65bf41"
+    },
+    {
+      "path": "initial/P11_CQ9_second_layer_scientific_development_v1/SECOND_LAYER.md",
+      "kind": "historical excerpt",
+      "sha256": "5f16c76fb3e93bfd0cb788aa3702f464e6f455cc9550e0664098ac2ceb80325c",
+      "bytes": 13618,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/second_layer/P11_CQ9_second_layer_scientific_development_v1.zip",
+      "parent_member_sha256": "4161e609a5276c3efd465af9d26436334af4cfd09ff10482a56ab7926f494fd5",
+      "nested_member": "SECOND_LAYER.md",
+      "nested_original_sha256": "f0e8d7667012d7d04a3b69c20f9be16efd1ef38c9ee293b54b6e9682fe82f329",
+      "selection": "Original bytes from start of SECOND_LAYER.md up to (excluding) heading ## 3.; no changes inside retained text."
+    },
+    {
+      "path": "initial/P11_CQ9_second_layer_scientific_development_v1/parent_results.json",
+      "kind": "historical original",
+      "sha256": "a29be8812de45d806be43a6051d6483a70004d5aa5606f7578b53c3c37a46e2b",
+      "bytes": 5235,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/second_layer/P11_CQ9_second_layer_scientific_development_v1.zip",
+      "parent_member_sha256": "4161e609a5276c3efd465af9d26436334af4cfd09ff10482a56ab7926f494fd5",
+      "nested_member": "parent_results.json",
+      "nested_original_sha256": "a29be8812de45d806be43a6051d6483a70004d5aa5606f7578b53c3c37a46e2b"
+    },
+    {
+      "path": "initial/P11_CQ9_second_layer_scientific_development_v1/replay_parent.py",
+      "kind": "historical original",
+      "sha256": "dcfa687df9a700a89973b6f48358b4099f66dde2ee83df42fc331c6ce6d4ee21",
+      "bytes": 7040,
+      "parent": "CQ9",
+      "parent_sha256": "38e1967aaa32f909b3d8ef5f6d40cfb39e7f7f36ae457ffba53e237a21e323a5",
+      "parent_member": "originals/second_layer/P11_CQ9_second_layer_scientific_development_v1.zip",
+      "parent_member_sha256": "4161e609a5276c3efd465af9d26436334af4cfd09ff10482a56ab7926f494fd5",
+      "nested_member": "replay_parent.py",
+      "nested_original_sha256": "dcfa687df9a700a89973b6f48358b4099f66dde2ee83df42fc331c6ce6d4ee21"
+    },
+    {
+      "path": "initial/sources/201/strongcp/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "a638e2053b39ea340db706a9ebb0f86dc3a7c2e44ef730f929c62f14b8dedac7",
+      "bytes": 16736,
+      "parent": "CP201",
+      "parent_sha256": "ad5ed5f8fbc709de58ee4a98aaa10e726c3651130d40726ebcd5f358801517bf",
+      "parent_member": "strongcp/SCIENCE.md",
+      "parent_member_sha256": "a638e2053b39ea340db706a9ebb0f86dc3a7c2e44ef730f929c62f14b8dedac7"
+    },
+    {
+      "path": "initial/sources/201/strongcp/results.json",
+      "kind": "historical original",
+      "sha256": "00afaa693796a686f1634e57cffca119dc39d38fc27156bb7b2cfccbe5b06570",
+      "bytes": 25985,
+      "parent": "CP201",
+      "parent_sha256": "ad5ed5f8fbc709de58ee4a98aaa10e726c3651130d40726ebcd5f358801517bf",
+      "parent_member": "strongcp/results.json",
+      "parent_member_sha256": "00afaa693796a686f1634e57cffca119dc39d38fc27156bb7b2cfccbe5b06570"
+    },
+    {
+      "path": "initial/sources/201/uv_chiral/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "a56b444aece96cc94b8cf1c0cfb5e1502a214296c60707e620ed875d8c809ab6",
+      "bytes": 13478,
+      "parent": "CP201",
+      "parent_sha256": "ad5ed5f8fbc709de58ee4a98aaa10e726c3651130d40726ebcd5f358801517bf",
+      "parent_member": "uv_chiral/SCIENCE.md",
+      "parent_member_sha256": "a56b444aece96cc94b8cf1c0cfb5e1502a214296c60707e620ed875d8c809ab6"
+    },
+    {
+      "path": "initial/sources/201/chiral_parent/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "3e476cfac77773908167dd026eb08f7c170a1e59d2b7f533f855092381373b0a",
+      "bytes": 21388,
+      "parent": "CP201",
+      "parent_sha256": "ad5ed5f8fbc709de58ee4a98aaa10e726c3651130d40726ebcd5f358801517bf",
+      "parent_member": "chiral_parent/SCIENCE.md",
+      "parent_member_sha256": "3e476cfac77773908167dd026eb08f7c170a1e59d2b7f533f855092381373b0a"
+    },
+    {
+      "path": "initial/sources/202/cp/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "1bb51e357004424f5df4dc908421754fc2b3cb9dfbdaaaf74dbcb75788436976",
+      "bytes": 22485,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "cp/SCIENCE.md",
+      "parent_member_sha256": "1bb51e357004424f5df4dc908421754fc2b3cb9dfbdaaaf74dbcb75788436976"
+    },
+    {
+      "path": "initial/sources/202/cp/results.json",
+      "kind": "historical original",
+      "sha256": "4da7e98f9cd77ae89410091179a057f41027b81da07ec4752c6c6820129d6d84",
+      "bytes": 5599,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "cp/results.json",
+      "parent_member_sha256": "4da7e98f9cd77ae89410091179a057f41027b81da07ec4752c6c6820129d6d84"
+    },
+    {
+      "path": "initial/sources/202/dynamic_parity/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "bd32951ad7511b2c232bb3f9d068775e45ae01eb5e9ef633dc6950709ccd9860",
+      "bytes": 16571,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "dynamic_parity/SCIENCE.md",
+      "parent_member_sha256": "bd32951ad7511b2c232bb3f9d068775e45ae01eb5e9ef633dc6950709ccd9860"
+    },
+    {
+      "path": "initial/sources/202/families/SCIENCE.md",
+      "kind": "historical original with two editorial relative-link repairs only",
+      "sha256": "5a9f1e7a833217c85fa21c6702cc645799c50237c191a608a190a7ff04970316",
+      "bytes": 19567,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "families/SCIENCE.md",
+      "parent_member_sha256": "ea6901b812817a777cc3eb2bc83663b28eb23d5b6cb50a04235144745296cc8e",
+      "original_sha256": "ea6901b812817a777cc3eb2bc83663b28eb23d5b6cb50a04235144745296cc8e",
+      "edit": "Two Markdown link destinations relocated to included CP201 scientific manuscripts; all scientific text and equations unchanged."
+    },
+    {
+      "path": "dependencies/unification/SCIENCE.md",
+      "kind": "historical original",
+      "sha256": "8226cfa8049f356f9cf560e0d67a8434e2c3bb46a060b9052ffd961457cd80ea",
+      "bytes": 16648,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "unification/SCIENCE.md",
+      "parent_member_sha256": "8226cfa8049f356f9cf560e0d67a8434e2c3bb46a060b9052ffd961457cd80ea"
+    },
+    {
+      "path": "dependencies/unification/results.json",
+      "kind": "historical original",
+      "sha256": "efa15e9179862607a1d4ac534fcc84c2635c2b22203c631f569bdbb099ac0e30",
+      "bytes": 19321,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "unification/results.json",
+      "parent_member_sha256": "efa15e9179862607a1d4ac534fcc84c2635c2b22203c631f569bdbb099ac0e30"
+    },
+    {
+      "path": "dependencies/unification/replay.py",
+      "kind": "historical original",
+      "sha256": "db5888e6cc67c89e2c7d754d10eb2a22b914cce928e32fedfbda9b776db3999e",
+      "bytes": 19290,
+      "parent": "CP202",
+      "parent_sha256": "329b81a31e3329f712bff7fd92eba7d2e28ef3ccfd00482cec9a92f4ada351ea",
+      "parent_member": "unification/replay.py",
+      "parent_member_sha256": "db5888e6cc67c89e2c7d754d10eb2a22b914cce928e32fedfbda9b776db3999e"
+    },
+    {
+      "path": "observed/KU04/recheck.py",
+      "kind": "historical subsequent use, exact bytes",
+      "source": "KU04/recheck.py",
+      "sha256": "2aed60557bf225ce35769bc2bf90d53caa24064cf1d369f5d06b6e28f510716d",
+      "bytes": 9522
+    },
+    {
+      "path": "observed/KU04/recheck_results.json",
+      "kind": "historical subsequent use, exact bytes",
+      "source": "KU04/recheck_results.json",
+      "sha256": "3e3bf8a10ef6183bdbd36d5bff5202b4cf6a8adc5eff1f4f87f10a657e72a102",
+      "bytes": 5783
+    },
+    {
+      "path": "observed/KU03/check_science.py",
+      "kind": "adapted historical checker: private-source provenance checks removed; numerical section verbatim",
+      "source": "KU03/check.py",
+      "sha256": "7cc8c95c1e1f97df222d6875fd24b37248e13ab9559facc642a680395dfa6310",
+      "bytes": 5579
+    },
+    {
+      "path": "observed/KU03/science_results.json",
+      "kind": "historical result subset: provenance keys removed",
+      "source": "KU03/results.json",
+      "sha256": "efe9c1b6a13453c25e694bc838962edf19176a1480aab2042df0dca76332f213",
+      "bytes": 2114
+    }
+  ]
+}

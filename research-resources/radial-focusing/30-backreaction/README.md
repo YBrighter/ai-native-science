@@ -1,0 +1,15 @@
+# CP170 — Nonlinear radial alignment and a separate angular obstruction
+
+Two investigations at this checkpoint concern the same earlier radial scientific object but different physical models. Keep them separate.
+
+## A. Nonlinear response in the spherical sector
+
+Read the [English scientific reading of alignment](alignment/GUIDE.en.md), with the [original Chinese derivation](alignment/SCIENCE.zh.md). It explicitly tests the CP169 canonical-scalar construction under genuine radiation backreaction; its local rigidity result prevents promoting linear test-field alignment to nonlinear alignment in the same branch. It then **changes the matter model** to the critical Einstein–O(3) sigma–massless-scalar sector. This is a four-dimensional classical reduction with nonconstant metric under finite-amplitude waves, not a frozen metric simulation. A fixed reflecting boundary is part of the physical model. The exact Bessel propagation and global logarithmic focusing are related to a conserved area-time energy. The boundary time is an energy-dependent physical time, and its generator is a bounded monotone function of the unbounded area energy; only a cutoff strictly below saturation gives finite rank. The source also treats an example with positive-energy ideal constrained shells and a boundary-referenced commutator tail; neither is a general dynamical quantum wall or a signaling protocol.
+
+[Original code](alignment/replay.py) and [historical result](alignment/results.json) allow a reader to inspect the canonical-source departure, three-mode backreacting solution, constraints and actual wall-clock relations, and the finite smeared commutator comparison. Distinguish these finite checks from the analytic full-mode derivation.
+
+## B. Adding angular modes to the earlier static cavity
+
+Read [Angular propagation, original English paper](angular/SCIENCE.md). This paper does **not** quantize angular perturbations of the new critical sigma model above. It returns to CP169 geometry §5, with the static canonical-scalar background and an independent, autonomous linear scalar. For higher harmonics the direct focusing drops the transverse term of the true Killing energy. Each fixed harmonic has individually equivalent Fock representations, but the joint limit at radial mode `n ~ ℓ²` violates the full Hilbert–Schmidt criterion. The proof also separately excludes a strongly continuous implementation of the complete pure focusing flow. The conserved positive completion is the combined flux of `T_kk` and `T_kn`, not pure focusing. The [original replay](angular/replay.py) and [data](angular/results.json) expose the high-angular migrating band and refinement, with exact assumptions in the proof.
+
+A future reader may choose a physical source, a boundary model, a joint angular observable or an operational clock as their next object. Neither of these papers proves general nonlinear angular completion, quantizes the local metric, or supplies a general causal-diamond finite-dimensional theory. The value is to have precise starting models, negative cases and positive cases available for actual scrutiny or modification.

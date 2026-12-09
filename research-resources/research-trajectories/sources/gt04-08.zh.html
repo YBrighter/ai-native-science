@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>gt04-08.zh — Scientific research resources</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}}</style></head><body><main><nav><a href="../../index.html">Research resources / start</a><a href="gt04-08.zh.md">Source Markdown</a></nav><h2 id="真实共同尺度轨道">1. 真实共同尺度轨道</h2>
+<p>以 NR 量子体系的内部 Jacobi 坐标 q_a、约化质量 m_a 为例，H0=Σ p_a²/(2m_a)+V(q)+常量，V 为实乘法势。平移不变复合物先分离质心；不混淆整体运动与内部尺度。用正规自伴 Hamiltonian，考虑非简并隔离基态和足够的矩、共同定义域或二次型闭包使以下求和规则成立。连续谱包括在谱积分；不预设谐势或独立粒子。</p>
+<p>D=Σ(q_a·p_a+p_a·q_a)/2，U_s=exp(i s D/ℏ)，U_sψ(q)=exp(d s/2)ψ(e^s q)，其中 d 为内部构型空间维数。定义实际参数族</p>
+<pre><code>H_s=e^{νs} U_s H0 U_s†.</code></pre>
+<p>这是假定控制参数对整个物质的实际作用，而不是仅改变单位。质量 m_a(s)=m_a e^{(2−ν)s}；势 V_s=e<sup>{νs}V(e</sup>s q)。ν=1 时所有质量与能量统一缩放，所有长度反向缩放，维数无关的耦合和质量比不变；ν=2 时质量固定，例如改变某些可缩放势的长度。E_n(s)=e^{νs}E_n(0)，|n,s&gt;=U_s|n,0&gt;。s 是实际无量纲参量，不是 RG 减除点或无物理含义的重标定。</p>
+<p>对于固定 s、O_s=∂_s H_s，非对角跃迁矩阵元为</p>
+<pre><code>(O_s)_n0 = (i/ℏ)(E_0−E_n) D_n0.</code></pre>
+<p>对能隙 Δ_n=E_n−E_0&gt;0，取标准谱 susceptibility</p>
+<pre><code>χ_s(ω)=Σ_{n≠0} 2Δ_n |(O_s)_n0|²/[Δ_n²−ℏ²(ω+i0)²].</code></pre>
+<p>χ 对应线性源 −O_s δs 的响应，真实能量二阶导数还需显含参量的接触项。ω² 系数是物质在指定占据支上的惯性增量：</p>
+<pre><code>M_s=2ℏ² Σ |(O_s)_n0|²/Δ_n³=2Σ |D_n0|²/Δ_n.</code></pre>
+<p>这只是低频二阶导数有效系数；不能在阈值关闭、实际非绝热解体、高频驱动区域无条件使用。</p>
+<h2 id="由空间质量二阶矩决定的惯性精确求和规则">2. 由空间质量二阶矩决定的惯性：精确求和规则</h2>
+<p>在瞬时物理质量下取 I_s=Σ m_a(s)|q_a|²。由于 V_s 为乘法势，</p>
+<pre><code>[H_s,I_s]=−2iℏ D,
+[I_s,[H_s,I_s]]=4ℏ² I_s.</code></pre>
+<p>因此 D_n0=iΔ_n (I_s)_n0/(2ℏ)，且</p>
+<pre><code>(O_s)_n0=Δ_n² (I_s)_n0/(2ℏ²),
+M_s= (1/(2ℏ²))Σ Δ_n |(I_s)_n0|²
+   = (1/(4ℏ²))&lt;0|[I_s,[H_s,I_s]]|0&gt;
+   = &lt;I_s&gt;.</code></pre>
+<p>谱等式可由完整谱分解与能量加权 sum rule 得到；不忽略连续谱。与直接低频绝热展开完全一致。对于选定共同缩放族，M_s=e^{-νs}&lt;I_0&gt;，所以尺度场若 s=s(X)，实际绝热惯性修正为 &lt;I_s&gt;(∂_X s)²。势的复杂性决定质量分布、谱与响应窗口，但不改变上述恒等式形式。</p>
+<p>GT04-04 的精确零程 dimer：ν=2、s=ln(κ/κ0)，&lt;r²&gt;=1/(2κ²)。M_s=μ/(2κ²)，M_κ=M_s/κ²=μ/(2κ⁴)，与此前连续谱积分一致。这里的奇异响应对应正在增长的物理空间尺度；有限程势深度调制并非精确共同缩放族，其近阈值领先关系已有 GT04-04 单独证明。接触/非局域势的定义域不能直接由普通乘法势证明赠与。</p>
+<h3 id="多参数与跨组织继承">2.1 多参数与跨组织继承</h3>
+<p>在某一点更一般地考虑真实哈密顿族 H_λ=f(λ)U_λ H0 U_λ†，瞬时动能为上述正质量二次型。若某些参量在物质构型空间的生成元 G_A（不含对物理跃迁无关的对角规范）来自实际势流，存在实乘法算符 F_A 使 G_A=i[H,F_A]/ℏ，则实对称绝热质量矩阵</p>
+<pre><code>M_AB=2 Re Σ_{n≠0} (G_A)_0n (G_B)_n0/Δ_n
+    = (1/ℏ²)&lt;[F_A,[H,F_B]]&gt;
+    = Σ_a (1/m_a)&lt;∇_a F_A · ∇_a F_B&gt;.</code></pre>
+<p>若 F_A=Σ_a m_a φ_{A,a}(q_a)，便得到 M_AB=Σ m_a&lt;v_{A,a}·v_{B,a}&gt;，v=∇φ。一般 F 可依赖完整构型。这是势流生成元的恒等式，不是任意真实形变的求和规则。对于对称仿射应变矩阵 S_A，F_A=Σ m_a q_a^T S_A q_a/2，故 M_AB 由质量二阶矩张量确定。具有环流的变形、旋转、交换组分、变更无量纲耦合、非局域相互作用不满足此证明的全部前提。一个对称基态的纯旋转甚至可能只改变表示，不产生相同的物质惯性。</p>
+<p>在真实粒子坐标的统一缩放、质心分离下，I=Σ_i m_i|r_i−R|²。将粒子任意分为组 G，利用各组质心 R_G 得到逐构型恒等式：</p>
+<pre><code>I=Σ_G Σ_{i∈G} m_i |r_i−R_G|² + Σ_G M_G |R_G−R|².</code></pre>
+<p>因此共同尺度惯性可以按照组织层级进行精确分解，并不要求内部与外部运动的量子态因子化，也不要求各组实际为稳定粒子。这里 M_G=Σ m_i 是 NR 近似的组成静质量和，不能用该式声称 relativistic 复合物的全部引力质量由组成静质量相加。跨组相互作用可强烈改变二阶矩；此式不自动保证任何组具有可保留物质身份。若真实共同比例缩放未实现，也不能用它替代真实响应矩阵。</p>
+<footer>AI-Native Science · Reading view of gt04-08.zh.md. Source Markdown is authoritative; refer to the accompanying source and rights statements.</footer></main></body></html>

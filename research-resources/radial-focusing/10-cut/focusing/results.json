@@ -1,0 +1,205 @@
+{
+  "flat_comparison": [
+    {
+      "asymptotic_log_slope": 0.03377372788,
+      "grid": 131072,
+      "last_log_slope": 0.02797142252,
+      "relative_cut": 0.5,
+      "rows": [
+        {
+          "N": 32,
+          "profile_l2_difference_from_step": 0.15652338653,
+          "short_seminorm_squared": 0.12319837179,
+          "unit_cut_value_energy": 0.0904614852,
+          "whole_seminorm_squared": 0.39010308473
+        },
+        {
+          "N": 128,
+          "profile_l2_difference_from_step": 0.1177505769,
+          "short_seminorm_squared": 0.09202769435,
+          "unit_cut_value_energy": 0.07247322727,
+          "whole_seminorm_squared": 0.40748447933
+        },
+        {
+          "N": 512,
+          "profile_l2_difference_from_step": 0.09402081829,
+          "short_seminorm_squared": 0.07335124876,
+          "unit_cut_value_energy": 0.06045112209,
+          "whole_seminorm_squared": 0.43698450513
+        },
+        {
+          "N": 2048,
+          "profile_l2_difference_from_step": 0.07817283536,
+          "short_seminorm_squared": 0.06096015582,
+          "unit_cut_value_energy": 0.05183269684,
+          "whole_seminorm_squared": 0.47243021813
+        },
+        {
+          "N": 8192,
+          "profile_l2_difference_from_step": 0.06687926695,
+          "short_seminorm_squared": 0.05214748535,
+          "unit_cut_value_energy": 0.04535368565,
+          "whole_seminorm_squared": 0.51120684344
+        }
+      ]
+    },
+    {
+      "asymptotic_log_slope": 0.03377372788,
+      "grid": 131072,
+      "last_log_slope": 0.02799975866,
+      "relative_cut": 0.375,
+      "rows": [
+        {
+          "N": 32,
+          "profile_l2_difference_from_step": 0.13555322902,
+          "short_seminorm_squared": 0.12319837179,
+          "unit_cut_value_energy": 0.09356176212,
+          "whole_seminorm_squared": 0.41062205918
+        },
+        {
+          "N": 128,
+          "profile_l2_difference_from_step": 0.10197499091,
+          "short_seminorm_squared": 0.09202769435,
+          "unit_cut_value_energy": 0.07438457548,
+          "whole_seminorm_squared": 0.428154133
+        },
+        {
+          "N": 512,
+          "profile_l2_difference_from_step": 0.08142441712,
+          "short_seminorm_squared": 0.07335124876,
+          "unit_cut_value_energy": 0.06174639499,
+          "whole_seminorm_squared": 0.45774549141
+        },
+        {
+          "N": 2048,
+          "profile_l2_difference_from_step": 0.06769966131,
+          "short_seminorm_squared": 0.06096015582,
+          "unit_cut_value_energy": 0.05276788233,
+          "whole_seminorm_squared": 0.49325214801
+        },
+        {
+          "N": 8192,
+          "profile_l2_difference_from_step": 0.05791914416,
+          "short_seminorm_squared": 0.05214748535,
+          "unit_cut_value_energy": 0.0460603532,
+          "whole_seminorm_squared": 0.53206805556
+        }
+      ]
+    }
+  ],
+  "focusing_trace": {
+    "analytic_constant": 0.8309142106,
+    "number_of_modes_per_interval": 4800,
+    "relative_determinants": [
+      {
+        "closed_form": 1.0114814051,
+        "endpoints": [
+          1.0,
+          2.1
+        ],
+        "log_tail": 1.520162e-06,
+        "log_tail_upper_bound": 3.192673e-06,
+        "relative_inverse_square_root": 1.0114798675
+      },
+      {
+        "closed_form": 1.008657444,
+        "endpoints": [
+          2.1,
+          4.0
+        ],
+        "log_tail": 1.13384e-06,
+        "log_tail_upper_bound": 2.15992e-06,
+        "relative_inverse_square_root": 1.0086563003
+      },
+      {
+        "closed_form": 1.0402025191,
+        "endpoints": [
+          1.0,
+          4.0
+        ],
+        "log_tail": 5.93617e-06,
+        "log_tail_upper_bound": 2.3747153e-05,
+        "relative_inverse_square_root": 1.0401963443
+      }
+    ],
+    "trace_ratios": [
+      {
+        "beta": 0.16,
+        "ratio_over_sqrt_beta": 0.8130975618
+      },
+      {
+        "beta": 0.08,
+        "ratio_over_sqrt_beta": 0.8219638282
+      },
+      {
+        "beta": 0.04,
+        "ratio_over_sqrt_beta": 0.8264284644
+      },
+      {
+        "beta": 0.02,
+        "ratio_over_sqrt_beta": 0.8286686937
+      },
+      {
+        "beta": 0.01,
+        "ratio_over_sqrt_beta": 0.8297907906
+      }
+    ]
+  },
+  "physical_bessel": {
+    "grid": 32768,
+    "rows": [
+      {
+        "n": 4,
+        "n_power_3_over_2_times_l2_difference": 0.0372387806,
+        "n_times_half_norm_of_mode_difference": 0.0113519441,
+        "n_times_wavenumber_shift": -0.0288840613
+      },
+      {
+        "n": 8,
+        "n_power_3_over_2_times_l2_difference": 0.0382818471,
+        "n_times_half_norm_of_mode_difference": 0.0115238249,
+        "n_times_wavenumber_shift": -0.0295759688
+      },
+      {
+        "n": 16,
+        "n_power_3_over_2_times_l2_difference": 0.0385674635,
+        "n_times_half_norm_of_mode_difference": 0.0115126563,
+        "n_times_wavenumber_shift": -0.0297730013
+      },
+      {
+        "n": 32,
+        "n_power_3_over_2_times_l2_difference": 0.0386406994,
+        "n_times_half_norm_of_mode_difference": 0.0114671929,
+        "n_times_wavenumber_shift": -0.0298242667
+      },
+      {
+        "n": 64,
+        "n_power_3_over_2_times_l2_difference": 0.0386591277,
+        "n_times_half_norm_of_mode_difference": 0.0114269418,
+        "n_times_wavenumber_shift": -0.0298372211
+      },
+      {
+        "n": 128,
+        "n_power_3_over_2_times_l2_difference": 0.0386637424,
+        "n_times_half_norm_of_mode_difference": 0.0113986028,
+        "n_times_wavenumber_shift": -0.0298404685
+      },
+      {
+        "n": 256,
+        "n_power_3_over_2_times_l2_difference": 0.0386648965,
+        "n_times_half_norm_of_mode_difference": 0.0113804529,
+        "n_times_wavenumber_shift": -0.029841281
+      },
+      {
+        "n": 512,
+        "n_power_3_over_2_times_l2_difference": 0.038665185,
+        "n_times_half_norm_of_mode_difference": 0.0113694213,
+        "n_times_wavenumber_shift": -0.029841484
+      }
+    ],
+    "z_endpoints": [
+      1.0,
+      4.0
+    ]
+  }
+}

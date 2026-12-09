@@ -1,0 +1,860 @@
+{
+  "anomaly": {
+    "MSSM_D_Su3_index_mod2": 1,
+    "new_D_even_visible_content_preserves_D_gauge_indices": true,
+    "with_E_color_pair_mod2": 0
+  },
+  "b_and_differential_charge_table": {
+    "Higgs triplet pair": {
+      "D": -1.2000000000000002,
+      "K": 0.6,
+      "b": [
+        0.4,
+        0.0,
+        1.0
+      ]
+    },
+    "Higgs weak pair": {
+      "D": 1.2,
+      "K": -0.6000000000000001,
+      "b": [
+        0.6,
+        1.0,
+        0.0
+      ]
+    },
+    "X4 pair": {
+      "D": 4.800000000000001,
+      "K": 2.6,
+      "b": [
+        6.4,
+        0.0,
+        1.0
+      ]
+    },
+    "X5 pair": {
+      "D": 3.5999999999999996,
+      "K": 0.19999999999999973,
+      "b": [
+        5.0,
+        3.0,
+        2.0
+      ]
+    },
+    "charged singlets": {
+      "D": 1.2,
+      "K": 0.39999999999999997,
+      "b": [
+        1.2,
+        0.0,
+        0.0
+      ]
+    },
+    "color octet": {
+      "D": -4.800000000000001,
+      "K": 1.4,
+      "b": [
+        0.0,
+        0.0,
+        3.0
+      ]
+    },
+    "spectator Q pair": {
+      "D": -1.2000000000000002,
+      "K": -1.4000000000000001,
+      "b": [
+        0.2,
+        3.0,
+        2.0
+      ]
+    },
+    "spectator U pair": {
+      "D": 0.0,
+      "K": 1.0,
+      "b": [
+        1.6,
+        0.0,
+        1.0
+      ]
+    },
+    "weak triplet": {
+      "D": 1.2,
+      "K": -1.6,
+      "b": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    }
+  },
+  "extended_gauge_only_two_loop": {
+    "g4_full_DR_at_v": 1.9325322064400983,
+    "g5_full_DR_at_v": 1.011828827952086,
+    "inverse_IR_running_with_full_one_loop_thresholds": [
+      17.657917062146847,
+      12.274272664585455,
+      15.639050413061305
+    ],
+    "inverse_parent4": 3.364777748475818,
+    "inverse_parent5_full": 12.27427266458546,
+    "physical": {
+      "higgs": {
+        "D5_amplitude_relative_to_same_Yukawas_and_triplet_at_v": 1.3115759077254613e-06,
+        "D5_effective_mass_GeV": 3.912443602781881e+22,
+        "N": 2246.715745230552,
+        "USp6_parent_holomorphic_scale_GeV": 81135613649278.48,
+        "color_Higgs_poles_GeV": [
+          8.113561364927848e+16,
+          7.69720015461498e+16,
+          59536469226771.62,
+          32420049813145.273,
+          9183918736609.156
+        ],
+        "common_spurion_s_GeV": 6740146.568050423,
+        "confinement_GeV": [
+          223295239298396.5,
+          498270635942765.25,
+          322047462929802.3
+        ],
+        "heavy_color_to_heavy_weak_determinant_ratio_in_v2": 0.0010014619017331588,
+        "m_E_GeV": 674014656805042.2,
+        "min_original_preon_mediator_GeV": 6414333462179149.0,
+        "mu_C_GeV": 67401465.68050423,
+        "sequential_vs_combined_max_relative_pole_difference": 7.630460637786385e-07,
+        "weak_Higgs_poles_GeV": [
+          2.5657333848716596e+16,
+          53195334373929.22,
+          30758598871265.52,
+          2999.999999999998
+        ]
+      },
+      "rank3": {
+        "SU5_matter_tree_g2_over_MX5_squared_GeV^-2": 3.7821067013832576e-34,
+        "Sigma_split_GeV": 3291493901122492.0,
+        "X_split_GeV": 5.131466769743319e+16,
+        "mQ_GeV": 2.6315632628941096e+16,
+        "mX_GeV": 1.0262933539486638e+17
+      },
+      "spectator": {
+        "M_Eprime_GeV": 6582987802254984.0,
+        "M_Q_GeV": 10000.0,
+        "M_U_GeV": 6582987802234984.0,
+        "light_to_linked_split": 1.5190670711238016e-12,
+        "linked_split_GeV": 6582987802244984.0,
+        "m10_Wilson_GeV": -1316597560438996.8
+      }
+    },
+    "poles": [
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 67401465.68050423,
+        "name": "C charged singlet pair"
+      },
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 674014656805042.2,
+        "name": "E charged singlet pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 674014656805042.2,
+        "name": "E color pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 2.5657333848716596e+16,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 53195334373929.22,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 30758598871265.52,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 8.113561364927848e+16,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 7.69720015461498e+16,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 59536469226771.62,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 32420049813145.273,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 9183918736609.156,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 1.0437447767414598e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 2.0306224452554986e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 4.039415685434625e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 1.0427508234542763e+17,
+        "name": "link weak doublet pair"
+      },
+      {
+        "delta_b": [
+          6.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 2.0525867078973277e+17,
+        "name": "auxiliary physical color pair with Y=4/3"
+      },
+      {
+        "delta_b": [
+          -0.0,
+          -0.0,
+          -6.0
+        ],
+        "mass_GeV": 1.583035177010693e+17,
+        "name": "diagonal color relative massive vector"
+      },
+      {
+        "delta_b": [
+          -12.8,
+          -0.0,
+          -2.0
+        ],
+        "mass_GeV": 1.4024366704793189e+17,
+        "name": "auxiliary broken Y=4/3 massive vector pair"
+      },
+      {
+        "delta_b": [
+          -10.0,
+          -6.0,
+          -4.0
+        ],
+        "mass_GeV": 5.202836282429152e+16,
+        "name": "SU5 leptoquark massive vector pair"
+      },
+      {
+        "delta_b": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "mass_GeV": 4e+17,
+        "name": "visible adjoint weak triplet"
+      },
+      {
+        "delta_b": [
+          5.0,
+          3.0,
+          2.0
+        ],
+        "mass_GeV": 4.016457469505612e+17,
+        "name": "physical link and visible adjoint Y=5/6 pair"
+      },
+      {
+        "delta_b": [
+          0.2,
+          3.0,
+          2.0
+        ],
+        "mass_GeV": 10000.0,
+        "name": "extra vectorlike Q"
+      },
+      {
+        "delta_b": [
+          1.6,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 6582987802234984.0,
+        "name": "extra vectorlike U"
+      },
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 6582987802254984.0,
+        "name": "extra vectorlike charged singlet"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 223295239298396.5,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 223295239298396.5,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 498270635942765.25,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 498270635942765.25,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 322047462929802.3,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 322047462929802.3,
+        "name": "two electric 5 preons"
+      }
+    ],
+    "residual": [
+      2.8453768193775867e-14,
+      4.263256414560601e-14,
+      -5.329070518200751e-15
+    ],
+    "v_GeV": 5.131466769743319e+16
+  },
+  "extended_one_loop": {
+    "g4_full_DR_at_v": 2.238761334112856,
+    "g5_full_DR_at_v": 0.9370141671232768,
+    "inverse_IR_running_with_full_one_loop_thresholds": [
+      18.324136417271305,
+      14.31256755582773,
+      16.81979809423212
+    ],
+    "inverse_parent4": 2.507230538372842,
+    "inverse_parent5_full": 14.312567555830698,
+    "physical": {
+      "higgs": {
+        "D5_amplitude_relative_to_same_Yukawas_and_triplet_at_v": 1.3160991459538313e-06,
+        "D5_effective_mass_GeV": 3.885596835674469e+22,
+        "N": 2246.715745230552,
+        "USp6_parent_holomorphic_scale_GeV": 80856762538046.48,
+        "color_Higgs_poles_GeV": [
+          8.08567625380465e+16,
+          7.670746015428118e+16,
+          59331851182290.2,
+          32308626894035.176,
+          9152354965411.99
+        ],
+        "common_spurion_s_GeV": 6740146.568050422,
+        "confinement_GeV": [
+          222527806566817.94,
+          496558153417797.7,
+          320940633402443.25
+        ],
+        "heavy_color_to_heavy_weak_determinant_ratio_in_v2": 0.001001461901733159,
+        "m_E_GeV": 674014656805042.1,
+        "min_original_preon_mediator_GeV": 6392288346190098.0,
+        "mu_C_GeV": 67401465.68050422,
+        "sequential_vs_combined_max_relative_pole_difference": 7.630460637786385e-07,
+        "weak_Higgs_poles_GeV": [
+          2.556915338476039e+16,
+          53012509872636.266,
+          30652886113458.977,
+          2999.999999999998
+        ]
+      },
+      "rank3": {
+        "SU5_matter_tree_g2_over_MX5_squared_GeV^-2": 3.8083455017334753e-34,
+        "Sigma_split_GeV": 3268908024067019.0,
+        "X_split_GeV": 5.113830676952078e+16,
+        "mQ_GeV": 2.6222934989573796e+16,
+        "mX_GeV": 1.0227661353904157e+17
+      },
+      "spectator": {
+        "M_Eprime_GeV": 6537816048144038.0,
+        "M_Q_GeV": 10000.0,
+        "M_U_GeV": 6537816048124038.0,
+        "light_to_linked_split": 1.5295627662779081e-12,
+        "linked_split_GeV": 6537816048134038.0,
+        "m10_Wilson_GeV": -1307563209616807.5
+      }
+    },
+    "poles": [
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 67401465.68050422,
+        "name": "C charged singlet pair"
+      },
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 674014656805042.1,
+        "name": "E charged singlet pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 674014656805042.1,
+        "name": "E color pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 2.556915338476039e+16,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 53012509872636.266,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 30652886113458.977,
+        "name": "heavy weak Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 8.08567625380465e+16,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 7.670746015428118e+16,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 59331851182290.2,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 32308626894035.176,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 9152354965411.99,
+        "name": "color Higgs pair"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 1.0401101747726158e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 2.0237919551186973e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "mass_GeV": 4.0390843550443354e+17,
+        "name": "link color octet"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 1.0391106755107507e+17,
+        "name": "link weak doublet pair"
+      },
+      {
+        "delta_b": [
+          6.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 2.0455322707808314e+17,
+        "name": "auxiliary physical color pair with Y=4/3"
+      },
+      {
+        "delta_b": [
+          -0.0,
+          -0.0,
+          -6.0
+        ],
+        "mass_GeV": 1.7551763313515834e+17,
+        "name": "diagonal color relative massive vector"
+      },
+      {
+        "delta_b": [
+          -12.8,
+          -0.0,
+          -2.0
+        ],
+        "mass_GeV": 1.6190830993798832e+17,
+        "name": "auxiliary broken Y=4/3 massive vector pair"
+      },
+      {
+        "delta_b": [
+          -10.0,
+          -6.0,
+          -4.0
+        ],
+        "mass_GeV": 4.801511643876448e+16,
+        "name": "SU5 leptoquark massive vector pair"
+      },
+      {
+        "delta_b": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "mass_GeV": 4e+17,
+        "name": "visible adjoint weak triplet"
+      },
+      {
+        "delta_b": [
+          5.0,
+          3.0,
+          2.0
+        ],
+        "mass_GeV": 4.0163445401203354e+17,
+        "name": "physical link and visible adjoint Y=5/6 pair"
+      },
+      {
+        "delta_b": [
+          0.2,
+          3.0,
+          2.0
+        ],
+        "mass_GeV": 10000.0,
+        "name": "extra vectorlike Q"
+      },
+      {
+        "delta_b": [
+          1.6,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 6537816048124038.0,
+        "name": "extra vectorlike U"
+      },
+      {
+        "delta_b": [
+          1.2,
+          0.0,
+          0.0
+        ],
+        "mass_GeV": 6537816048144038.0,
+        "name": "extra vectorlike charged singlet"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 222527806566817.94,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 222527806566817.94,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 496558153417797.7,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 496558153417797.7,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.4,
+          0.0,
+          1.0
+        ],
+        "mass_GeV": 320940633402443.25,
+        "name": "two electric 5 preons"
+      },
+      {
+        "delta_b": [
+          0.6,
+          1.0,
+          0.0
+        ],
+        "mass_GeV": 320940633402443.25,
+        "name": "two electric 5 preons"
+      }
+    ],
+    "residual": [
+      -3.448336709341347e-12,
+      3.0397018235817086e-11,
+      -2.9682922786378185e-12
+    ],
+    "v_GeV": 5.113830676952078e+16
+  },
+  "higher_parent_gauge_diagnostic": {
+    "approximation": "illustrative gauge-only two-loop, centered link thresholds, no USp cross term",
+    "inverse_5_4_at_1e18": [
+      9.295307378834853,
+      2.2019948735587636
+    ],
+    "inverse_5_4_at_messenger": [
+      10.363650398910789,
+      2.6332767087254605
+    ],
+    "inverse_5_4_below_messenger_formal_at_v": [
+      10.640158902713587,
+      3.364777748475818
+    ]
+  },
+  "inputs": {
+    "adjoint_mass": 4e+17,
+    "alpha_em_inverse": 127.93,
+    "alpha_s": 0.1175,
+    "comp_multiplier": 10.0,
+    "eta": 2.0,
+    "kappa_c": 10.0,
+    "kappa_e": 100000000.0,
+    "lambda_down": 1.5,
+    "lambda_link": 2.0,
+    "lambda_up": 1.5,
+    "lift_yukawa": 0.05,
+    "new_fields": true,
+    "quark_double_mass": 10000.0,
+    "r": 1.0,
+    "sin2_theta": 0.23129,
+    "soft_scale": 3000.0,
+    "zeta": 0.5
+  },
+  "minimal_model": {
+    "g4_at_formal_best_fit_fixed_g5": 4.47217266095024,
+    "maximum_formal_gap_A4_minus_required": -8.406059033115856,
+    "note": "r-scan entries test leading-log signs at fixed bounded couplings, not matched solutions",
+    "r_scan_at_g5_075_g4_2": [
+      {
+        "formal_inverse_A4": -4.719145481609159,
+        "r": 0.01,
+        "stage_corrected_inverse_A4_leading_log": -7.65088787712687,
+        "v_GeV": 1.7913458971396352e+16
+      },
+      {
+        "formal_inverse_A4": -5.751918370939262,
+        "r": 0.1,
+        "stage_corrected_inverse_A4_leading_log": -7.217789568698118,
+        "v_GeV": 9559874272089718.0
+      },
+      {
+        "formal_inverse_A4": -6.7846912602693665,
+        "r": 1.0,
+        "stage_corrected_inverse_A4_leading_log": -6.7846912602693665,
+        "v_GeV": 5101817367828972.0
+      },
+      {
+        "formal_inverse_A4": -7.817464149599467,
+        "r": 10.0,
+        "stage_corrected_inverse_A4_leading_log": -7.450996350159754,
+        "v_GeV": 2722686482464801.5
+      },
+      {
+        "formal_inverse_A4": -8.850237038929569,
+        "r": 100.0,
+        "stage_corrected_inverse_A4_leading_log": -8.117301440050142,
+        "v_GeV": 1453015885778579.2
+      }
+    ]
+  },
+  "one_loop_UV_b0_above_messenger_USp6_SU5_SU4": [
+    2,
+    -4,
+    1
+  ],
+  "stability_checks": {
+    "alpha_s high": {
+      "inverse_parent4": 3.317330852595117,
+      "inverse_parent5_full": 12.00784542416401,
+      "v_GeV": 6.017654678580821e+16
+    },
+    "alpha_s low": {
+      "inverse_parent4": 3.420408819291473,
+      "inverse_parent5_full": 12.585855990770044,
+      "v_GeV": 4.2565477204049576e+16
+    },
+    "fixed up Yukawa squared trace 3": {
+      "inverse_parent4": 3.2779075545035834,
+      "inverse_parent5_full": 12.609360842757162,
+      "v_GeV": 5.717822242954285e+16
+    },
+    "unmatched inverse-coupling shifts": {
+      "inverse_parent4": 2.644729335206901,
+      "inverse_parent5_full": 12.747484771851864,
+      "v_GeV": 3.8029382208283576e+16
+    }
+  }
+}

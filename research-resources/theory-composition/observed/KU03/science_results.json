@@ -1,0 +1,93 @@
+{
+  "CQ81": {
+    "G_det": 0.66,
+    "I": 0.036,
+    "eps": 0.0625,
+    "light_mass_ratios": [
+      [
+        1.883971632196596e-05,
+        0.005301046309069548,
+        1.0
+      ],
+      [
+        0.002789252581205962,
+        0.04924161476798261,
+        1.0
+      ]
+    ],
+    "J_L": -4.2437186211830373e-07,
+    "J_R": -4.243639847017379e-07,
+    "tree_theta_plus": 0.0,
+    "commutator_identity_relative_error": 4.748229325145875e-66
+  },
+  "CP201_mass_counterterm": {
+    "eta": 0.018997721932938333,
+    "eta_over_min_schur": 1717.4921090822918,
+    "original_generation_ratios": [
+      [
+        1.883971632196596e-05,
+        0.005301046309069548,
+        1.0
+      ],
+      [
+        0.01934734904140002,
+        1.2295042960275306,
+        1.0
+      ]
+    ],
+    "determinant_invariant": true
+  },
+  "CP202_phase": {
+    "phi": 1.0000000000001666e-06,
+    "delta_theta_plus": 6.000000000001e-06,
+    "max_mass_delta": 4.7477838728798994e-66,
+    "max_abs_WL_delta": 1.0324413969970883e-61,
+    "max_abs_WR_delta": 6.800282369378161e-61,
+    "J_L": [
+      -3.1599999991837905e-05,
+      -3.1599999991837905e-05
+    ],
+    "J_R": [
+      -3.1550548528324014e-05,
+      -3.1550548528324014e-05
+    ]
+  },
+  "portal_residual_eigenvalues": [
+    0.5757359312880714,
+    1.0000000000000002,
+    1.4242640687119286
+  ],
+  "Cauchy_identity": {
+    "alpha": [
+      "1/10",
+      "0",
+      "-1/10"
+    ],
+    "r": [
+      "399/100",
+      "-2697/100",
+      "1599/50"
+    ],
+    "v": [
+      "26691/20",
+      "-2400",
+      "21489/20"
+    ],
+    "sum": "9",
+    "det_product": "1"
+  },
+  "PQ_hidden_mass_determinant_identity": true,
+  "SU5_one_loop_budgets": {
+    "CQ84": -101,
+    "CP201_dynamic_scale": 3,
+    "CP202_PQ_two_fundamental_pairs": 1,
+    "CP201_link": 4,
+    "CP202_parity_compensation": 2,
+    "CP202_propagating_10_alternative": 1,
+    "CP202_compensation_plus_10_not_AF": -1,
+    "CP202_split_10_and_24": -4
+  },
+  "dynamic_parity_source_elimination": true,
+  "CP201_bridge_relative_amplitude": 6.309688448e-08,
+  "CP202_unification_bridge_relative_amplitude": 1.3120272851296046e-06
+}

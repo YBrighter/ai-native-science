@@ -1,0 +1,171 @@
+{
+  "Schwarzschild": {
+    "lambda": 0,
+    "tortoise_length": 2.886294361119891,
+    "orbit_end_error": 5.329070518200751e-15,
+    "potential_min_max": [
+      0.009600004751294135,
+      0.019991662925777202
+    ],
+    "normalized_ODE_residual_max_first_48": 9.103406945679795e-10,
+    "r_f_endpoints": [
+      1.5,
+      3.0
+    ],
+    "ground_Killing_frequency": 1.095003210368332,
+    "ground_focus_quantum_gap": 0.9794405573425969,
+    "first_Killing_frequency_shift_from_potential": 0.00655128532945759,
+    "high_offdiagonal_number_scaled_abs": 0.10396352287049153,
+    "offdiagonal_number_relative_limit_error": 3.4927855023389093e-06,
+    "band_results": [
+      {
+        "band": [
+          16,
+          31
+        ],
+        "pair_band_HS": 0.9147114961459872,
+        "pair_band_HS_over_start": 0.0571694685091242,
+        "pair_boundary_prediction_relative_error": 0.00802125617105972,
+        "vacuum_two_particle_trial_upper_over_start": -0.0002862852856231454,
+        "beta_square_cutoff_norm": 0.00638826461424049,
+        "beta_Bessel_energy_weighted_square": 0.045034479491429524,
+        "beta_Killing_energy_weighted_square": 0.04855484458407988
+      },
+      {
+        "band": [
+          32,
+          63
+        ],
+        "pair_band_HS": 1.8298356199455166,
+        "pair_band_HS_over_start": 0.05718236312329739,
+        "pair_boundary_prediction_relative_error": 0.003965439719997645,
+        "vacuum_two_particle_trial_upper_over_start": -0.000279201994426826,
+        "beta_square_cutoff_norm": 0.007797646215368033,
+        "beta_Bessel_energy_weighted_square": 0.09313919705309398,
+        "beta_Killing_energy_weighted_square": 0.10027892726851953
+      },
+      {
+        "band": [
+          64,
+          127
+        ],
+        "pair_band_HS": 3.6600656402104024,
+        "pair_band_HS_over_start": 0.05718852562828754,
+        "pair_boundary_prediction_relative_error": 0.0019715435260744714,
+        "vacuum_two_particle_trial_upper_over_start": -0.0002738803239648932,
+        "beta_square_cutoff_norm": 0.009200004184368431,
+        "beta_Bessel_energy_weighted_square": 0.18939267945063912,
+        "beta_Killing_energy_weighted_square": 0.20376762687341327
+      },
+      {
+        "band": [
+          128,
+          255
+        ],
+        "pair_band_HS": 7.320516843152954,
+        "pair_band_HS_over_start": 0.057191537837132454,
+        "pair_boundary_prediction_relative_error": 0.0009829927276809541,
+        "vacuum_two_particle_trial_upper_over_start": -0.0002699260709966493,
+        "beta_square_cutoff_norm": 0.01059865630820422,
+        "beta_Bessel_energy_weighted_square": 0.3819231464600975,
+        "beta_Killing_energy_weighted_square": 0.4107667969314871
+      }
+    ]
+  },
+  "Schwarzschild_de_Sitter_endpoint_balanced": {
+    "lambda": 0.0547945205479452,
+    "tortoise_length": 7.944477174030168,
+    "orbit_end_error": 3.4638958368304884e-14,
+    "potential_min_max": [
+      -0.0030018387194853374,
+      0.0020723409797833168
+    ],
+    "normalized_ODE_residual_max_first_48": 6.403152377514371e-09,
+    "r_f_endpoints": [
+      0.7168949771689498,
+      0.7168949771689498
+    ],
+    "ground_Killing_frequency": 0.3928523097380021,
+    "ground_focus_quantum_gap": 0.9794405573431736,
+    "first_Killing_frequency_shift_from_potential": -0.002591290233484589,
+    "high_offdiagonal_number_scaled_abs": 0.0861361746753744,
+    "offdiagonal_number_relative_limit_error": 3.901667798454828e-06,
+    "band_results": [
+      {
+        "band": [
+          16,
+          31
+        ],
+        "pair_band_HS": 0.006752128115145096,
+        "pair_band_HS_over_start": 0.0004220080071965685,
+        "pair_boundary_prediction_relative_error": 0.019235802043562903,
+        "vacuum_two_particle_trial_upper_over_start": 9.580429595184454e-05,
+        "beta_square_cutoff_norm": 3.510605725153149e-05,
+        "beta_Bessel_energy_weighted_square": 6.00636966795161e-05,
+        "beta_Killing_energy_weighted_square": 2.2550314107012064e-05
+      },
+      {
+        "band": [
+          32,
+          63
+        ],
+        "pair_band_HS": 0.006679019250088113,
+        "pair_band_HS_over_start": 0.00020871935156525353,
+        "pair_boundary_prediction_relative_error": 0.009497179609630091,
+        "vacuum_two_particle_trial_upper_over_start": 0.0001005614459947338,
+        "beta_square_cutoff_norm": 3.515371946223643e-05,
+        "beta_Bessel_energy_weighted_square": 6.153623122922965e-05,
+        "beta_Killing_energy_weighted_square": 2.3053621558282024e-05
+      },
+      {
+        "band": [
+          64,
+          127
+        ],
+        "pair_band_HS": 0.006642789768729756,
+        "pair_band_HS_over_start": 0.00010379359013640243,
+        "pair_boundary_prediction_relative_error": 0.004718903943043632,
+        "vacuum_two_particle_trial_upper_over_start": 0.00010365820679883067,
+        "beta_square_cutoff_norm": 3.516565717650477e-05,
+        "beta_Bessel_energy_weighted_square": 6.227508753964182e-05,
+        "beta_Killing_energy_weighted_square": 2.3305538509621923e-05
+      },
+      {
+        "band": [
+          128,
+          255
+        ],
+        "pair_band_HS": 0.006624764696504939,
+        "pair_band_HS_over_start": 5.1755974191444834e-05,
+        "pair_boundary_prediction_relative_error": 0.0023494454250925874,
+        "vacuum_two_particle_trial_upper_over_start": 0.00010572520687180449,
+        "beta_square_cutoff_norm": 3.516864879130026e-05,
+        "beta_Bessel_energy_weighted_square": 6.264554296650296e-05,
+        "beta_Killing_energy_weighted_square": 2.343167384366357e-05
+      }
+    ],
+    "balanced_pair_endpoint_slope_difference": 0.2342129208371246,
+    "balanced_pair_weighted_integral": 0.0024567788898995227,
+    "shells": [
+      {
+        "energy_density": 0.0002831752334787384,
+        "pressure_over_energy": 0.14052681026209007
+      },
+      {
+        "energy_density": 0.00017053997041491253,
+        "pressure_over_energy": -0.91368576455371
+      }
+    ]
+  },
+  "refinement_Bessel_weighted_beta_energy_absolute_difference": 8.234615382152546e-13,
+  "quadrature_and_basis": {
+    "original": [
+      1536,
+      352
+    ],
+    "refined": [
+      1792,
+      416
+    ]
+  }
+}

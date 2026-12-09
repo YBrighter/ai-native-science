@@ -1,0 +1,102 @@
+{
+  "boundary_time_commutator": {
+    "boundary_initial_derivative": 0.003009155,
+    "separated_observables": [
+      {
+        "classical_cone_reference": -0.0,
+        "outer_proper_time": 0.05,
+        "relational_commutator": 0.00015380485
+      },
+      {
+        "classical_cone_reference": -0.0,
+        "outer_proper_time": 0.1,
+        "relational_commutator": 0.00032783003
+      },
+      {
+        "classical_cone_reference": -0.0,
+        "outer_proper_time": 0.2,
+        "relational_commutator": 0.0008212829
+      }
+    ],
+    "small_G_slope_theory": 0.03140089396,
+    "vacuum_cone_earliest_time": 0.4084608644,
+    "weak_G_rescaled_slopes": [
+      0.03134634795,
+      0.03139215798,
+      0.03139967105,
+      0.0314007721
+    ]
+  },
+  "canonical_source_breaking": [
+    {
+      "added_hawking_mass": 4.01113047e-05,
+      "amplitude": 0.16,
+      "rescaled_by_amplitude_squared": 5.99472e-05,
+      "second_time_derivative_of_alignment_gradient": 1.5346474e-06
+    },
+    {
+      "added_hawking_mass": 1.00278748e-05,
+      "amplitude": 0.08,
+      "rescaled_by_amplitude_squared": 5.99463e-05,
+      "second_time_derivative_of_alignment_gradient": 3.836563e-07
+    },
+    {
+      "added_hawking_mass": 2.5069717e-06,
+      "amplitude": 0.04,
+      "rescaled_by_amplitude_squared": 5.99461e-05,
+      "second_time_derivative_of_alignment_gradient": 9.59137e-08
+    }
+  ],
+  "hedgehog": {
+    "all_time_inner_upper": -0.8222755033,
+    "all_time_outer_lower": -0.7745961711,
+    "area_energy": 0.098840173098,
+    "dADM_dE": 0.2928348142,
+    "dH_b_dE": 0.7514821471,
+    "full_focusing": 0.01976803462,
+    "interior_k_range": [
+      0.3561939333,
+      0.3586591029
+    ],
+    "k_out": 0.352953385862,
+    "max_angular_einstein_difference": 1.95e-08,
+    "max_area_energy_error": 8e-15,
+    "max_endpoint_error": 2e-15,
+    "max_first_constraint_difference": 1.1225e-07,
+    "max_null_focusing_error": 2e-15,
+    "outer_surface_energy": 0.07464491361,
+    "reduced_quantum_example_hbar_one": [
+      {
+        "area_energy_before": 0.0,
+        "outer_gap": 2.4944352194
+      },
+      {
+        "area_energy_before": 2.0,
+        "outer_gap": 2.0422708257
+      },
+      {
+        "area_energy_before": 5.0,
+        "outer_gap": 1.5129514392
+      },
+      {
+        "area_energy_before": 10.0,
+        "outer_gap": 0.9176514345
+      }
+    ],
+    "reissner_nordstrom_geometric_mass": 1.47852187884,
+    "sample_pressure_over_density_inner": [
+      -0.8749998671,
+      -0.8256395115
+    ],
+    "sample_pressure_over_density_outer": [
+      -0.7202038731,
+      -0.2500012526
+    ],
+    "timelike_area_energy_upper": 17.7990120592,
+    "wavenumbers": [
+      3.98495500407,
+      8.0320787559,
+      16.09874281727
+    ]
+  }
+}

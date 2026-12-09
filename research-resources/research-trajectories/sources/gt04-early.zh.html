@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>gt04-early.zh — Scientific research resources</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}}</style></head><body><main><nav><a href="../../index.html">Research resources / start</a><a href="gt04-early.zh.md">Source Markdown</a></nav><h2 id="科学对象">1. 科学对象</h2>
+<p>形成稳定物质不仅需要携能通道，也可能需要把先前量子区别转移到其他自由度。历史的全局可辨识性与其对后续物质动力学的影响并不等价。空间分离是获得自主性的一种机制，但非必要条件。本文检验一个精确的问题：保持完整的后续材料—场动力学及其真实辐射响应时，任意低平均能量的既存辐射记录是否能在有限资源的材料过程内被忽略？</p>
+<h2 id="母体和定理">2. 母体和定理</h2>
+<p>以 ħ=1。自由玻色场 F=Fock(h)，H_F=dΓ(ω)，ω&gt;0（无正规零能单粒子模式）。材料 D 包括所研究的物质、未来探针、辅助器、反馈控制记忆。R 是完全被动的参考。初态 ρ_RDF 可任意相关，满足 Tr(ρ H_F)≤E。固定同一物理传播子，</p>
+<pre><code>H(t)=H_D(t)+H_F+Σ_j C_j(t)⊗[a(f_j(t))+a†(f_j(t))],
+K=∫ Σ_j ||C_j(t)|| ||ω^{-1/2}f_j(t)|| dt &lt; ∞.</code></pre>
+<p>C_j 有界自伴，f_j∈h∩Dom(ω^{-1/2})。假定实际传播子、去除低频相互作用后的传播子存在，并满足下述能量域上的 Duhamel 估计，例如采用具有共同合法截断近似的通常分段光滑 Hamiltonian 类。自由场与材料 H_D 的一般定义域问题不由此自动解决。K 是能量加权接触预算，维度为能量^(-1/2)，不是总能量或总耗散。</p>
+<p>设 Φ_vac 为完整 H 在初始场真空下的材料信道（不是无场动力学）。以 D_tr=(1/2)||·||_1，得到对任意 ε&gt;0：</p>
+<pre><code>D_tr(Tr_F[U ρ_RDF U†], (id_R⊗Φ_vac)(ρ_RD))
+≤ min{1, K[√E+√(E+ε)+√ε] + √(E/ε)+E/ε}.       (1)</code></pre>
+<p>若 x=K√E&gt;0，取 ε=√E/K，得 ≤min{1,3√x+3x}。E=0 时场真空，K=0 时无该线性场耦合，结论直接成立。界对输入态维数、粒子数、软场记录分支数及材料初始相关性均不额外依赖。它弱于 S02 对相干位移特例的 O(√E) 估计，但适用于不一定相干、Gaussian 或经典混合的任意正规低能场态。不得声称为最优界或已完成原创性认证。</p>
+<h2 id="证明">3. 证明</h2>
+<p>分解单粒子空间 h=h_&lt;⊕h_≥，频带 ω&lt;ε 与 ω≥ε，对应 F=F_&lt;⊗F_≥。记 U_≥ 为删除低频相互作用但保留低频自由演化及完整高频相互作用的比较传播子。</p>
+<p>取初态任意纯化（参考与纯化辅助不受作用）。在 U_≥ 比较演化中，低频场自由演化，〈H_&lt;〉≤E 保持。对每个 f_&lt;，利用</p>
+<pre><code>||a(f_&lt;)ψ|| ≤ ||ω^{-1/2}f_&lt;||√E,
+||a†(f_&lt;)ψ||² = ||a(f_&lt;)ψ||²+||f_&lt;||²,
+||f_&lt;||² ≤ ε||ω^{-1/2}f_&lt;||²,</code></pre>
+<p>在 Duhamel 公式中估计差 Hamiltonian 作用于比较向量的范数，得到 U 与 U_≥ 的末向量距离 ≤K(√E+√(E+ε))。迹距不超过向量距离；部分迹收缩。这里没有假定真实演化末场能量≤E，而只需要比较低频场的初始能量约束。</p>
+<p>在 U_≥ 下，低频场可以直接迹去，真正剩余输入为 ρ_RD,F≥。记 P 为高频真空投影，Q=I-P；高频场只要不是真空，其能量至少 ε，故 p=Tr(Qρ)≤E/ε。按 P,Q 分块，非对角块满足 ||PρQ||_1≤√[p(1-p)]（正块矩阵分解或 Schatten Cauchy–Schwarz）。把整个高频输入重置为独立真空时，P 块差的迹范数为 p，Q 块差亦为 p，因为 Tr_F(PρQ)=0。于是</p>
+<pre><code>D_tr(ρ_RD,F≥, ρ_RD⊗|0≥〉〈0≥|)≤√[p(1-p)]+p
+    ≤√(E/ε)+E/ε.</code></pre>
+<p>同一高频材料信道下误差不增。最后在初始完整真空比较 U 与 U_≥，低频比较能量为零，Duhamel 误差≤K√ε。三项相加即(1)。用 √(E+ε)≤√E+√ε 取得显式界。</p>
+<p>若未来过程含测量和反馈，可将测量仪器、记录寄存器及反馈相干延拓并入 D，只要延拓后总耦合满足同一预算及合法传播子假设。对所有最终材料读数（包括记录序列）迹距收缩；不对任意稀有后选择事件的条件概率宣称同一误差。</p>
+<h2 id="物理意义和对照">4. 物理意义和对照</h2>
+<p>在无隙场可取任意多个正交低频单粒子模式，把有限维参考的不同状态编码进这些模式，平均能量≤E→0；记录可全局正交，甚至与 R 最大纠缠，而在固定 K 的完整后续材料过程中，相对于真空环境的输出误差仍趋零。不限于已形成的物质与辐射空间分离。真空比较动力学仍允许物质受到辐射反作用、发射新辐射、和新加入的材料探针作用；定理仅删除历史输入的可用影响，并不冻结对象。若 ρ_RD 本就为乘积，末态 R 与整个可操作材料记录近似独立；若形成仍把历史写入物质边际，则不能用此定理擦除该信息。</p>
+<p>反例及边界：K 发散（例如越来越软的实际可读仪器）、零能模式耦合、非线性守数散射、长时回返、背景几何及规范约束等可能改变结论。S02 C 已给出守数散射经有限纠正信息和因果返回恢复未知逻辑的真实例子，超出本耦合类。不得把历史不可读等同于全局无记录、真实不可逆、宏观热化、完整形成速率或严格相对论时空局域性。本文不是完整动态引力中的子系统定理。</p>
+<h2 id="延续科学思想与上轮勘误">5. 延续科学思想与上轮勘误</h2>
+<p>物质组织的相对自主性有多种不同的物理保护来源：能隙与守恒量保护身份；共同守恒能动张量抑制有限非零频率的长波内部跃迁；空间因果分离和有限作用资源约束历史重新进入；不同物质之间仍可真实交换能动量并形成新组织。将这些关系联系起来，不等于已解释现实世界为什么具有相应保护结构。</p>
+<p>上轮三维有限体积 Dirichlet 自由无质量场的态计数界 log D(E)≤(4/3)(π²gV/30)<sup>(1/4)(E/ħc)</sup>(3/4) 不变。n 次均匀混态形成、s=log(d_i/d_f)&gt;0、硬能窗 nB 时，p_n≤exp[-ns+(4/3)(π²gV/30)<sup>(1/4)(nB/ħc)</sup>(3/4)]。保持非零成功概率要求 V/n ≥ [1215/(128π²g)]s⁴(ħc/B)³−o(1)。原对话常数 243/(128π²g) 少了五倍；此处更正。该容量界不替代真实有限时形成动力学，亦不能无条件推广到引力区域。</p>
+<footer>AI-Native Science · Reading view of gt04-early.zh.md. Source Markdown is authoritative; refer to the accompanying source and rights statements.</footer></main></body></html>

@@ -1,0 +1,192 @@
+{
+  "same_tree_spectrum_different_theta": {
+    "epsilon": 0.1865504385,
+    "phi": 1.0000000000001666e-06,
+    "rephasing_max_error": 1.1102230246254686e-16,
+    "max_all_singular_value_difference": 6.661338147750939e-16,
+    "J_L": [
+      -3.1600000035478194e-05,
+      -3.160000001389165e-05
+    ],
+    "J_R": [
+      -3.155054853716898e-05,
+      -3.155054853414818e-05
+    ],
+    "theta_displacement": 6.0000000000010005e-06,
+    "abs_current_element_difference": [
+      3.026054407051504e-11,
+      4.102905515335209e-12
+    ]
+  },
+  "real_mass_direction": {
+    "u": {
+      "eta_over_smallest_original_Schur_eigenvalue": 1717.4921090822918,
+      "cases": [
+        {
+          "eta": 0.0,
+          "light_poles": [
+            9.091717129247174e-13,
+            2.558192103715859e-10,
+            4.825824855253678e-08
+          ],
+          "ratios_original_labels": [
+            1.883971632196596e-05,
+            0.005301046309069548,
+            1.0
+          ]
+        },
+        {
+          "eta": 0.018997721932938333,
+          "light_poles": [
+            9.26772017385546e-13,
+            5.889541633716117e-11,
+            4.790175725896155e-11
+          ],
+          "ratios_original_labels": [
+            0.01934734904140002,
+            1.2295042960275306,
+            1.0
+          ]
+        }
+      ]
+    },
+    "d": {
+      "eta_over_smallest_original_Schur_eigenvalue": 6.766609332775886,
+      "cases": [
+        {
+          "eta": 0.0,
+          "light_poles": [
+            9.035478602194571e-13,
+            1.5951282417788378e-11,
+            3.239390603445454e-10
+          ],
+          "ratios_original_labels": [
+            0.002789252581205962,
+            0.04924161476798261,
+            1.0
+          ]
+        },
+        {
+          "eta": 0.018997721932938333,
+          "light_poles": [
+            9.20929016796056e-13,
+            2.39219173564894e-11,
+            5.617576899664448e-11
+          ],
+          "ratios_original_labels": [
+            0.01639370556460145,
+            0.4258404964232589,
+            1.0
+          ]
+        }
+      ]
+    },
+    "determinant": "-M*l*r"
+  },
+  "CP201_scalar_portal": {
+    "baseline": {
+      "residual_quadratic_eigenvalues": [
+        0.5757359312880714,
+        1.0000000000000002,
+        1.4242640687119286
+      ],
+      "zero_momentum_mass_indicator_ratio_from_saved_data": 2619.7073353281585,
+      "same_J_in_saved_data": true,
+      "direct_theta_saved_18_nodes": [
+        6.312615839007168e-16,
+        -8.13959145216771e-13
+      ],
+      "direct_theta_abs_ratio_from_saved_data": 1289.416568306156,
+      "saved_grid_12_to_18_relative_change": [
+        3.206781847284864e-07,
+        0.0016983667375084772
+      ]
+    },
+    "matched_quartet": {
+      "residual_quadratic_eigenvalues": [
+        0.5757359312880714,
+        1.0000000000000002,
+        1.4242640687119286
+      ],
+      "zero_momentum_mass_indicator_ratio_from_saved_data": 986.8348138783473,
+      "same_J_in_saved_data": true,
+      "direct_theta_saved_18_nodes": [
+        7.608825958804408e-12,
+        -4.8392302807098124e-09
+      ],
+      "direct_theta_abs_ratio_from_saved_data": 636.0022304242864,
+      "saved_grid_12_to_18_relative_change": [
+        3.6530395626054127e-07,
+        0.001760549128722361
+      ]
+    }
+  },
+  "Cauchy_color_matching": {
+    "real_reference": {
+      "Cauchy_identity_abs_error": 1.3445872296241903e-67,
+      "relative_color_product_error": 6.555406085162657e-68,
+      "theta_principal": 0.0,
+      "J_unit_K": 0.0,
+      "up_degenerate": false
+    },
+    "generic_complex": {
+      "Cauchy_identity_abs_error": 2.102529827905518e-68,
+      "relative_color_product_error": 1.2403368948907296e-67,
+      "theta_principal": 2.25,
+      "J_unit_K": -0.002128867446436644,
+      "up_degenerate": false
+    },
+    "same_tau_other_high_phase": {
+      "Cauchy_identity_abs_error": 2.102529827905518e-68,
+      "relative_color_product_error": 1.8258660376407812e-67,
+      "theta_principal": 2.25,
+      "J_unit_K": -0.0021288674464303506,
+      "up_degenerate": false
+    },
+    "color_aligned_input": {
+      "Cauchy_identity_abs_error": 3.352492239747954e-67,
+      "relative_color_product_error": 2.6685997167372934e-67,
+      "theta_principal": -2.1468014742081124e-67,
+      "J_unit_K": 0.0027045507338980153,
+      "up_degenerate": false
+    },
+    "exact_CP_hidden_pi_branch": {
+      "Cauchy_identity_abs_error": 5.41404186399825e-67,
+      "relative_color_product_error": 5.28084144694846e-67,
+      "theta_principal": -1.5707963267948966,
+      "J_unit_K": null,
+      "up_degenerate": true
+    }
+  },
+  "PQ_portal": {
+    "symbolic_det": "(-a*d*lambda**2 + b*c*lambda**2 + t**2)**2",
+    "soft_height": 3.2226562500000006e+23,
+    "chi": 3.24928500625e-05,
+    "ratio": 9.91804733595613e+27,
+    "degree_budget_201_b5_positive": 2,
+    "after_two_5_pairs_b5": 1
+  },
+  "dynamic_parity": {
+    "s_GeV": 1123360.0,
+    "Lambda4_GeV": 18722666.666666668,
+    "Lambda2_GeV": 611925921442.5659,
+    "hidden_mass_proxy_GeV": 33700.799999999996,
+    "C5_amplitude_ratio_vs_1_over_V": 6.309688448e-08,
+    "M5_eff_GeV": 3.169728610980699e+23,
+    "theta_uncompensated": -0.62,
+    "theta_two_compensating_pairs": -1.83307542016203e-21,
+    "winding_before": -1,
+    "winding_after": 0,
+    "b5_before": 4,
+    "b5_after_two_5_pairs": 2,
+    "b5_if_also_one_10_pair": -1
+  },
+  "families_projection_identity": {
+    "dimension_light_kernel": 3,
+    "U_overlap_squared_at_equal_mass": 0.5000000000000001,
+    "top_over_chi": 0.5000000000000001,
+    "bottom_over_y": 0.7071067811865476,
+    "both_source_directions_same": true
+  },
+  "scope": "Finite matrix, algebra and saved numerical-data crosschecks only. No fresh loop integration, no strong K, no new model."
+}

@@ -1,0 +1,13 @@
+# CP169 — When is focusing compatible with real time?
+
+The historical checkpoint follows CP168; that checkpoint is not included here. These two actual manuscripts give their own static-cavity definitions and calculations and make the CT04 dependence explicit. Read them as studies of the common characteristic object, not a claimed direct CP167-to-CP169 handover or a proof that the sharp internal cut has been resolved.
+
+## Geometry: representation versus conservation
+
+Read [Geometry, original English manuscript](geometry/SCIENCE.md), §§1–3 first. Its `F=NC` is the optical radial speed, not the total focusing (which is called `ℱ_X`). On the same neutral radial trace, the actual Killing energy weights the derivative form by one, whereas logarithmic focusing weights it by `(rNC)^(-1)`. The curvature potential is retained. Matching `aN(a)C(a)=bN(b)C(b)` is necessary and sufficient for Fock equivalence on the same labels under the stated regular static Dirichlet assumptions. The stronger condition `rNC=κ` throughout the cavity is necessary and sufficient for preservation of the total radial focusing for all smooth linear solutions.
+
+Then use §§4–5 as actual choices of source and geometry: an RN annulus with matched endpoints but nonconstant `rNC` (with two classically stable positive-energy spherical walls in the no-radiation shell problem), and a specially constructed canonical-scalar background with full alignment. In the latter, a second scalar is an autonomous *linear* test perturbation. Coupled wall/source stability and nonlinear radiation reaction are not established here. The [replay](geometry/replay.py) computes real optical modes independently of the area calculation. It provides mismatched, endpoint-matched and fully aligned cases in [one data file](geometry/results.json), so you can compare these as distinct conditions rather than treating a small finite anomalous block as a theorem.
+
+## Optical: finite mean is not finite variance
+
+Read [English selected scientific guide](optical/GUIDE.en.md) and the [original Chinese manuscript](optical/SCIENCE.zh.md), especially §§2–5. The nonmatched curved example directly tests the Killing-normal-ordered focusing form; the matched Schwarzschild–de Sitter case retains curvature scattering and exhibits finite mean but infinite variance in the Killing vacuum. The common spectral representation is compatible without being invariant under physical time. [Replay](optical/replay.py) and [results](optical/results.json) give the actual band and refinement witnesses. The two CP169 papers use equivalent normalizations but separate proofs and examples; the geometry paper's `γ=4πG/V₀` and the optical paper's absorbed sphere normalization must not be interchanged without the stated factors.

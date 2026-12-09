@@ -1,0 +1,1292 @@
+{
+  "spectral": [
+    {
+      "m": 0,
+      "eps": ".02",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.1073280693179146,
+          "norm_error_A": 0.05799147897945932,
+          "norm_error_B": 0.05799024872691603
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.1323570093067084,
+          "norm_error_A": 0.1126379628714274,
+          "norm_error_B": 0.11263547384316978
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.1749548050180412,
+          "norm_error_A": 0.16780182057207227,
+          "norm_error_B": 0.16779799250870783
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.2365060130904053,
+          "norm_error_A": 0.22286412920288792,
+          "norm_error_B": 0.22285884047304735
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.319076306731933,
+          "norm_error_A": 0.2776224708932506,
+          "norm_error_B": 0.27761555137042593
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": 0.002558426574095363,
+          "norm_error_A": 0.05805572394890759,
+          "norm_error_B": 0.05805549866263217
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": 0.01028627028402101,
+          "norm_error_A": 0.11276649076617619,
+          "norm_error_B": 0.11276601535331
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": 0.023343204900778534,
+          "norm_error_A": 0.16799763966572004,
+          "norm_error_B": 0.16799689258908565
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": 0.04200208008648549,
+          "norm_error_A": 0.22313153293932333,
+          "norm_error_B": 0.22313047798378088
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": 0.06665944472750045,
+          "norm_error_A": 0.2779674058342975,
+          "norm_error_B": 0.27796599281923884
+        }
+      ]
+    },
+    {
+      "m": 0,
+      "eps": ".005",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0240711230295383,
+          "norm_error_A": 0.01456140311279261,
+          "norm_error_B": 0.014561196882027408
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.025444648810244,
+          "norm_error_A": 0.028331287868380236,
+          "norm_error_B": 0.028330882708319398
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0277367087578289,
+          "norm_error_A": 0.042270134556753464,
+          "norm_error_B": 0.04226952787772294
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0309515896599597,
+          "norm_error_A": 0.056248794505878316,
+          "norm_error_B": 0.056247984540970825
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0350953157296698,
+          "norm_error_A": 0.07023937122287446,
+          "norm_error_B": 0.07023835601371367
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": 0.0001417862445000745,
+          "norm_error_A": 0.014573493923401777,
+          "norm_error_B": 0.014573480451892246
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": 0.0005673186057864689,
+          "norm_error_A": 0.028354962299789052,
+          "norm_error_B": 0.028354934458195664
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": 0.001277118356167626,
+          "norm_error_A": 0.04230553643691837,
+          "norm_error_B": 0.042305494083488895
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": 0.0022720555807253856,
+          "norm_error_A": 0.056295997510794955,
+          "norm_error_B": 0.05629594024097599
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": 0.0035533511290787322,
+          "norm_error_A": 0.07029844659877987,
+          "norm_error_B": 0.07029837383292437
+        }
+      ]
+    },
+    {
+      "m": 0,
+      "eps": ".001",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0046818979081982,
+          "norm_error_A": 0.002915341806909944,
+          "norm_error_B": 0.0029153056624563775
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0047351247846241,
+          "norm_error_A": 0.00567382359170303,
+          "norm_error_B": 0.005673753108978017
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0048238406075276,
+          "norm_error_A": 0.008466419443309132,
+          "norm_error_B": 0.00846631422132588
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0049480519208824,
+          "norm_error_A": 0.01126776398824031,
+          "norm_error_B": 0.011267623915933939
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0051077678876195,
+          "norm_error_A": 0.014072600503581488,
+          "norm_error_B": 0.014072425527113646
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": 5.496878530855761e-06,
+          "norm_error_A": 0.0029175598041277307,
+          "norm_error_B": 0.00291755927129144
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": 2.198778026414811e-05,
+          "norm_error_A": 0.0056781456224886465,
+          "norm_error_B": 0.005678144526249645
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": 4.947350364562371e-05,
+          "norm_error_A": 0.00847287057383589,
+          "norm_error_B": 0.00847286891809253
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": 8.79553794967686e-05,
+          "norm_error_A": 0.01127635092571485,
+          "norm_error_B": 0.011276348708788337
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": 0.00013743527113268224,
+          "norm_error_A": 0.014083326248351884,
+          "norm_error_B": 0.014083323466452514
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "eps": ".02",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.1373812185987013,
+          "norm_error_A": 0.05799147897945932,
+          "norm_error_B": 0.05799150736833139
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0374370883099093,
+          "norm_error_A": 0.1126379628714274,
+          "norm_error_B": 0.11263802215584225
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 0.8690548795124446,
+          "norm_error_A": 0.16780182057207227,
+          "norm_error_B": 0.16780191224946858
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 0.6295119290528369,
+          "norm_error_A": 0.22286412920288792,
+          "norm_error_B": 0.22286425613121977
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 0.31498527565569534,
+          "norm_error_A": 0.2776224708932506,
+          "norm_error_B": 0.27762263734065856
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.04077954937268097,
+          "norm_error_A": 0.05805572394890759,
+          "norm_error_B": 0.05805576094292213
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.16400424214797982,
+          "norm_error_A": 0.11276649076617619,
+          "norm_error_B": 0.11276656810457704
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.37236511629948005,
+          "norm_error_A": 0.16799763966572004,
+          "norm_error_B": 0.16799775947629253
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.6704588635543813,
+          "norm_error_A": 0.22313153293932333,
+          "norm_error_B": 0.22313169922197784
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -1.064962262465854,
+          "norm_error_A": 0.2779674058342975,
+          "norm_error_B": 0.2779676245488418
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "eps": ".005",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0379136853791808,
+          "norm_error_A": 0.01456140311279261,
+          "norm_error_B": 0.014561404809762785
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0326575494956096,
+          "norm_error_A": 0.028331287868380236,
+          "norm_error_B": 0.028331291358830585
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.023891590322754,
+          "norm_error_A": 0.042270134556753464,
+          "norm_error_B": 0.04227013982483
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0116072061319012,
+          "norm_error_A": 0.056248794505878316,
+          "norm_error_B": 0.05624880155210981
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 0.9957923492224795,
+          "norm_error_A": 0.07023937122287446,
+          "norm_error_B": 0.07023938005322125
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.002155035275160008,
+          "norm_error_A": 0.014573493923401777,
+          "norm_error_B": 0.01457349613517984
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.008622935009235402,
+          "norm_error_A": 0.028354962299789056,
+          "norm_error_B": 0.028354966851004013
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.019412087101892683,
+          "norm_error_A": 0.04230553643691837,
+          "norm_error_B": 0.04230554331072829
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.03453649198717435,
+          "norm_error_A": 0.056295997510794955,
+          "norm_error_B": 0.05629600671360824
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.05401579361133132,
+          "norm_error_A": 0.07029844659877987,
+          "norm_error_B": 0.07029845814596707
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "eps": ".001",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0077186598518113,
+          "norm_error_A": 0.002915341806909944,
+          "norm_error_B": 0.0029153418740715453
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0075174776783153,
+          "norm_error_A": 0.00567382359170303,
+          "norm_error_B": 0.005673823729732372
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0071821653691952,
+          "norm_error_A": 0.008466419443309132,
+          "norm_error_B": 0.00846641965141774
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0067127098943462,
+          "norm_error_A": 0.01126776398824031,
+          "norm_error_B": 0.01126776426619572
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0061090930112904,
+          "norm_error_A": 0.014072600503581488,
+          "norm_error_B": 0.01407260085126692
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -8.251250424696288e-05,
+          "norm_error_A": 0.0029175598041277307,
+          "norm_error_B": 0.0029175598916643952
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.0003300542475136471,
+          "norm_error_A": 0.0056781456224886465,
+          "norm_error_B": 0.005678145802408322
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.0007426379217471675,
+          "norm_error_A": 0.00847287057383589,
+          "norm_error_B": 0.00847287084514405
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.001320284681425194,
+          "norm_error_A": 0.01127635092571485,
+          "norm_error_B": 0.011276351288157523
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.0020630241454048493,
+          "norm_error_A": 0.014083326248351884,
+          "norm_error_B": 0.014083326701843186
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "eps": ".02",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.2124777706101073,
+          "norm_error_A": 0.05799147897945931,
+          "norm_error_B": 0.057991476016992685
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.1094997506014603,
+          "norm_error_A": 0.1126379628714274,
+          "norm_error_B": 0.11263795688293907
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 0.9358516554789434,
+          "norm_error_A": 0.16780182057207227,
+          "norm_error_B": 0.16780181181637344
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 0.6884910237045466,
+          "norm_error_A": 0.22286412920288787,
+          "norm_error_B": 0.2228641180416735
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 0.36313623770113035,
+          "norm_error_A": 0.27762247089325054,
+          "norm_error_B": 0.2776224578340542
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.042366739718608507,
+          "norm_error_A": 0.05805572394890759,
+          "norm_error_B": 0.058055721701154826
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.1704455105503479,
+          "norm_error_A": 0.11276649076617619,
+          "norm_error_B": 0.11276648626181202
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.38720932856565476,
+          "norm_error_A": 0.16799763966572004,
+          "norm_error_B": 0.16799763318318414
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.6977400001749557,
+          "norm_error_A": 0.22313153293932325,
+          "norm_error_B": 0.22313152488320875
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -1.1094263395977537,
+          "norm_error_A": 0.27796740583429747,
+          "norm_error_B": 0.2779673967776181
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "eps": ".005",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0542483562289724,
+          "norm_error_A": 0.01456140311279261,
+          "norm_error_B": 0.014561402933871027
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.04908666223031,
+          "norm_error_A": 0.028331287868380236,
+          "norm_error_B": 0.028331287500941677
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0404777386878108,
+          "norm_error_A": 0.042270134556753464,
+          "norm_error_B": 0.0422701340036523
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0284124316247896,
+          "norm_error_A": 0.056248794505878316,
+          "norm_error_B": 0.056248793768845125
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0128779182309045,
+          "norm_error_A": 0.07023937122287446,
+          "norm_error_B": 0.07023937030369971
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.002134920092041447,
+          "norm_error_A": 0.014573493923401777,
+          "norm_error_B": 0.014573493787258317
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.00854262476638043,
+          "norm_error_A": 0.028354962299789052,
+          "norm_error_B": 0.02835496202034232
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.01923195391213603,
+          "norm_error_A": 0.04230553643691837,
+          "norm_error_B": 0.042305536016622076
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.034217663016588996,
+          "norm_error_A": 0.056295997510794955,
+          "norm_error_B": 0.056295996951393805
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.05352045675684041,
+          "norm_error_A": 0.07029844659877987,
+          "norm_error_B": 0.07029844590220823
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "eps": ".001",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0108519182176556,
+          "norm_error_A": 0.002915341806909944,
+          "norm_error_B": 0.0029153417998246003
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0106568077586693,
+          "norm_error_A": 0.00567382359170303,
+          "norm_error_B": 0.005673823577141209
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0103316145296526,
+          "norm_error_A": 0.008466419443309132,
+          "norm_error_B": 0.008466419421353654
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0098763248343243,
+          "norm_error_A": 0.01126776398824031,
+          "norm_error_B": 0.01126776395891528
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.009290919497448,
+          "norm_error_A": 0.014072600503581488,
+          "norm_error_B": 0.014072600466898445
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -8.07290752483832e-05,
+          "norm_error_A": 0.0029175598041277307,
+          "norm_error_B": 0.0029175597987352165
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.00032292070498365607,
+          "norm_error_A": 0.0056781456224886465,
+          "norm_error_B": 0.005678145611406162
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.0007265881015722798,
+          "norm_error_A": 0.00847287057383589,
+          "norm_error_B": 0.008472870557126911
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.001291753286945384,
+          "norm_error_A": 0.01127635092571485,
+          "norm_error_B": 0.011276350903398381
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.0020184470945795036,
+          "norm_error_A": 0.014083326248351884,
+          "norm_error_B": 0.014083326220437597
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "eps": ".02",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.2760979412879165,
+          "norm_error_A": 0.05799147897945932,
+          "norm_error_B": 0.057991479144874784
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.1203246077327635,
+          "norm_error_A": 0.1126379628714274,
+          "norm_error_B": 0.112637963216447
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 0.8568064695079989,
+          "norm_error_A": 0.16780182057207227,
+          "norm_error_B": 0.16780182110438685
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 0.4796087862694687,
+          "norm_error_A": 0.22286412920288792,
+          "norm_error_B": 0.22286412993713248
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": -0.01975184248458534,
+          "norm_error_A": 0.2776224708932506,
+          "norm_error_B": 0.2776224718507794
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.06119872585357722,
+          "norm_error_A": 0.05805572394890759,
+          "norm_error_B": 0.05805572391439472
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.24643095992876496,
+          "norm_error_A": 0.11276649076617619,
+          "norm_error_B": 0.11276649069497728
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.5606750376966796,
+          "norm_error_A": 0.16799763966572004,
+          "norm_error_B": 0.16799763955791375
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -1.0124666783441114,
+          "norm_error_A": 0.22313153293932333,
+          "norm_error_B": 0.22313153279462208
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -1.614273284850575,
+          "norm_error_A": 0.2779674058342975,
+          "norm_error_B": 0.27796740565242023
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "eps": ".005",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.070050623515841,
+          "norm_error_A": 0.01456140311279261,
+          "norm_error_B": 0.01456140312268686
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.0626177985618148,
+          "norm_error_A": 0.028331287868380236,
+          "norm_error_B": 0.02833128788873698
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0502186019371345,
+          "norm_error_A": 0.042270134556753464,
+          "norm_error_B": 0.042270134587491154
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.0328362846005574,
+          "norm_error_A": 0.056248794505878316,
+          "norm_error_B": 0.056248794547015674
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0104473649670156,
+          "norm_error_A": 0.07023937122287446,
+          "norm_error_B": 0.07023937127446571
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.002940133885046181,
+          "norm_error_A": 0.014573493923401777,
+          "norm_error_B": 0.014573493921329868
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.011765227358027437,
+          "norm_error_A": 0.028354962299789052,
+          "norm_error_B": 0.028354962295528998
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.026489367847143626,
+          "norm_error_A": 0.04230553643691837,
+          "norm_error_B": 0.04230553643049278
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.0471360743615556,
+          "norm_error_A": 0.056295997510794955,
+          "norm_error_B": 0.05629599750220827
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.07373835759794674,
+          "norm_error_A": 0.07029844659877987,
+          "norm_error_B": 0.07029844658803197
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "eps": ".001",
+      "results": [
+        {
+          "parity": 0,
+          "n": 1,
+          "relative_spectral_coefficient": 1.0139654350550251,
+          "norm_error_A": 0.002915341806909944,
+          "norm_error_B": 0.002915341807301527
+        },
+        {
+          "parity": 0,
+          "n": 2,
+          "relative_spectral_coefficient": 1.013687983005269,
+          "norm_error_A": 0.00567382359170303,
+          "norm_error_B": 0.005673823592507872
+        },
+        {
+          "parity": 0,
+          "n": 3,
+          "relative_spectral_coefficient": 1.0132255464406947,
+          "norm_error_A": 0.008466419443309132,
+          "norm_error_B": 0.008466419444522774
+        },
+        {
+          "parity": 0,
+          "n": 4,
+          "relative_spectral_coefficient": 1.012578100637861,
+          "norm_error_A": 0.01126776398824031,
+          "norm_error_B": 0.011267763989861599
+        },
+        {
+          "parity": 0,
+          "n": 5,
+          "relative_spectral_coefficient": 1.0117456109820113,
+          "norm_error_A": 0.014072600503581488,
+          "norm_error_B": 0.014072600505610024
+        },
+        {
+          "parity": 1,
+          "n": 1,
+          "relative_spectral_coefficient": -0.00010979783489751892,
+          "norm_error_A": 0.0029175598041277307,
+          "norm_error_B": 0.0029175598040457095
+        },
+        {
+          "parity": 1,
+          "n": 2,
+          "relative_spectral_coefficient": -0.0004391982702033708,
+          "norm_error_A": 0.0056781456224886465,
+          "norm_error_B": 0.005678145622320068
+        },
+        {
+          "parity": 1,
+          "n": 3,
+          "relative_spectral_coefficient": -0.0009882220984571176,
+          "norm_error_A": 0.00847287057383589,
+          "norm_error_B": 0.008472870573581698
+        },
+        {
+          "parity": 1,
+          "n": 4,
+          "relative_spectral_coefficient": -0.001756903976223726,
+          "norm_error_A": 0.01127635092571485,
+          "norm_error_B": 0.011276350925375295
+        },
+        {
+          "parity": 1,
+          "n": 5,
+          "relative_spectral_coefficient": -0.0027452924275924878,
+          "norm_error_A": 0.014083326248351884,
+          "norm_error_B": 0.014083326247927071
+        }
+      ]
+    }
+  ],
+  "rate": [
+    {
+      "m": 0,
+      "slope": 0.5000000000210966,
+      "expected": 0.5,
+      "results": [
+        {
+          "s": 0.0001,
+          "n": 177,
+          "weight": 3.192032686414709e-05,
+          "dist_lower": 0.011299325826683306,
+          "analytic_upper": 0.028284271247461905
+        },
+        {
+          "s": 1e-06,
+          "n": 1772,
+          "weight": 3.184730617968314e-07,
+          "dist_lower": 0.001128667806012282,
+          "analytic_upper": 0.0028284271247461905
+        },
+        {
+          "s": 1e-08,
+          "n": 17725,
+          "weight": 3.1829331227810343e-09,
+          "dist_lower": 0.00011283497846600121,
+          "analytic_upper": 0.000282842712474619
+        },
+        {
+          "s": 1e-10,
+          "n": 177245,
+          "weight": 3.183112693445089e-11,
+          "dist_lower": 1.1283816186371471e-05,
+          "analytic_upper": 2.8284271247461906e-05
+        },
+        {
+          "s": 1e-12,
+          "n": 1772454,
+          "weight": 3.1830983263300013e-13,
+          "dist_lower": 1.1283790721789846e-06,
+          "analytic_upper": 2.8284271247461903e-06
+        },
+        {
+          "s": 1e-14,
+          "n": 17724539,
+          "weight": 3.1830986855031823e-15,
+          "dist_lower": 1.12837913584099e-07,
+          "analytic_upper": 2.8284271247461903e-07
+        },
+        {
+          "s": 1e-16,
+          "n": 177245385,
+          "weight": 3.183098865090287e-17,
+          "dist_lower": 1.128379167671982e-08,
+          "analytic_upper": 2.8284271247461904e-08
+        },
+        {
+          "s": 1e-18,
+          "n": 1772453851,
+          "weight": 3.183098861498544e-19,
+          "dist_lower": 1.1283791670353622e-09,
+          "analytic_upper": 2.8284271247461906e-09
+        },
+        {
+          "s": 1e-20,
+          "n": 17724538509,
+          "weight": 3.183098861857719e-21,
+          "dist_lower": 1.1283791670990242e-10,
+          "analytic_upper": 2.8284271247461906e-10
+        },
+        {
+          "s": 1e-22,
+          "n": 177245385091,
+          "weight": 3.1830988618218013e-23,
+          "dist_lower": 1.1283791670926579e-11,
+          "analytic_upper": 2.8284271247461906e-11
+        },
+        {
+          "s": 1e-24,
+          "n": 1772453850906,
+          "weight": 3.1830988618361686e-25,
+          "dist_lower": 1.1283791670952046e-12,
+          "analytic_upper": 2.8284271247461903e-12
+        }
+      ]
+    },
+    {
+      "m": 1,
+      "slope": 0.25000088319902375,
+      "expected": 0.25,
+      "results": [
+        {
+          "s": 0.0001,
+          "n": 13,
+          "weight": 0.005952380952380952,
+          "dist_lower": 0.15227759720589476,
+          "analytic_upper": 0.28284271247461906
+        },
+        {
+          "s": 1e-06,
+          "n": 42,
+          "weight": 0.0005672149744753262,
+          "dist_lower": 0.04761371940576176,
+          "analytic_upper": 0.08944271909999159
+        },
+        {
+          "s": 1e-08,
+          "n": 133,
+          "weight": 5.653550429669833e-05,
+          "dist_lower": 0.015037296229503415,
+          "analytic_upper": 0.028284271247461905
+        },
+        {
+          "s": 1e-10,
+          "n": 421,
+          "weight": 5.642067253441661e-06,
+          "dist_lower": 0.004750593809803644,
+          "analytic_upper": 0.00894427190999916
+        },
+        {
+          "s": 1e-12,
+          "n": 1331,
+          "weight": 5.64474248684775e-07,
+          "dist_lower": 0.0015026277211406284,
+          "analytic_upper": 0.0028284271247461905
+        },
+        {
+          "s": 1e-14,
+          "n": 4210,
+          "weight": 5.642035739024026e-08,
+          "dist_lower": 0.00047505938098792676,
+          "analytic_upper": 0.0008944271909999159
+        },
+        {
+          "s": 1e-16,
+          "n": 13313,
+          "weight": 5.642195606706648e-09,
+          "dist_lower": 0.0001502290972844026,
+          "analytic_upper": 0.000282842712474619
+        },
+        {
+          "s": 1e-18,
+          "n": 42101,
+          "weight": 5.641767403244535e-10,
+          "dist_lower": 4.750480974050407e-05,
+          "analytic_upper": 8.94427190999916e-05
+        },
+        {
+          "s": 1e-20,
+          "n": 133134,
+          "weight": 5.64185654168658e-11,
+          "dist_lower": 1.5022458571974436e-05,
+          "analytic_upper": 2.82842712474619e-05
+        },
+        {
+          "s": 1e-22,
+          "n": 421005,
+          "weight": 5.641901408024478e-12,
+          "dist_lower": 4.750537404521019e-06,
+          "analytic_upper": 8.94427190999916e-06
+        },
+        {
+          "s": 1e-24,
+          "n": 1331335,
+          "weight": 5.64189891888828e-13,
+          "dist_lower": 1.5022514994325638e-06,
+          "analytic_upper": 2.8284271247461903e-06
+        }
+      ]
+    },
+    {
+      "m": 2,
+      "slope": 0.16664755288931524,
+      "expected": 0.16666666666666666,
+      "results": [
+        {
+          "s": 0.0001,
+          "n": 6,
+          "weight": 0.02857142857142857,
+          "dist_lower": 0.24106444637927416,
+          "analytic_upper": 0.6093661515780331
+        },
+        {
+          "s": 1e-06,
+          "n": 12,
+          "weight": 0.006993006993006993,
+          "dist_lower": 0.1661583922784123,
+          "analytic_upper": 0.28284271247461906
+        },
+        {
+          "s": 1e-08,
+          "n": 26,
+          "weight": 0.0014814814814814814,
+          "dist_lower": 0.07689655732913594,
+          "analytic_upper": 0.13128395758909417
+        },
+        {
+          "s": 1e-10,
+          "n": 56,
+          "weight": 0.0003189792663476874,
+          "dist_lower": 0.03569952758644563,
+          "analytic_upper": 0.06093661515780332
+        },
+        {
+          "s": 1e-12,
+          "n": 121,
+          "weight": 6.830601092896175e-05,
+          "dist_lower": 0.016528904893989997,
+          "analytic_upper": 0.02828427124746191
+        },
+        {
+          "s": 1e-14,
+          "n": 261,
+          "weight": 1.467997651203758e-05,
+          "dist_lower": 0.007662469443164783,
+          "analytic_upper": 0.01312839575890942
+        },
+        {
+          "s": 1e-16,
+          "n": 562,
+          "weight": 3.1661300076303735e-06,
+          "dist_lower": 0.0035586813245791884,
+          "analytic_upper": 0.006093661515780332
+        },
+        {
+          "s": 1e-18,
+          "n": 1210,
+          "weight": 6.830139218727696e-07,
+          "dist_lower": 0.0016528904932545704,
+          "analytic_upper": 0.002828427124746192
+        },
+        {
+          "s": 1e-20,
+          "n": 2607,
+          "weight": 1.4713568028476052e-07,
+          "dist_lower": 0.0007671648616664327,
+          "analytic_upper": 0.001312839575890942
+        },
+        {
+          "s": 1e-22,
+          "n": 5617,
+          "weight": 3.1695029915037033e-08,
+          "dist_lower": 0.00035606191936597735,
+          "analytic_upper": 0.0006093661515780334
+        },
+        {
+          "s": 1e-24,
+          "n": 12102,
+          "weight": 6.827877264235907e-09,
+          "dist_lower": 0.00016526194012249633,
+          "analytic_upper": 0.0002828427124746192
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "slope": 0.12513710757956326,
+      "expected": 0.125,
+      "results": [
+        {
+          "s": 0.0001,
+          "n": 4,
+          "weight": 0.06666666666666667,
+          "dist_lower": 0.06722322730312263,
+          "analytic_upper": 0.894427190999916
+        },
+        {
+          "s": 1e-06,
+          "n": 6,
+          "weight": 0.02857142857142857,
+          "dist_lower": 0.2480702246734236,
+          "analytic_upper": 0.5029733718731743
+        },
+        {
+          "s": 1e-08,
+          "n": 12,
+          "weight": 0.006993006993006993,
+          "dist_lower": 0.13948806994244808,
+          "analytic_upper": 0.28284271247461906
+        },
+        {
+          "s": 1e-10,
+          "n": 21,
+          "weight": 0.0022727272727272726,
+          "dist_lower": 0.09039274933939899,
+          "analytic_upper": 0.15905414575341015
+        },
+        {
+          "s": 1e-12,
+          "n": 36,
+          "weight": 0.0007722007722007722,
+          "dist_lower": 0.05484380584255197,
+          "analytic_upper": 0.08944271909999159
+        },
+        {
+          "s": 1e-14,
+          "n": 65,
+          "weight": 0.00023674242424242425,
+          "dist_lower": 0.030761491717456454,
+          "analytic_upper": 0.05029733718731742
+        },
+        {
+          "s": 1e-16,
+          "n": 115,
+          "weight": 7.562008469449486e-05,
+          "dist_lower": 0.01737648516319909,
+          "analytic_upper": 0.028284271247461905
+        },
+        {
+          "s": 1e-18,
+          "n": 205,
+          "weight": 2.379592613744527e-05,
+          "dist_lower": 0.0097554812159588,
+          "analytic_upper": 0.015905414575341014
+        },
+        {
+          "s": 1e-20,
+          "n": 365,
+          "weight": 7.506155047138654e-06,
+          "dist_lower": 0.005479400900231296,
+          "analytic_upper": 0.00894427190999916
+        },
+        {
+          "s": 1e-22,
+          "n": 649,
+          "weight": 2.3741690408357077e-06,
+          "dist_lower": 0.0030816509240495465,
+          "analytic_upper": 0.005029733718731741
+        },
+        {
+          "s": 1e-24,
+          "n": 1154,
+          "weight": 7.50911418734489e-07,
+          "dist_lower": 0.0017330994542345067,
+          "analytic_upper": 0.0028284271247461905
+        }
+      ]
+    }
+  ],
+  "graph": {
+    "roots": 728,
+    "balanced": 213,
+    "negative": 515,
+    "maxL": 10,
+    "scope": "all destination probabilities; exact factorial-scaled Taylor coefficients"
+  },
+  "magnetic": {
+    "coefficient": -2.0,
+    "transition": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "rows": [
+      {
+        "t": 0.1,
+        "ratio": 0.9925224620950582
+      },
+      {
+        "t": 0.05,
+        "ratio": 0.9981264056572509
+      },
+      {
+        "t": 0.025,
+        "ratio": 0.9995313378813595
+      },
+      {
+        "t": 0.0125,
+        "ratio": 0.9998828179930139
+      }
+    ]
+  }
+}

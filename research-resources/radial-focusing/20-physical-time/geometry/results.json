@@ -1,0 +1,189 @@
+{
+  "RN_geometry": {
+    "equal_endpoint_rF": "499/19000",
+    "exterior_mass_minus_charge": 5.5346260387811636e-06,
+    "minimum_rF": 0.02597215337512755,
+    "pressure_over_density": [
+      "-1239/1444",
+      "29519/37924"
+    ],
+    "radial_effective_curvatures": [
+      6.174921923557983,
+      0.02478623788329334
+    ],
+    "wall_eos_dP_dsigma": 0.95
+  },
+  "actual_modes": {
+    "endpoint_matched_RN": {
+      "area_length": 0.11386883157741279,
+      "beta_frobenius_squared": 1.4044485934986932e-07,
+      "count": 24,
+      "dimensionless_frequency_relative_difference": 6.482757503256664e-06,
+      "energy_weighted_beta_squared": 4.572697759585819e-07,
+      "first_area_frequencies": [
+        27.57490389489184,
+        55.17178062804885,
+        82.7638076268025,
+        110.35461061768348
+      ],
+      "first_killing_frequencies": [
+        0.7188546626322242,
+        1.438271318504225,
+        2.157567699563696,
+        2.8768324167413195
+      ],
+      "length_time": 4.367979517899701,
+      "max_beta": 0.00028228448287319607,
+      "optical_length_midpoint_shapes": [
+        0.4998577264527331,
+        0.5
+      ],
+      "phase_endpoint_slopes": [
+        1.0074480801323318,
+        1.0074480801323327
+      ]
+    },
+    "fully_aligned_canonical_scalar": {
+      "area_length": 0.020199999999999996,
+      "beta_frobenius_squared": 2.9462638342887455e-22,
+      "count": 24,
+      "dimensionless_frequency_relative_difference": 0.0,
+      "energy_weighted_beta_squared": 5.9207863608207994e-21,
+      "first_area_frequencies": [
+        155.52129940731461,
+        311.04723262649634,
+        466.57213637105957,
+        622.096782655099
+      ],
+      "first_killing_frequencies": [
+        55.453377486946984,
+        110.90840722679856,
+        166.36306989252682,
+        221.81764075696697
+      ],
+      "length_time": 0.05665173863877328,
+      "max_beta": 7.111054867920619e-12,
+      "optical_length_midpoint_shapes": [
+        0.4999999999999945,
+        0.5
+      ],
+      "phase_endpoint_slopes": [
+        1.000000000000001,
+        1.000000000000001
+      ]
+    },
+    "mismatched_flat": {
+      "area_length": 4.0,
+      "beta_frobenius_squared": 0.013658616915728814,
+      "count": 24,
+      "dimensionless_frequency_relative_difference": 0.04945904980888005,
+      "energy_weighted_beta_squared": 0.1663298612315498,
+      "first_area_frequencies": [
+        0.7483838112033097,
+        1.5453452593251333,
+        2.336953484696548,
+        3.126193043670586
+      ],
+      "first_killing_frequencies": [
+        1.5707963267955471,
+        3.1415926535914287,
+        4.712388980387149,
+        6.283185307182879
+      ],
+      "length_time": 2.0,
+      "max_beta": 0.038730826609457904,
+      "optical_length_midpoint_shapes": [
+        0.375,
+        0.5
+      ],
+      "phase_endpoint_slopes": [
+        0.5,
+        1.5000000000000004
+      ]
+    }
+  },
+  "exact_canonical_scalar_geometry": {
+    "einstein_and_scalar_max_residual": 8.881784197001252e-16,
+    "exterior_mass": 0.406725,
+    "kappa_normalized_at_infinity": 0.35656452009003026,
+    "minimum_density": 0.08292987253483936,
+    "range_C": [
+      0.6034633260096239,
+      0.6400000000000001
+    ],
+    "range_u_q": [
+      -2.9999999999999996,
+      -2.9362550784115884
+    ],
+    "shell_pressure_over_density": [
+      0.5,
+      0.2992803913189218
+    ]
+  },
+  "principal_circle_endpoint_RN": {
+    "bands": [
+      {
+        "energy_weighted_squared_frobenius": 3.5218038235300256e-09,
+        "first_index": 16,
+        "squared_frobenius": 8.14992050978832e-11
+      },
+      {
+        "energy_weighted_squared_frobenius": 1.7024826035630887e-09,
+        "first_index": 32,
+        "squared_frobenius": 1.945982670287678e-11
+      },
+      {
+        "energy_weighted_squared_frobenius": 8.370567190184885e-10,
+        "first_index": 64,
+        "squared_frobenius": 4.754727933613937e-12
+      },
+      {
+        "energy_weighted_squared_frobenius": 4.1504526345779814e-10,
+        "first_index": 128,
+        "squared_frobenius": 1.1751870553184057e-12
+      },
+      {
+        "energy_weighted_squared_frobenius": 2.0673401008637213e-10,
+        "first_index": 256,
+        "squared_frobenius": 2.922285443232616e-13
+      }
+    ],
+    "slopes": [
+      1.0074480801323318,
+      1.0074480801323327
+    ]
+  },
+  "principal_circle_flat": {
+    "bands": [
+      {
+        "energy_weighted_squared_frobenius": 0.03938261365167421,
+        "first_index": 16,
+        "squared_frobenius": 0.0008728584138731781
+      },
+      {
+        "energy_weighted_squared_frobenius": 0.07793690911127846,
+        "first_index": 32,
+        "squared_frobenius": 0.00085392321039401
+      },
+      {
+        "energy_weighted_squared_frobenius": 0.15505521240540543,
+        "first_index": 64,
+        "squared_frobenius": 0.0008446434145788736
+      },
+      {
+        "energy_weighted_squared_frobenius": 0.3092966496317413,
+        "first_index": 128,
+        "squared_frobenius": 0.0008400498495972406
+      },
+      {
+        "energy_weighted_squared_frobenius": 0.6177819330774531,
+        "first_index": 256,
+        "squared_frobenius": 0.000837764573100174
+      }
+    ],
+    "slopes": [
+      0.5,
+      1.5000000000000004
+    ]
+  }
+}

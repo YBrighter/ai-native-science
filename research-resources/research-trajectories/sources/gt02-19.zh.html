@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>gt02-19.zh — Scientific research resources</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;color:#20313a;background:#f1f5f6;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;padding:28px 28px 64px}nav{font-size:.9rem;border-bottom:1px solid #dbe4e7;padding-bottom:14px;margin-bottom:28px;display:flex;gap:12px;flex-wrap:wrap}h1,h2,h3,h4{line-height:1.27;overflow-wrap:anywhere}h1{font-size:2.1rem;color:#17333c;letter-spacing:-.035em}h2{margin-top:2.2rem;border-top:1px solid #e1e8ea;padding-top:1.1rem;font-size:1.43rem}h3{font-size:1.14rem}a{color:#176a83;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #176a83;outline-offset:3px}p,li,td,th{overflow-wrap:anywhere}li{margin:.3rem 0}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;margin:1rem 0}td,th{padding:9px;border:1px solid #dbe3e5;text-align:left;vertical-align:top;min-width:105px}th{background:#f0f5f6}pre{overflow:auto;max-width:100%;background:#f2f5f5;border:1px solid #e0e7e8;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:0.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;background:#f2f5f5}pre code{background:none}blockquote{border-left:3px solid #5a8d8b;margin-left:0;padding-left:16px;color:#455e67}math{max-width:100%}math[display="block"]{display:block;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:7px 0}math:not([display="block"]){display:inline-flex;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}img,svg{max-width:100%}footer{margin-top:3rem;color:#63747c;font-size:.85rem;border-top:1px solid #dbe3e7;padding-top:1rem}.notice{background:#f0f5f6;border-left:3px solid #698c95;padding:10px 14px;font-size:.9rem}.source-note{font-size:.9rem;color:#506670} @media(max-width:520px){main{padding:18px 15px 48px}h1{font-size:1.64rem}h2{font-size:1.24rem}body{font-size:15px}th,td{min-width:90px}}</style></head><body><main><nav><a href="../../index.html">Research resources / start</a><a href="gt02-19.zh.md">Source Markdown</a></nav><h2 id="科学问题实际依赖与选择">0. 科学问题、实际依赖与选择</h2>
+<p>GT02-16 说明完整共同尺度的物质能量响应必须包含新形成物质的量子生成尺度，且弱束缚物质的静态能量趋小并不保证其诱导惯性有限。GT02-17 用完整正谱场论说明有效非局域动力学与微观局域因果性相容；GT02-18 又从真实微观物质相导出共同场不同谱形式。重读 18 全文、16 与 17 有关共同尺度和低隙谱的实际原件。CT02 已经在真实五维引力以及弱连接 CFT 两种不同母体中详细研究共同应力和相对几何，不能把这里的共同量子坐标称为完整引力。GT04-08/09 的实际正文已取得（本轮完整原件 16995、21874 bytes，读取 08 的正文及 09 的相对论形变惯性部分）。GT04-08 已证明外部指定尺度轨道的惯性求和规则及其多形变势流形式，09 则扩展到经典相对论物质的能量—应力流。故本轮不把同一求和规则称为原创，不继续优化 18 的特定正平方标量模型。</p>
+<p>选择的物理问题：<strong>如果共同形变本身是实际量子自由度，且物质不被冻结在瞬时态中，那么共同守恒动量如何由物质和形变共同承担？哪些物质构型使这种分配能够精确化为整体惯性，哪些构型还需要不可消去的内部动力学联络？当大量弱隙物质存在时，共同几何源的低频响应能否仍由真实物质组织保护？</strong></p>
+<p>实得：共同形变的定守恒动量 Hamiltonian 精确约化；单坐标联络可消去的完整仿射分类；量子共同惯性的精确变分式及调和平均、真实动量分配、非线性带曲率；多坐标的正矩阵缺口和真正交叉动力学；大量动态物质分配共同惯性的一个严格大数极限；外部几何形变低频展开的无最小能隙控制，以及有限时间线性吸收上界。机械联络、锁定惯性、Routh 约化本身均属成熟经典力学；本稿的独立增量是在这个实际量子母体中把完整定荷谱、正缺口、物质组成统计以及与 16–18 的谱保护关系共同落实。不是从几何的名称发明新数学结构。</p>
+<h2 id="完整自治父-hamiltonian共同运动的守恒量">1. 完整自治父 Hamiltonian：共同运动的守恒量</h2>
+<p>在质量归一后的内部 Jacobi 坐标 x∈R^d 中，H_m=p²/2+V(x)，p=−iℏ∇。物质可以有多个组成部门、任意真实位置乘法相互作用 V；先取实光滑下有界充分束缚的 V，使以下共同二次型闭合，定动量扇区有孤立非简并基态。有限粒子、质心已分离；不把 Galilei 内部质量当成相对论静能。设 A 为实对称矩阵，v(x)=Ax，D=(v·p+p·v)/2。U_s=exp(isD/ℏ) 是真实线性坐标形变的酉实现，作用为 e^{s tr A/2}ψ(e^{sA}x)。采用物理作用族 H_m(s)=U_s H_m U_s†，即完整动能和所有相互作用位置依赖一同形变。静态谱不随 s 变。这是一个给定的真实共同物理形变轨道，区别于 GT02-16 的 H_s=e^s U_s H_m U_s†（其静态物质能标还随 s 变，通常没有下述平移守恒量）。</p>
+<p>令 s∈R 为真正量子自由度，裸惯性 J&gt;0（单位为能量×时间²）。完整正能 Hamiltonian 为</p>
+<pre><code>H_full=p_s²/(2J)+H_m(s).                                  (1)</code></pre>
+<p>H_m 的能量零点可平移使其非负。无外部时变控制、无把 s 固定成慢参量的操作。s 的平坦方向及正惯性是明确输入；没有声称已生成 s 或其空间梯度。若通过依赖 s 的酉变换 ψ(s,x)=U_s φ(s,x)，则</p>
+<pre><code>H' = H_m+(p_s+D)²/(2J).                                   (2)</code></pre>
+<p>精确共同守恒量是变换后的 p_s（原坐标中 p_s−D）。在其连续本征值 P 的扇区内，真正物理内部 Hamiltonian 为</p>
+<pre><code>H(P)=H_m+(P+D)²/(2J),     H(0)=H_m+D²/(2J).              (3)</code></pre>
+<p>这是直接积分意义上的量子能谱，非归一连续 P 本征态应由波包实现。不能遗漏 P=0 中的 D²/(2J)；它使真实物质基态区别于静态裸 H_m 的基态。所有 P 的 Hamiltonian 正且保有全部物质运动。可在初始共同型域上定义 (2) 的正闭型，并由直积分反向定义 (1)，避免依赖 s 的域造成的形式问题。以下讨论充分正规的有限系统，不声明任意奇异接触势域均已处理。</p>
+<h2 id="完整量子约化及共同惯性的变分结构">2. 完整量子约化及共同惯性的变分结构</h2>
+<p>定义真实瞬时物质形变质量矩</p>
+<pre><code>I(x)=|v(x)|²,  X(x)=J+I(x),
+B(x)=1+v v^T/J,  a(x)=v/X.                              (4)</code></pre>
+<p>未质量归一时 I=Σm_a|v_a|²。B 是正的内部逆动能矩阵。对于 ψ=R exp(iθ/ℏ)，H(P) 的正动能型恰为 H(0) 在实振幅 R 上的动能型，加</p>
+<pre><code>(1/2)∫R² [ |∇θ|²+(P+v·∇θ)²/J ].                        (5)</code></pre>
+<p>完整对称 D 中的 div v/2 项仅进入振幅动能；没有遗漏量子排序。点态完成平方给</p>
+<pre><code>|w|²+(P+v·w)²/J = (w+P a)^T B (w+P a)+P²/X.             (6)</code></pre>
+<p>一般物理内部波函数的相位梯度 w 并不是可以任意独立取值的向量场，因此不能直接只保留 P²/(2X)。定义 H(0) 的严格正实归一基态 ψ0、E0 和 μ(x)=ψ0²。H(0) 为实椭圆型束缚 Hamiltonian，通常的正基态性质适用；保留有限体积或充分约束，避免连续基谱问题。利用基态变换，对任意正则复函数 f，完整能量型可写为</p>
+<pre><code>&lt;ψ0 f,[H(P)−E0]ψ0 f&gt;
+  = (1/2)∫ μ [(-iℏ∇+Pa)f]^* B [(-iℏ∇+Pa)f]
+    +(P²/2)∫ μ |f|²/X.                                  (7)</code></pre>
+<p>可先在紧支撑平滑函数上作分部积分，再取型闭包；D 的实系数 divergence 部分已由 H(0) 的基态方程消去。这是完整量子守恒扇区中产生的实际联络 a，而非事后添加的规范力。直接用 H(P) 的二阶正则扰动和 (7) 等价。由于 P D/J 对正型是相对型有界的解析扰动，孤立基态的小 P 能量带为</p>
+<pre><code>E(P)=E0+C P²/2+O(P⁴),
+C=1/J−(2/J²)&lt;Dψ0,(H(0)−E0)^−1_perp Dψ0&gt;.              (8)</code></pre>
+<p>时间反演保证 E(P)=E(−P)，一阶基态修正是纯虚。令 f=1+iPη/ℏ+O(P²)，η 实且均值可置零，由 (7) 的二阶变分原理得到完全等价的正形式</p>
+<pre><code>C = &lt;1/X&gt;_0 + inf_η ∫ μ (∇η+a)^T B (∇η+a).             (9)</code></pre>
+<p>inf 取加权梯度能量空间的闭包；隔离基态及 Dψ0 的有限范数保证常规一阶修正合法。可通过 (8) 的 reduced resolvent 取得变分极小值；不需要物质频率相对于共同形变的绝热极限。显然</p>
+<pre><code>&lt;1/X&gt;_0 ≤ C ≤ 1/J,
+J ≤ J_eff=1/C ≤ [&lt;1/(J+I)&gt;_0]^−1 ≤ J+&lt;I&gt;_0.            (10)</code></pre>
+<p>对非零 v 且 I 二阶矩有限，试 η=−ε Q，Q=x^T A x/2，∇Q=v，可严格改善 η=0 给出的 C=1/J（线性改善为 −2ε&lt;I&gt;/J），所以 J_eff&gt;J。一般质量参与并非冻结物质时的算术加和。式(9) 说明与点态锁定惯性相比出现的正缺口是实际内部相位流不能同时实现所有点态最优速度所造成，不是负谱或违反能量守恒。</p>
+<h2 id="一个完整分类何时真实量子共同惯性可精确闭合">3. 一个完整分类：何时真实量子共同惯性可精确闭合</h2>
+<p>在全 R^d 单连通内坐标且正基态支撑下，a 可消去的充分必要条件是它是精确梯度。若 da 不为零，在任一含该曲率的有界开集 μ&gt;0 且 B 正有下界；假若 (9) 的 inf 为零，就有梯度序列在局部 L² 收敛于 −a，其分布 curl 必为零，矛盾。因此曲率非零使 (9) 缺口严格为正，而非仅仅缺少某种方便的坐标选择。若 a=∇F，全 P 下酉变换 exp(−iPF/ℏ) 使 H(P) 精确等价于</p>
+<pre><code>H_eff(P)=H(0)+P²/(2X(x)).                                (11)</code></pre>
+<p>可直接从 (7) 读出，无低 P 或 BO 近似。</p>
+<p>对于对称仿射 A，a·dx=dQ/(J+I)，其外微分是 −dI∧dQ/(J+I)²。选 A 的本征坐标，I=Σλ_i²x_i²，Q=Σλ_i x_i²/2。所有 curl 恒零当且仅当任意两非零 λ_i,λ_j 相同，等价于</p>
+<pre><code>A²=λ A                                                 (12)</code></pre>
+<p>（零矩阵单列）。因此统一膨胀/压缩或某个子空间内等比例缩放有精确约化；非平凡体积保持对称剪切（正负本征值均有）一般不满足，尽管其 v 本身是势流、外部绝热形变惯性仍满足 GT04-08 的质量矩求和规则。这里区分了「指定的外部形变是势流」与「完整可动形变的共同守恒动量可以无联络地分配」。</p>
+<p>对于 A=1，I=x²，F=(1/2)ln[(J+I)/J]。若一般非零 λ 的等比例投影，F=ln[(J+I)/J]/(2λ)。精确带曲率为</p>
+<pre><code>J_eff = [&lt;1/(J+I)&gt;_{H(0)基态}]^−1.                      (13)</code></pre>
+<p>比裸惯性更大的物质参与从完整量子动力学自然产生；所取平均为<strong>实际 joint P=0 基态</strong>的调和平均。若 R_P 是 H(0)+P²/(2X) 的正实归一基态，原定 P 态为 exp(−iPF/ℏ)R_P。由真实动量期望</p>
+<pre><code>&lt;D&gt;_P=−P&lt;I/X&gt;_P,
+&lt;p_s(original)&gt;_P=P+&lt;D&gt;_P=P J&lt;1/X&gt;_P,
+&lt;dot s&gt;_P=P&lt;1/X&gt;_P=dE/dP.                                (14)</code></pre>
+<p>守恒 P 被物质的 −D 和裸几何正则动量实际共同承担；这是可用窄 P 波包读取的群速度关系。原 s 没有谐势，是非紧致形变坐标，故不是稳定的局域粒子传播场。静态物质构型也会随共同动量改变：把 t=P²/2 作为变量，E(t) 是 H(0)+t/X 的基态能量，严格递增且凹；若基态隔离，E’’(t)=−2&lt;δ(X<sup>−1)R_t,(H_t−E)</sup>−1_perp δ(X^−1)R_t&gt;≤0。只要 X 在正基态支撑不恒定，即严格小于零。真实共同运动能够重组材料以减小后续逆惯性，不能以一项永久固定的经验惯性描述全动量带。</p>
+<footer>AI-Native Science · Reading view of gt02-19.zh.md. Source Markdown is authoritative; refer to the accompanying source and rights statements.</footer></main></body></html>
