@@ -11,6 +11,8 @@ AI-Native Science 是面向先进机器智能的开放科研范式，让科研 A
 
 ## 长程 AI 科研实践
 
+**[How AI Research Becomes Cumulative Science｜从智能科研到科学认识的共同增长](cumulative-science/README.md)**：结合真实长程数学物理研究，讨论自主科研、科学认识的连续性与跨研究者知识增长，附两份实际科研读本。[浏览器阅读英文综合作品](https://ybrighter.github.io/ai-native-science/cumulative-science/)。
+
 [长程 AI 科研实践记录](long-horizon-research/README.md#中文阅读)提供五段实际科研经历、交互图谱、[中文报告](long-horizon-research/REPORT.zh-CN.md)及[英文两页研发简报](long-horizon-research/Research-Brief.pdf)。这是第一方实践记录，不是受控的架构效能证明。开放科学倡议与参与方式仍保留如下。
 
 [在浏览器阅读 Field Notes V2.3](https://ybrighter.github.io/ai-native-science/)。
